@@ -1,0 +1,58 @@
+#world:has(#decks:not([hidden])) :is(#orbitHint,#floorReveal){display:none}
+#decks{position:absolute;left:96px;bottom:16px;z-index:6;box-shadow:0 4px 16px #07181d3b;
+ background:#102831f2;color:#e5efef;border:1px solid #e5fff94a;border-radius:10px;padding:5px;
+ font-size:12px;max-width:calc(100% - 118px);font-variant-numeric:tabular-nums;user-select:none}
+#dkTop,#dkPlane,.dkSwitch,.dkText{display:flex;align-items:center;gap:3px}
+#decks button{border-radius:5px;min-height:30px;gap:4px;padding:4px 9px;line-height:1.14;color:#e2efee}
+#decks button:hover{background:#38606a}
+#decks button[aria-pressed=true]{color:var(--aqua);background:#305c5c}
+#decks button:focus-visible,#deckPoint:focus-visible{outline:2px solid var(--aqua)}
+#decks #dkCase{font-weight:650;letter-spacing:.005em;color:var(--gold)}
+#dkCase::after{content:'⇄';color:#dce6e5;margin-left:3px}
+.dkSwitch{padding:2px;background:#081c23cc;border-radius:6px;gap:0}
+.dkSwitch button{min-height:26px!important}
+#decks #dkWatch i svg{width:15px;height:15px;fill:currentColor}
+#decks #dkWatch{color:var(--aqua)}
+#dkSection{border-top:1px solid #d5e5e332;margin:5px 2px 0;padding:6px 1px 0}
+#dkPlane{gap:5px}
+#dkFace{min-width:65px;justify-content:flex-start}
+#dkFace::after{content:'›';opacity:.8}
+#dkDepth{flex:1;min-width:44px;width:95px;accent-color:var(--aqua);cursor:pointer;height:19px}
+#dkMeters{font:12px var(--mono);white-space:nowrap;min-width:45px;text-align:right}
+#decks .dkText{color:#c2d8da;justify-content:space-between;font-size:11.5px;margin:4px 5px 2px 0}
+#decks #dkRef{color:#ffe0b7;min-height:22px;background:transparent;font-weight:500}
+#decks #dkRef::before{content:"";width:18px;border-top:2px dashed #ffc778;margin-right:3px}
+#decks #dkRef[aria-pressed=false]{opacity:.52;text-decoration:line-through}
+#decks #dkRef:hover{background:#345258}
+#deckPoint{position:absolute;top:0;left:0;z-index:5;background:#112733f5;box-shadow:0 2px 11px #0c242e4d;
+ color:#9df4df;border:1px solid #9df4dfc2;border-radius:5px;padding:4px 7px;font:600 12px/1.38 var(--mono);
+ margin:9px 0 0 10px;white-space:pre}
+#deckPoint::after{content:'↗';color:white;font:12px var(--type)}
+#deckPoint::before{content:"";position:absolute;left:-14px;top:-14px;width:7px;height:7px;
+ background:#86ecd5;box-shadow:0 0 0 2px #122b32e0;border-radius:50%}
+#deckPoint.toLeft{margin-left:-128px}
+#deckPoint.toLeft::before{left:124px}
+#deckPoint:hover{background:#194448}
+#world.compact #decks{left:80px;bottom:10px;max-width:calc(100% - 91px);font-size:11.5px;padding:4px}
+#world.compact #decks button{padding:4px 7px}
+#world:has(#decks:not([hidden])).compact #brand3{display:none}
+#world.thin #decks{left:6px;max-width:calc(100% - 12px);bottom:5px;padding:3px}
+#world.thin #decks button{padding:4px 6px;font-size:11px;min-height:26px}
+#world.thin #decks #dkWatch span,#world.thin #decks #dkCase::after,#world.thin:has(#decks:not([hidden])) #compass{display:none}
+#world.thin #dkTop{justify-content:space-evenly;gap:2px}
+#world.thin #dkSection{padding:3px 0 0;margin:2px 0 0}
+#world.thin #dkPlane{gap:2px}
+#world.thin #dkPlane button{padding:4px}
+#world.thin #dkDepth{width:40px;min-width:29px}
+#world.thin #dkFace{min-width:52px}
+#world.thin #dkMeters{font-size:10.5px}
+#world.thin #dkCaption{font-size:10px}
+@media(max-height:590px){
+ #decks .dkText{display:none}
+ #deckPoint{font-size:10.5px}
+}
+@media(max-width:540px){
+ #world.compact #decks{left:8px;max-width:calc(100% - 16px)}
+ #world.compact:has(#decks:not([hidden])) #compass{display:none}
+}
+

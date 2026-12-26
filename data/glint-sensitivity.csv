@@ -1,0 +1,9 @@
+﻿setting,frame_offset_R_to_L,x_offset_R_px,y_offset_R_px,x_m,y_m,z_m,offset_from_north_wall_m,median_error_px,max_error_px
+reference,102,0,0,98.74,-43.91,286.39,28.14,0.972,2.453
+earlier by one picture,101,0,0,91.03,-49.24,291.91,22.82,1.331,3.105
+later by one picture,103,0,0,106.25,-38.72,280.99,33.34,0.989,2.247
+shift horizontal -3px,102,-3,0,92.13,-48.5,291.23,23.56,1.015,2.337
+shift horizontal +3px,102,3,0,105.15,-39.46,281.69,32.59,1.214,2.6
+shift vertical -3px,102,0,-3,100.43,-42.77,285.32,29.29,1.267,3.085
+shift vertical +3px,102,0,3,97.68,-44.63,286.98,27.43,1.645,4.061
+constrained to wall,102,0,0,56.41,-72.05,316.94,0.0,2.04,12.653

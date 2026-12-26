@@ -1,0 +1,163 @@
+/* Fire study */
+#fireDesk{position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;z-index:12;color:#eaf4f3;padding:15px 19px 13px;background:radial-gradient(ellipse at center,#1d3945,#10212c 72%);--light:#b6ccc9;container-type:inline-size}
+#fireDesk.isCut{pointer-events:none;background:none}
+#fiTop,#fiLegend{display:flex;gap:8px;align-items:center;justify-content:space-between;min-width:0;pointer-events:auto}
+#fiTop{padding-bottom:7px;border-bottom:1px solid #cee9e51e}
+#fiTop button{font-size:13px;font-weight:575;border-radius:5px;color:#cde1df}
+#fiTop button.active{background:#ace1d6;color:#102b30}
+#fiTop button:hover:not(.active){background:#3c575e}
+#fiCaption{font:12px/1.45 var(--mono);letter-spacing:.03em;color:var(--light);white-space:pre}
+#fiTitle{font-size:19px;letter-spacing:-.03em;font-weight:595}
+.fiTabs{display:flex;align-items:center;background:#233d49;padding:3px;border-radius:7px;gap:2px}
+#fiBody{min-height:0;position:relative;display:block;margin:5px 0}
+#fiMap{display:block;width:100%;height:100%;position:absolute;inset:0;cursor:crosshair;touch-action:manipulation;outline-offset:0}
+#fiHint{display:none;position:absolute;pointer-events:none;background:#091b24ed;border:1px solid #9ecbc947;border-radius:6px;color:#fff;font-size:12px;padding:7px 10px;max-width:min(320px,90%);box-shadow:0 4px 8px #0003}
+#fiReset{position:absolute;right:0;top:10px;background:#18303cda;color:#f1f9f8;border:1px solid #dae5f027;pointer-events:auto;display:none}
+.isCut #fiReset{display:flex}.isCut #fiMap,.isCut #fiHint{display:none!important}
+.isCut #fiTop,.isCut #fiLegend{padding:8px 12px;background:#112a36eb;border-radius:9px}
+#fiLegend{flex-direction:column;align-items:stretch;justify-content:center;font-size:11.5px;color:#d4e3e4;border-top:1px solid #cee9e524;padding-top:10px;gap:6px}
+#fiScale,#fiKeys{display:flex;align-items:center;justify-content:center;gap:5px 14px;flex-wrap:wrap}
+.fiKey{display:inline-flex;gap:5px;align-items:center;white-space:nowrap}
+.fiKey i{display:inline-block;width:10px;height:10px;border:1px solid #b6dbda45;border-radius:2px}
+#fiScale b{font-weight:620;color:#fff}
+.fiHeat{display:inline-block;width:100px;height:9px;border-radius:2px;background:linear-gradient(to right,#153345,#215972,#37868b,#78ada0,#c8be7d,#f8a350,#f36037,#e63427,#96284b);margin-inline:-5px;border:1px solid #fff2}
+.fireStudy #world>:not(#space,#fireDesk){visibility:hidden}
+.fireStudy:not(.fireCut) #space{visibility:hidden}
+.fireStudy #page .body{padding:14px 16px 24px;overflow-y:auto;scrollbar-gutter:stable}
+#fiDetails button{font-size:12.7px;font-weight:580;padding:7px 5px}
+#fiDetails button.active{background:var(--sea);color:white}
+.fiTower,.fiLevels,.fiTimes,.fiOptions,#fiSelect{display:flex;align-items:center;gap:4px}
+.fiTower,.fiLevels,.fiTimes{padding:3px;background:#e8efec;border-radius:8px;gap:2px}
+.fiTower button,.fiLevels button,.fiTimes button{flex:1}
+#fiDetails .fiTower button{font-size:13.5px}
+#fiDetails .fiLevels button,#fiDetails .fiTimes button{padding:6px 2px}
+.fiSection{display:flex;align-items:baseline;justify-content:space-between;margin:12px 0 5px}
+.fiSection span{font-weight:615;font-size:13px}
+.fiOptions{margin-top:10px;gap:9px}
+.fiOptions #fiGo{background:#153c44;color:#fff;padding:8px 15px}
+#fiDetails select{padding:7px 5px;min-width:0;font-size:12.5px}
+#fiTime{width:100%;display:block;height:15px;margin:9px 0 5px}
+#fiExplain,.fiSmall{color:#51666b;font-size:11.8px;line-height:1.45}
+#fiExplain strong{color:#174846}
+.fiSwitches{display:grid;grid-template-columns:auto auto;gap:6px 10px;margin:13px 0 11px;padding-block:11px 0;border-top:1px solid var(--line)}
+.fiSwitches label{font-size:12.5px;display:flex;gap:6px;align-items:center;cursor:pointer}
+.fiSwitches label:has(input:disabled){opacity:.5}
+.fiSwitches input{margin:0;width:15px;height:15px}
+#fiRead{border:1px solid #cbe0d9;background:#f1f6f4;border-radius:8px;margin-top:11px;padding:10px 11px;font-size:13px}
+.fiReadRow{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:12px;margin:5px 0}
+.fiHistory{display:flex;gap:1px;align-items:stretch;height:25px;margin:7px 0;box-shadow:inset 0 0 0 1px #c1cfce}
+#fiDetails .fiHistory button{min-width:0;flex:1;padding:0;flex-direction:column;gap:0;border-radius:0}
+.fiHistory button i{height:50%;width:100%}
+.fiHistory button:hover,.fiHistory button.now{outline:2px solid #11282e;z-index:1}
+#fiSelect{margin-top:7px;gap:5px}
+#fiSelect #fiPick{flex:1.35}
+#fiSelect button{color:var(--sea)}
+#fiWindow{margin-top:11px}
+.fiTable>div,.fiTable button{display:grid;grid-template-columns:1.08fr .92fr .65fr .8fr .85fr;align-items:center;text-align:right;gap:5px;padding:5px 6px;width:100%;border-bottom:1px solid #deebe6}
+.fiTable>div{font-size:11.5px;color:#53686a}
+.fiTable>div b,.fiTable button{font-weight:515}
+#fiDetails .fiTable button{border-radius:0;font-size:12px}
+.fiTable button b{color:#a54325}
+.fiTable>div b:first-child,.fiTable button span:first-child{text-align:left}
+#fiWindow .fiSmall{margin-top:5px}
+#fiFoot p{font-size:12.5px}
+#fiFoot summary{color:#125a51;font-weight:610;cursor:pointer;font-size:13px;margin-bottom:6px}
+@container(max-width:670px){
+ #fiCaption{font-size:10px}#fiTitle{font-size:15px}#fiTop button{font-size:11px;padding:6px 6px}#fiLegend{font-size:10px}#fiKeys,#fiScale{gap:3px 8px}.fiTabs{padding:2px}.fiHeat{width:56px}
+}
+@container(max-width:470px){
+ #fiCaption{font-size:9px}#fiTitle{font-size:13px}#fiTop{gap:4px}#fiTop button{padding:4px;font-size:10px}
+ #fiScale .fiKey,#fiKeys{display:none}#fiLegend{padding-top:3px;gap:2px}#fiBody{margin:1px 0}.fiTabs{gap:0}
+}
+@container(max-width:375px){#fiCaption{font-size:8.5px;letter-spacing:-.07em}#fiTitle{font-size:12px}#fiTop button{font-size:9.7px}}
+@media(max-width:1080px){
+ #studio header nav button{padding-inline:9px}#studio header nav{gap:0}header nav i{display:none}
+}
+@media(max-width:915px){
+ #studio header nav button{padding-inline:6px;font-size:12px}#fireDesk{padding:10px 12px 8px}
+}
+@media(max-width:765px){
+ #studio header nav button{padding-inline:5px}#studio #tools #help{display:none}#studio #tools #full{display:none}
+}
+@media(max-width:686px){
+ #studio header nav i{display:inline-flex}#studio header nav button{font-size:10px;padding-inline:4px}
+ #fireDesk{padding:6px 8px}.fireStudy #sideHead{padding:5px 8px 5px 14px;font-size:15px}.fireStudy #sideHead button{padding:2px;height:24px}
+ .fireStudy #page .body{padding:8px 12px 18px}.fiSection,.fiOptions{margin-top:6px}
+ #fiDetails .fiTower button,#fiDetails .fiLevels button,#fiDetails .fiTimes button{padding-block:4px}
+}
+@media(max-width:402px){
+ #studio header nav button{padding-inline:3px;font-size:9.7px}#studio #brand img{width:26px}
+}
+@media(max-width:367px){#studio #brand{display:none}}
+@media(max-height:570px) and (min-width:687px){#fiLegend{display:none}#fireDesk{padding:4px 8px}#fiTitle{font-size:14px}#fiCaption{font-size:10px}}
+#fiLevelPins{position:absolute;inset:0;display:none;pointer-events:none;overflow:hidden}
+#fireDesk.allDecks #fiLevelPins{display:block}
+#fiLevelPins button{position:absolute;pointer-events:auto;transform:translateY(-50%);display:flex;min-width:32px;height:23px;min-height:0;font:620 12px/1 var(--mono);color:#b9d2d6;background:#1c3946ed;justify-content:center;border:1px solid #a1bcc449;border-radius:5px;padding:2px 5px;cursor:pointer}
+#fiLevelPins button.selected,#fiLevelPins button:hover{background:#92ebd5;color:#122a34;border-color:#91ebd5}
+#fiLevelPins button:after{content:"";width:15px;position:absolute;left:100%;top:50%;height:1px;background:#89b6c47a}
+#fiLevelPins button.selected:after{background:#94e6d1}
+#fiStackOps{margin:10px 0 5px;padding:0 10px 9px;border-radius:8px;border:1px solid #d0e2de;background:#f2f8f6}
+#fiStackOps .fiSwitches{margin:3px 0 2px}
+#fiStackHint{margin:4px 0 8px}
+#fiSlice{font-weight:620;color:#116356;background:#d6efe8;width:100%;min-height:29px;font-size:12px}
+#fiSlice:hover{background:#c3e6db}
+#fiDetails button:disabled{opacity:.42}
+#fiLevelPins [hidden],#fiSpaceOpt[hidden],#fiStackOps[hidden]{display:none!important}
+@container(max-width:690px){
+ #fiTop{flex-wrap:wrap;gap:4px;justify-content:space-between}
+ #fiTitle{font-size:14px}
+ #fiCaption{font-size:10px}
+ #fiTop button{min-height:26px;padding:4px 5px;font-size:11px}
+ .fiTabs{gap:1px}
+ #fiLevelPins button{font-size:11px;min-width:24px;height:19px;padding:1px 3px}
+ #fiLevelPins button:after{width:6px}
+}
+#world:not(.compact) #floorMenu i:last-child{display:inline-flex}
+@media(max-width:950px){#world:not(.compact) #floorMenu span{display:none}#world:not(.compact) #floorMenu i{display:inline-flex}}
+#fiLive{width:100%;font-size:12px;margin-top:5px;background:#e5eeed;color:#154651;min-height:29px}
+#fiLive:hover{background:#cbdfdf}
+.fiIllustrate{display:flex;align-items:center;gap:6px;font-size:12.5px;padding:5px 0}
+#floorReveal{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);max-width:90%;z-index:5;padding:7px 12px;color:#ffdd9a;font-weight:540;font-size:12px;background:#182d39ed;border:1px solid #e3be7257;border-radius:7px}
+#floorReveal:not([hidden])~#orbitHint{display:none}
+@container (max-width:508px){
+ #fireDesk.allDecks #fiReset{font-size:10px;padding:3px 5px}
+ #fireDesk.allDecks #fiTop{justify-content:center}
+ #fireDesk.allDecks .fiHeading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;width:100%;gap:2px}
+ #fireDesk.allDecks #fiTitle{font-size:11px}
+ #fireDesk.allDecks #fiCaption{font-size:9px}
+}
+#fireLevelLabels{position:absolute;inset:0;pointer-events:none}
+#fireLevelLabels button{position:absolute;pointer-events:auto;transform:translateY(-50%);padding:3px 6px;font:600 12px/1 var(--mono);background:#102d39f2;border:1px solid #8bb9bd94;color:#eaf9f6;min-height:20px;border-radius:5px;box-shadow:0 2px 3px #001a2417}
+#fireLevelLabels button[hidden]{display:none}
+#fireLevelLabels .firePin:after{content:"";position:absolute;left:100%;top:50%;width:17px;height:1px;background:#a3cac7}
+#fireLevelLabels button:hover{color:#102932;background:#a7f1e2}
+#world:has(#floorReveal:not([hidden])) #orbitHint{display:none}
+@media (max-width:520px){#floorReveal{font-size:10px;bottom:7px;padding:4px;line-height:1.18}}
+#fiInRoom{position:absolute;inset:0;pointer-events:none}
+#fiRoomMap{position:absolute;left:0;bottom:5px;background:#102a35ec;pointer-events:auto;border:1px solid #b7f5e645;box-shadow:0 1px 6px #00162440;border-radius:8px;padding:8px;max-width:min(30%,185px)}
+#fiRoomMap>div:first-child{display:flex;justify-content:space-between;font:11px var(--mono);color:#dcf4ed;margin-bottom:6px}
+#fiInset{display:block;width:100%;height:auto;border:1px solid #99ced1ab;cursor:crosshair}
+#fiMove{display:flex;margin-top:6px;gap:3px}
+#fiMove button{flex:1;min-height:0;background:#32505c;color:white;font:16px/1 system-ui;border-radius:4px;padding:5px 0}
+#fiMove button:hover{background:#4d756c}
+#fiInteriorStatus{display:block;position:absolute;padding:7px 11px;bottom:5px;right:0;max-width:62%;background:#142630ee;border:1px solid #ffdfb848;border-radius:6px;color:#ffdeac;font-size:12px}
+.isRoom #fiReset{border:1px solid #c8fcdf71;background:#16443ee8}
+@container(max-width:850px){#fiTop{flex-wrap:wrap;gap:6px}#fiTitle{font-size:15px}#fiTop button{font-size:11px;padding:5px 6px}#fiCaption{font-size:10px}}
+@container(max-width:590px){
+ #fiTop .fiHeading{display:flex;align-items:center;justify-content:space-between;width:100%;flex-wrap:wrap;gap:3px}
+ #fiTop .fiTabs{flex:1;justify-content:space-between;gap:1px;padding:2px}#fiTop button{min-height:22px;font-size:10.5px;padding:4px}
+ #fiCaption{font-size:9px}#fiTitle{font-size:13px}
+ #fiRoomMap{padding:5px;max-width:99px}#fiRoomMap>div:first-child{font-size:9px}#fiInteriorStatus{font-size:10px;padding:4px 6px}
+ #fiMove button{padding:3px 0;font-size:12px}.isRoom #fiReset{font-size:11px;min-height:24px;top:1px;padding:4px 6px}
+}
+@container(max-width:420px){
+ .isCut #fiTop{padding:4px 5px}
+ #fiTop button{font-size:10.4px;padding:3px;white-space:nowrap}
+ #fiMove{display:none}#fiRoomMap{max-width:82px}
+ #fiRoomMap>div:first-child{font-size:8px;margin-bottom:2px}
+ #fiTop button[data-fiv=compare]{font-size:0}#fiTop button[data-fiv=compare]:after{content:"Cases";font-size:10px}
+ #fiTop button[data-fiv=cut]{font-size:0}#fiTop button[data-fiv=cut]:after{content:"Cutaway";font-size:10px}
+}
+@media(max-height:689px){#fiRoomMap{max-width:107px}#fiInteriorStatus{font-size:11px;padding:4px}#fiRoomMap>div:first-child{font-size:9px}}
+
+

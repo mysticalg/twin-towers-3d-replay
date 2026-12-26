@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="../lib/offline-plots.js"></script>
+<script src="../lib/offline.js"></script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>North Tower · Position plots</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="plots.css?v=1.4.5">
+<script defer src="field.js?v=1.4.5"></script>
+<script defer src="core-layout.js?v=1.4.5"></script>
+<script defer src="jet-interior.js?v=1.4.5"></script>
+<script defer src="plots.js?v=1.4.5"></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="index.html" id="home"><svg viewBox="0 0 26 48" aria-hidden="true"><path d="M2 46V10L20 4V44M8 45V14M14 44V12M12 6V0"/></svg>
+ <span>North Tower<span class="version">v1.4.5</span><small>WTC 1 &nbsp; / &nbsp; 11 Sep 2001</small></span></a>
+ <nav aria-label="Position plots"><a href="#flashes">White flashes</a><a href="#jets">Gas jets</a></nav>
+</header>
+<main>
+ <div id="loading" role="status">Loading positions…</div>
+ <noscript>Enable JavaScript to select positions.</noscript>
+ <div id="study" hidden>
+  <div class="intro">
+   <div><h1 id="title"></h1><p id="caveat"></p></div>
+   <button id="save">Export CSV ↓</button>
+  </div>
+  <form id="filters">
+   <label><span id="filterTitle">Recording</span><select id="group"></select></label>
+   <label>From (s)<input id="from" type="number" placeholder="Start" min="-50.27" max="120" step="any"></label>
+   <label>To (s)<input id="to" type="number" placeholder="End" min="-50.27" max="120" step="any"></label>
+   <button type="reset">Reset</button>
+   <div id="peakRanges" role="group" aria-label="Time range">
+    <button type="button" data-range=",-0.01">Lead-in</button>
+    <button type="button" data-range="0,10">0–10 s</button>
+    <button type="button" data-range="10.01,">After 10 s</button>
+   </div>
+   <div id="jetRanges" hidden role="group" aria-label="Jet references">
+    <button type="button" data-group="frame">New patches</button>
+    <button type="button" data-group="southTest">South test</button>
+    <button type="button" data-group="nist">NIST</button>
+    <button type="button" data-group="survey">Other reports</button>
+    <a id="wake" target="_blank" rel="noopener">Wake · 8.20 s ↗</a>
+   </div>
+   <output id="summary" aria-live="polite"></output>
+  </form>
+  <div class="grid">
+   <section class="primary">
+    <div class="line">
+     <h2 id="mainLabel">Elevation</h2>
+     <select aria-label="Horizontal axis" id="axis"></select>
+    </div>
+    <div class="keys" id="key"></div>
+    <svg id="mainPlot" role="img" aria-labelledby="mainLabel" aria-describedby="help"></svg>
+    <p id="help"></p>
+   </section>
+   <aside>
+    <section class="detail">
+     <div class="line">
+      <h2 id="coordinates">Selected position</h2>
+      <div class="steps"><button id="prev" aria-label="Previous position">←</button><button id="next" aria-label="Next position">→</button></div>
+     </div>
+     <div id="selected" aria-live="polite"></div>
+     <div class="actions">
+      <a id="open" target="_blank" rel="noopener">View in 3D ↗</a>
+      <a id="review" hidden target="_blank" rel="noopener" href="flash-review.html">Review frames ↗</a>
+      <a id="cutaway" hidden target="_blank" rel="noopener">Jet cutaway ↗</a>
+      <a id="clear" hidden target="_blank" rel="noopener">Isolate jets ↗</a>
+      <a id="citation" hidden target="_blank" rel="noopener noreferrer"></a>
+      <button id="follow" hidden>Plot tip path</button>
+     </div>
+    </section>
+    <section class="secondary">
+     <div class="line"><h2>Plan view</h2><span>North ↑</span></div>
+     <svg id="plan" role="img" aria-label="Estimated positions from above in metres. North is up, east is right."></svg>
+     <p id="projection" hidden></p>
+    </section>
+   </aside>
+  </div>
+  <section class="list">
+   <div class="line"><h2 id="listLabel">Positions by time</h2><span>Metres from tower centre · Z above concourse</span></div>
+   <div class="scroll">
+    <table aria-labelledby="listLabel">
+     <thead><tr><th>Time (s)</th><th id="record">Recording</th><th>X (m)</th><th>Y (m)</th><th>Z (m)</th><th id="reference">Reference</th></tr></thead>
+     <tbody id="rows"></tbody>
+    </table>
+   </div>
+  </section>
+  <p class="notes" id="method"></p>
+  <details class="notes" id="unsited" hidden>
+   <summary>Reports without a firm position</summary>
+   <div id="unplaced"></div>
+  </details>
+ </div>
+ <footer>Source tables &nbsp; <a href="data/glints.csv" download>Flashes</a> · <a href="data/jets.csv" download>Jet paths</a> · <a href="data/windows.csv" download>Window groups</a> · <a href="data/corner-wave.csv" download>West wave</a> · <a href="data/jet-candidates.csv" download>New paths</a> · <a href="data/jet-interiors.csv" download>Interior estimates</a> · <a href="data/jet-south-picks.csv" download>WCBS picks</a> · <a href="data/jet-review.csv" download>Camera coverage</a> · <a href="https://github.com/mysticalg/north-tower-geometry/blob/main/JET-REVIEW.md">Review method</a> · <a href="data/jet-observations.json" download>Source notes</a></footer>
+</main>
+</body>
+</html>
