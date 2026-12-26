@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<meta name="color-scheme" content="light"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore a time-based 3D reconstruction of the World Trade Center towers on September 11, 2001. Compare the model with camera views and examine floor sections, observations and source notes.">
+<meta name="theme-color" content="#142b33">
+<title>Twin Towers · 11 September 2001 · Event replay</title>
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="lib/studio.css"><link rel="stylesheet" href="lib/firestudy.css"><link rel="stylesheet" href="lib/failures.css">
+<link rel="stylesheet" href="lib/deckControls.css">
+<link rel="canonical" href="https://mysticalg.github.io/twin-towers-3d-replay/">
+<meta property="og:title" content="Twin Towers · 3D replay">
+<meta property="og:url" content="https://mysticalg.github.io/twin-towers-3d-replay/">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Explore the towers, follow the timeline and compare the reconstruction with recorded views.">
+<meta property="og:image" content="https://mysticalg.github.io/twin-towers-3d-replay/docs/replay.jpg">
+<meta property="og:image:alt" content="The reconstructed skyline of Lower Manhattan before the first impact.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<noscript>JavaScript and WebGL 2 are needed for the replay. <a href="docs/guide.html">Read the field guide</a> or <a href="docs/Floor-motion.mp4">watch the floor study with music</a>.</noscript>
+<div id="studio">
+<header>
+<button id="brand" title="Return to replay" aria-label="Twin Towers replay"><img src="assets/mark.svg" alt=""><span>Twin Towers<small>11 September 2001</small></span></button>
+<nav aria-label="Workspace">
+<button data-mode="replay" class="active"><i data-icon="film"></i><span>Replay</span></button>
+<button data-mode="evidence"><i data-icon="scan"></i><span>Observations</span></button>
+<button data-mode="fires" title="Fire spread and impact damage"><i data-icon="flame"></i><span>Fires</span></button>
+<button data-mode="failures" title="Floor movement and supports" aria-label="Floor movement"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 5h20M3 10q9 7 18 0M3 14q9 7 18 0M3 8v11M21 8v11"/></svg><span>Floor movement</span></button>
+<button data-mode="structure"><i data-icon="frame"></i><span>Structure</span></button>
+<button data-mode="recovery"><i data-icon="pin"></i><span>Recovery map</span></button>
+</nav>
+<div id="tools">
+<button id="method" title="Sources, coverage and how this was built"><i data-icon="book"></i><span>Methods</span></button>
+<button id="help" class="square" title="Controls and keyboard shortcuts (?)" aria-label="Keyboard shortcuts"><i data-icon="help"></i></button>
+<button id="full" class="square" title="Full screen (F)" aria-label="Full screen"><i data-icon="expand"></i></button>
+</div></header>
+<main>
+<section id="field" aria-label="3D replay and original footage">
+<div id="world">
+<canvas id="space" tabindex="0" aria-label="Interactive 3D reconstruction. Drag to orbit, scroll to zoom and shift-drag to move."></canvas>
+<canvas id="ghost" hidden aria-hidden="true"></canvas><canvas id="marks"></canvas><div id="pins"></div>
+<div id="locationTag" hidden></div><button type="button" id="swScaleNotice" hidden title="Return to physical scale">Sway magnified 8× · Reset</button>
+<button id="floorReveal" hidden title="Restore the exterior and the original air layers"></button><div id="brand3"><span class="pulseDot"></span> 3D reconstruction</div>
+<div id="clockBlock">
+<button id="timeButton" title="Go to a clock time (G)">
+<span id="reading">08:41:30<span>.00</span></span>
+<span class="zone">EDT<i data-icon="edit"></i></span></button>
+<div id="whereNow">Lower Manhattan</div>
+<div id="delta">5 min to first impact</div>
+</div>
+<div id="compass" title="Plan north and true north. Select for overhead view."><button id="northUp" aria-label="View from overhead"><svg viewBox="0 0 62 62"><circle cx="31" cy="31" r="29" fill="#142b34" fill-opacity=".78"/><g id="arrow"><circle cx="31" cy="31" r="19" stroke="currentColor" stroke-opacity=".28" fill="none"/><path d="M31 14l-5.8 22L31 33l5.8 3Z" fill="#fff"/><path d="M31 48l-5.8-12L31 33l5.8 3Z" fill="#99aeb4"/><path d="M31 8v5" stroke="#abdace" stroke-width="2"/></g><g id="trueArrow"><circle cx="31" cy="8" r="2.3" fill="#ffbd6d"/></g><text id="Nletter" x="31" y="10" text-anchor="middle" fill="white" font-size="9.5" font-weight="650">N</text></svg></button></div>
+<div id="orbitHint">Drag to orbit <b>·</b> Scroll to zoom <b>·</b> Select a label to inspect</div>
+<div id="viewers">
+<button class="glass" id="cameraMenu" title="Camera presets (V)" aria-haspopup="true"><i data-icon="camera"></i><span id="cameraName">Follow event</span><i data-icon="down"></i></button>
+<button class="glass" id="layerMenu" aria-haspopup="true" title="Visibility and quality (L)"><i data-icon="layers"></i><span>Layers</span></button>
+<button class="glass" id="floorMenu" title="Fire charts on the 3D floors" aria-label="Floor fires"><i data-icon="flame"></i><span>Floor fires</span></button>
+<button class="glass" id="clipMenu" aria-haspopup="true" title="Compare source footage (C)"><i data-icon="split"></i><span>Footage</span></button>
+</div>
+<div id="viewBtns">
+<button id="homeView" title="Return to event camera (R)" aria-label="Reset view"><i data-icon="target"></i></button>
+<button id="zoomIn" title="Zoom in (+)" aria-label="Zoom in"><i data-icon="plus"></i></button>
+<button id="zoomOut" title="Zoom out (−)" aria-label="Zoom out"><i data-icon="minus"></i></button>
+</div>
+<div id="sourceBound" hidden></div>
+<div id="imageMix" hidden><button id="mixType" title="Compare registered source over the reconstruction">Blend</button><input id="mixAmt" type="range" min="0" max="100" value="46" aria-label="Source opacity or wipe position" hidden><output id="mixText" hidden>46%</output></div>
+</div>
+<div id="compare" hidden>
+<div id="clipArea"><div id="clipImage">
+<video id="foot" preload="metadata" playsinline muted disablepictureinpicture></video><canvas id="clipMarks"></canvas></div>
+<div id="clipMessage" hidden></div></div>
+<div id="sourceHead"><b>Source</b><select id="whichClip" aria-label="Recording"></select><button id="clipDetail" hidden></button><button id="clipClose" title="Close comparison (C)" aria-label="Close comparison"><i data-icon="x"></i></button></div>
+<div id="sourceBar"><div class="cliprow"><span id="clipPosition"></span><span class="fill"></span>
+<button id="prevFrame" aria-label="Previous source frame" title="Previous source frame (,)"><i data-icon="back"></i></button>
+<button id="nextFrame" aria-label="Next source frame" title="Next source frame (.)"><i data-icon="fwd"></i></button>
+<button id="overlay" title="Show or hide measurement mark" aria-label="Source target"><i data-icon="scan"></i></button>
+<button id="clipNotes" title="Source and synchronization" aria-label="Clip notes"><i data-icon="info"></i></button></div>
+<input id="sourceSlider" type="range" min="0" max="100" value="0" aria-label="Frame of selected recording">
+<div class="cliprow" id="alignRow"><span id="alignLabel">Approximate sync</span><span class="fill"></span><button id="lockClip">Match camera</button></div>
+</div></div>
+<div id="pop" hidden></div>
+<div id="toast" role="status" hidden></div>
+<div id="loader"><div class="loading"><img alt="" src="assets/mark.svg"><strong>Twin Towers</strong><div id="loadMsg">Building the 3D scene…</div><div class="loadBar"></div></div></div>
+</section>
+<aside id="side" hidden><div id="sideHead"><strong id="sideTitle"></strong><span class="fill"></span><button id="closeSide" class="square" aria-label="Close panel" title="Close panel"><i data-icon="x"></i></button></div><div id="page"></div></aside>
+</main>
+<footer id="deck">
+<div id="stops" aria-label="Jump to a chapter"></div>
+<div id="route"><div id="fullTrack"><div id="passed"></div><div id="routeMarks"></div><span id="point"></span></div><input type="range" id="total" min="31290" max="37822" step="0.001" value="31290" aria-label="Full event timeline"><div id="guide" hidden></div></div>
+<div id="routeInfo"><span>08:41:30</span><span id="clockPos">00:00:00 / 01:48:52</span><span>10:30:22</span></div>
+<div id="transport">
+<div class="group controls"><button id="restart" class="icon" title="Go to beginning (Home)" aria-label="Go to beginning"><i data-icon="restart"></i></button>
+<button id="before" class="icon" aria-label="Back one study frame" title="Step back 1/30 s (←)"><i data-icon="back"></i></button>
+<button id="play" title="Play or pause (Space)" aria-label="Play"><i data-icon="play"></i></button>
+<button id="after" class="icon" aria-label="Forward one study frame" title="Step forward 1/30 s (→)"><i data-icon="fwd"></i></button>
+<button id="reverse" class="icon" aria-label="Reverse playback" title="Switch playback direction (J)"><i data-icon="reverse"></i></button>
+<button id="loop" class="icon" title="Set a loop (I and O)" aria-label="Loop options"><i data-icon="repeat"></i></button>
+</div>
+<div class="group rates" id="rates" aria-label="Playback speed">
+<button data-rate=".1">0.1×</button><button data-rate=".25">0.25×</button><button data-rate=".5">0.5×</button><button data-rate="1" class="active">1×</button><button data-rate="2">2×</button><button data-rate="10">10×</button><button data-rate="60">60×</button>
+<button id="rateMenu" aria-haspopup="true" title="All speeds (− and + on time controls)"><span id="rateLabel">More</span><i data-icon="down"></i></button></div>
+<div class="group fine">
+<button id="scale" title="Change fine time scale"><i data-icon="magnify"></i><span>±10 s</span></button>
+<div id="fineWrap"><canvas id="fineTrack"></canvas><div id="fineCursor"></div><input type="range" id="fineSlide" aria-label="Fine time adjustment" min="-10" max="10" step="0.001" value="0"><div id="fineGuide" hidden></div></div></div>
+<button id="share" class="icon" title="Copy a link to this view" aria-label="Copy link to current view"><i data-icon="link"></i></button>
+</div></footer>
+</div>
+<dialog id="modal"><div class="dialogTop"><strong id="modalTitle"></strong><span class="fill"></span><button id="closeModal" class="square" aria-label="Close"><i data-icon="x"></i></button></div><div id="modalBody"></div></dialog>
+<script src="lib/three.min.js"></script>
+<script src="data/SITE.js"></script><script src="data/DISTRICT.js"></script>
+<script src="data/NORTH.js"></script><script src="data/UPRIGHT.js"></script><script src="data/FACADE.js"></script>
+<script src="data/SOUTH.js"></script><script src="data/REPORTS.js"></script>
+<script src="data/RECOVERED.js"></script><script src="data/MATCHES.js"></script>
+<script src="data/RIGS.js"></script><script src="data/CLIPS.js"></script><script src="data/OBS.js"></script><script src="data/STILLS.js"></script>
+<script src="north/core-layout.js"></script><script src="north/objects.js"></script><script src="north/spire.js"></script>
+<script src="lib/clock.js"></script><script src="lib/fabric.js"></script><script src="data/WINDOWS911.js"></script><script src="data/VEIL.js"></script><script src="lib/openings.js"></script><script src="lib/plume.js"></script><script src="lib/release.js"></script><script src="lib/towers.js"></script>
+<script src="lib/district.js"></script><script src="lib/paths.js"></script><script src="data/RIDGES.js"></script><script src="lib/ridges.js"></script><script src="lib/east.js"></script><script src="data/RIM_LIMIT.js"></script><script src="lib/rim.js"></script><script src="lib/shoulders.js"></script><script src="lib/cornerRolls.js"></script><script src="lib/colour.js"></script><script src="data/BANKS.js"></script><script src="lib/banks.js"></script><script src="data/FOLDS.js"></script><script src="lib/crescents.js"></script><script src="data/OUTLINE.js"></script><script src="lib/outlines.js"></script><script src="data/POLLARD.js"></script><script src="lib/pollard.js"></script><script src="lib/fragments.js"></script>
+<script src="lib/first.js"></script><script src="data/BLAST2.js"></script><script src="lib/second.js"></script><script src="data/CORNER.js"></script><script src="lib/lead.js"></script><script src="lib/clouds.js"></script><script src="lib/inflate.js"></script><script src="lib/daylight.js"></script><script src="lib/volume.js"></script><script src="lib/scene.js"></script>
+<script src="data/IMAGE_PATHS.js"></script><script src="lib/measure.js"></script>
+<script src="lib/interface.js"></script><script src="data/SWAY.js"></script><script src="lib/sway.js"></script><script src="lib/catalog.js"></script><script src="lib/compare.js"></script>
+<script src="data/MAPPLAN.js"></script><script src="lib/map.js"></script><script src="lib/labels.js"></script><script src="data/INSIDE.js"></script><script src="data/INTERIOR.js"></script><script src="data/SLAB.js"></script><script src="lib/firestudy.js"></script><script src="lib/floorheat.js"></script><script src="lib/inside.js"></script><script src="lib/profile.js"></script><script src="data/DEFLECTION.js"></script><script src="data/SUPPORT.js"></script><script src="lib/deflection.js"></script><script src="data/INITIAL.js"></script><script src="lib/initialStudy.js"></script><script src="lib/failureGeometry.js"></script><script src="data/WALLREADINGS.js"></script><script src="lib/wallEvidence.js"></script><script src="lib/roomFloors.js"></script><script src="lib/firelight.js"></script><script src="lib/closing.js"></script><script src="lib/liveDecks.js"></script><script src="lib/deckControls.js"></script><script src="data/MEMBERMAP.js"></script><script src="lib/floorHistory.js"></script><script src="data/CORE_STUDY.js"></script><script src="lib/coreStudy.js"></script><script src="lib/memberStudy.js"></script><script src="lib/failures.js"></script><script src="lib/inspect.js"></script><script src="lib/player.js"></script>
+</body></html>
