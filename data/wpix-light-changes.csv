@@ -1,0 +1,605 @@
+﻿clip,row_id,frame,approx_EDT,u,v,registered_u,registered_v,priority,context,path,offset_px,east_wall_sightline_level,east_wall_sightline_cover,warning
+R6387,140,122,09:38:37.160,108.0,318.0,108.03,323.9,65.54,Near a moving point,WP07,0.586,94.69,251.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,493,530,09:38:50.773,88.0,35.0,88.09,32.38,59.41,Near a moving point,WP13,0.24,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,448,496,09:38:49.639,179.0,22.0,179.07,20.06,56.19,Near a moving point,WP13,0.645,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,490,522,09:38:50.506,108.0,31.0,108.09,28.71,54.0,Near a moving point,WP13,0.662,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,133,117,09:38:36.993,107.0,325.0,107.0,331.09,51.6,Near a moving point,WP07,0.555,94.45,251.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,375,388,09:38:46.035,395.0,18.0,395.99,17.3,50.3,Near a moving point,WP13,0.39,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,452,498,09:38:49.706,174.0,22.0,173.96,19.76,47.71,Near a moving point,WP13,0.742,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,450,497,09:38:49.672,177.0,22.0,176.84,20.11,45.71,Near a moving point,WP13,0.665,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,395,406,09:38:46.636,361.0,16.0,360.88,15.1,45.39,Near a moving point,WP13,0.399,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,458,504,09:38:49.906,159.0,24.0,158.84,21.85,45.21,Near a moving point,WP13,0.602,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,453,499,09:38:49.739,172.0,23.0,172.18,20.36,44.95,Near a moving point,WP13,0.502,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,463,507,09:38:50.006,152.0,25.0,151.93,22.87,44.62,Near a moving point,WP13,0.981,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,465,508,09:38:50.039,147.0,26.0,147.03,23.83,44.12,Near a moving point,WP13,0.894,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,181,168,09:38:38.695,163.0,269.0,163.27,273.13,44.1,Near a moving point,WP07,0.49,96.3,245.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,454,500,09:38:49.772,170.0,23.0,169.66,20.75,43.89,Near a moving point,WP13,0.457,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,178,166,09:38:38.628,162.0,271.0,162.31,275.36,43.04,Near a moving point,WP07,0.522,96.23,246.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,347,352,09:38:44.834,106.0,252.0,105.96,252.73,43.02,Near a moving point,WP07,0.613,97.0,251.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,196,186,09:38:39.295,170.0,254.0,170.31,258.06,42.89,Near a moving point,WP07,0.331,96.79,245.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,456,502,09:38:49.839,164.0,24.0,163.98,21.29,42.88,Near a moving point,WP13,0.934,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,6,12,09:38:33.490,572.0,287.0,564.84,302.99,42.87,Near a moving point,WP19,0.901,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,151,129,09:38:37.393,115.0,315.0,115.2,320.61,42.43,Near a moving point,WP07,1.044,94.79,250.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,500,537,09:38:51.007,72.0,39.0,72.51,36.04,41.31,Near a moving point,WP13,0.352,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,396,412,09:38:46.836,40.0,276.0,40.33,275.97,41.18,Near a moving point,WP08,0.29,96.29,258.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,459,505,09:38:49.939,156.0,24.0,156.14,21.76,40.83,Near a moving point,WP13,0.519,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,377,390,09:38:46.102,391.0,18.0,392.03,17.39,40.48,Near a moving point,WP13,0.492,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,120,106,09:38:36.626,108.0,337.0,108.29,343.02,40.44,Near a moving point,WP07,0.644,94.07,251.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,383,395,09:38:46.269,380.0,18.0,379.31,17.19,40.38,Near a moving point,WP13,0.49,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,467,509,09:38:50.073,145.0,25.0,145.4,22.64,39.82,Near a moving point,WP13,1.004,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,397,413,09:38:46.870,40.0,275.0,40.06,274.33,39.7,Near a moving point,WP08,0.291,96.34,258.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,27,23,09:38:33.857,87.0,193.0,89.34,206.64,39.66,Near a moving point,WP04,0.341,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,484,519,09:38:50.406,115.0,30.0,115.13,27.63,38.68,Near a moving point,WP13,0.806,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,457,503,09:38:49.873,161.0,24.0,161.03,21.67,38.42,Near a moving point,WP13,1.146,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,486,520,09:38:50.440,114.0,31.0,114.26,28.84,38.19,Near a moving point,WP13,1.026,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,154,133,09:38:37.527,124.0,310.0,124.2,315.53,38.01,Near a moving point,WP07,0.592,94.95,249.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,247,235,09:38:40.930,164.0,227.0,164.24,229.5,37.7,Near a moving point,WP07,0.675,97.72,245.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,488,521,09:38:50.473,111.0,31.0,111.22,28.77,37.6,Near a moving point,WP13,0.897,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,494,531,09:38:50.807,86.0,35.0,85.74,32.59,37.41,Near a moving point,WP13,0.594,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,216,200,09:38:39.762,147.0,287.0,147.24,290.4,36.93,Orange area,,,95.75,247.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,471,511,09:38:50.139,140.0,27.0,139.4,24.85,36.76,Near a moving point,WP13,0.403,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,376,389,09:38:46.069,393.0,18.0,394.66,17.37,36.5,Near a moving point,WP13,0.263,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,469,510,09:38:50.106,143.0,27.0,142.83,24.7,36.1,Near a moving point,WP13,0.674,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,414,458,09:38:48.371,200.0,245.0,200.59,243.43,35.81,Near a moving point,WP14,0.81,97.24,242.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,346,351,09:38:44.801,107.0,253.0,107.33,253.21,35.77,Near a moving point,WP07,0.348,96.98,251.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,482,518,09:38:50.373,118.0,30.0,118.17,27.73,35.62,Near a moving point,WP13,0.607,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,474,513,09:38:50.206,133.0,28.0,132.97,25.87,35.34,Near a moving point,WP13,0.412,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,204,191,09:38:39.462,172.0,252.0,172.29,255.54,35.3,Near a moving point,WP07,0.481,96.87,245.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,153,131,09:38:37.460,119.0,313.0,119.15,318.55,35.29,Near a moving point,WP07,0.545,94.85,250.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,461,506,09:38:49.973,155.0,25.0,155.05,22.09,35.06,Near a moving point,WP13,1.25,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,180,167,09:38:38.661,163.0,269.0,163.25,273.61,35.06,Near a moving point,WP07,0.475,96.29,245.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,455,501,09:38:49.806,168.0,23.0,167.78,21.05,34.39,Near a moving point,WP13,0.997,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,367,365,09:38:45.268,93.0,260.0,93.44,259.77,34.38,Near a moving point,WP07,0.255,96.78,253.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,473,512,09:38:50.173,135.0,28.0,134.62,25.8,34.36,Near a moving point,WP13,1.43,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,138,121,09:38:37.126,108.0,320.0,107.85,326.15,34.34,Near a moving point,WP07,0.616,94.61,251.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,147,127,09:38:37.327,112.0,316.0,112.02,322.3,34.3,Near a moving point,WP07,0.573,94.74,251.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,5,11,09:38:33.456,101.0,200.0,91.6,215.75,33.91,Near a moving point,WP04,0.794,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,369,367,09:38:45.335,90.0,261.0,90.08,260.94,33.63,Near a moving point,WP07,0.426,96.74,253.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,504,541,09:38:51.140,436.0,192.0,436.25,189.15,33.59,Near a moving point,WP12,0.452,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,260,243,09:38:41.197,158.0,223.0,158.2,225.35,33.12,Near a moving point,WP07,0.253,97.86,246.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,476,514,09:38:50.240,131.0,29.0,130.98,26.89,33.03,Near a moving point,WP13,0.594,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,495,532,09:38:50.840,84.0,35.0,83.7,33.06,32.96,Near a moving point,WP13,0.504,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,478,516,09:38:50.306,124.0,30.0,124.13,27.8,32.95,Near a moving point,WP13,0.398,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,480,517,09:38:50.340,121.0,30.0,121.23,27.68,32.82,Near a moving point,WP13,0.376,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,152,130,09:38:37.427,117.0,313.0,117.16,318.68,32.69,Near a moving point,WP07,0.948,94.85,250.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,215,199,09:38:39.729,148.0,289.0,148.31,292.45,32.39,Orange area,,,95.68,247.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,231,215,09:38:40.263,173.0,235.0,173.24,237.63,32.24,Near a moving point,WP07,0.703,97.45,244.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,378,391,09:38:46.135,389.0,18.0,389.36,16.92,31.92,Near a moving point,WP13,0.389,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,157,134,09:38:37.560,125.0,309.0,125.22,314.48,31.83,Near a moving point,WP07,0.376,94.98,249.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,477,515,09:38:50.273,128.0,29.0,127.93,26.88,31.69,Near a moving point,WP13,0.349,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,163,139,09:38:37.727,133.0,303.0,133.05,308.4,31.56,Near a moving point,WP07,0.403,95.17,249.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,535,591,09:38:52.809,438.0,146.0,438.41,142.44,31.41,Near a moving point,WP12,0.228,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,543,604,09:38:53.243,438.0,137.0,437.8,133.4,31.23,Near a moving point,WP12,1.048,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,173,161,09:38:38.461,257.0,256.0,257.27,260.53,31.04,Orange area,,,96.65,236.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,101,91,09:38:36.125,105.0,350.0,105.14,357.36,30.96,Near a moving point,WP07,0.929,93.6,251.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,368,366,09:38:45.301,91.0,260.0,91.25,260.24,30.55,Near a moving point,WP07,0.392,96.77,253.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,246,234,09:38:40.897,164.0,228.0,164.18,230.59,30.34,Near a moving point,WP07,0.671,97.69,245.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,541,602,09:38:53.176,438.0,138.0,437.99,134.3,30.23,Near a moving point,WP12,0.563,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,229,214,09:38:40.230,173.0,235.0,173.24,238.43,29.71,Near a moving point,WP07,0.524,97.42,244.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,2,9,09:38:33.389,103.0,201.0,92.42,217.45,29.66,Near a moving point,WP04,0.377,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,384,396,09:38:46.302,378.0,18.0,378.98,17.12,29.58,Near a moving point,WP13,0.599,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,261,244,09:38:41.231,157.0,223.0,157.24,225.82,29.53,Near a moving point,WP07,0.86,97.84,246.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,161,138,09:38:37.694,132.0,304.0,132.22,309.33,29.4,Near a moving point,WP07,0.546,95.15,249.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,503,540,09:38:51.107,435.0,193.0,435.38,190.36,29.39,Near a moving point,WP12,0.276,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,232,216,09:38:40.296,172.0,234.0,172.18,237.53,29.18,Near a moving point,WP07,0.078,97.45,245.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,323,326,09:38:43.967,366.0,352.0,366.5,353.27,29.05,Near a moving point,WP11,0.439,93.58,225.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,357,360,09:38:45.101,100.0,255.0,100.1,255.37,28.72,Near a moving point,WP07,0.291,96.92,252.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,498,535,09:38:50.940,76.0,38.0,75.69,35.9,28.66,Near a moving point,WP13,0.611,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,496,533,09:38:50.874,80.0,36.0,80.13,33.58,28.31,Near a moving point,WP13,0.721,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,254,239,09:38:41.064,161.0,224.0,161.27,226.39,28.23,Near a moving point,WP07,0.407,97.82,246.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,536,592,09:38:52.842,438.0,145.0,438.14,141.57,28.23,Near a moving point,WP12,0.345,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,143,124,09:38:37.227,578.0,239.0,578.24,244.61,28.18,Near a moving point,WP09,0.211,96.97,203.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,379,392,09:38:46.169,386.0,18.0,386.21,17.52,28.09,Near a moving point,WP13,0.853,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,390,403,09:38:46.536,366.0,16.0,365.69,15.37,28.01,Near a moving point,WP13,0.282,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,537,593,09:38:52.876,438.0,145.0,438.13,141.49,27.85,Near a moving point,WP12,0.636,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,381,394,09:38:46.236,382.0,18.0,382.31,17.6,27.72,Near a moving point,WP13,0.413,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,386,398,09:38:46.369,374.0,18.0,374.33,17.0,27.29,Near a moving point,WP13,0.433,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,542,603,09:38:53.209,439.0,137.0,438.74,133.31,26.84,Near a moving point,WP12,0.329,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,430,474,09:38:48.905,407.0,247.0,407.05,245.7,26.76,Near a moving point,WP12,0.402,97.04,220.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,349,354,09:38:44.901,370.0,328.0,370.5,328.35,26.59,Near a moving point,WP11,0.396,94.38,224.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,523,568,09:38:52.041,438.0,168.0,438.23,164.95,26.42,Near a moving point,WP12,0.55,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,228,213,09:38:40.196,173.0,236.0,173.28,239.03,26.32,Near a moving point,WP07,0.734,97.4,244.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,505,542,09:38:51.174,437.0,191.0,436.85,188.74,26.31,Near a moving point,WP12,0.368,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,380,393,09:38:46.202,384.0,18.0,384.67,17.36,26.12,Near a moving point,WP13,0.38,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,372,369,09:38:45.401,86.0,262.0,86.34,261.87,25.8,Near a moving point,WP07,0.621,96.72,253.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,392,404,09:38:46.569,364.0,17.0,365.81,16.41,25.52,Near a moving point,WP13,0.555,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,205,192,09:38:39.496,173.0,251.0,173.3,254.43,25.24,Near a moving point,WP07,0.18,96.9,244.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,547,608,09:38:53.376,438.0,133.0,438.27,129.49,25.21,Near a moving point,WP12,0.5,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,330,336,09:38:44.300,114.0,248.0,114.39,248.54,24.99,Near a moving point,WP07,0.319,97.13,250.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,441,483,09:38:49.205,160.0,239.0,160.1,237.24,24.96,Near a moving point,WP14,0.44,97.47,246.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,139,121,09:38:37.126,576.0,247.0,575.98,252.63,24.88,Near a moving point,WP09,1.534,96.71,203.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,223,209,09:38:40.063,175.0,240.0,175.33,243.22,24.77,Near a moving point,WP07,0.408,97.27,244.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,519,565,09:38:51.941,437.0,170.0,437.55,167.02,24.75,Near a moving point,WP12,0.468,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,41,40,09:38:34.424,216.0,26.0,216.26,35.44,24.73,Near a moving point,WP05,0.339,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,497,534,09:38:50.907,79.0,37.0,79.12,34.35,24.51,Near a moving point,WP13,0.707,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,540,601,09:38:53.142,438.0,138.0,437.98,134.58,24.46,Near a moving point,WP12,0.865,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,527,571,09:38:52.141,439.0,167.0,439.05,163.72,24.39,Near a moving point,WP12,0.788,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,546,607,09:38:53.343,438.0,134.0,438.29,130.36,24.37,Near a moving point,WP12,0.45,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,222,209,09:38:40.063,266.0,262.0,266.35,265.21,24.3,Orange area,,,96.5,235.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,431,475,09:38:48.938,407.0,247.0,407.65,244.97,24.29,Near a moving point,WP12,0.304,97.07,220.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,563,692,09:38:56.179,159.0,311.0,159.13,307.17,24.28,Orange area,,,95.2,246.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,389,402,09:38:46.502,367.0,17.0,366.96,16.32,24.24,Near a moving point,WP13,0.342,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,225,211,09:38:40.129,174.0,238.0,174.29,241.09,24.23,Near a moving point,WP07,0.546,97.34,244.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,407,447,09:38:48.004,219.0,251.0,219.06,250.16,24.22,Near a moving point,WP14,0.546,97.01,240.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,332,337,09:38:44.334,367.0,340.0,367.28,340.17,24.18,Near a moving point,WP11,0.732,94.0,225.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,145,125,09:38:37.260,578.0,237.0,578.27,242.54,24.17,Near a moving point,WP09,0.465,97.04,203.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,335,339,09:38:44.400,367.0,338.0,367.4,338.62,23.94,Near a moving point,WP11,0.515,94.05,225.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,403,442,09:38:47.837,225.0,253.0,225.03,251.81,23.84,Near a moving point,WP14,0.412,96.96,239.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,338,341,09:38:44.467,368.0,337.0,368.06,337.25,23.83,Near a moving point,WP11,0.579,94.1,224.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,510,552,09:38:51.508,436.0,181.0,435.98,178.4,23.7,Near a moving point,WP12,0.582,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,149,128,09:38:37.360,114.0,315.0,114.08,320.77,23.64,Near a moving point,WP07,0.394,94.78,250.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,534,590,09:38:52.775,439.0,146.0,438.91,142.74,23.62,Near a moving point,WP12,0.402,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,142,123,09:38:37.193,578.0,241.0,578.41,246.53,23.43,Near a moving point,WP09,0.656,96.91,203.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,162,139,09:38:37.727,583.0,199.0,583.2,204.06,23.39,Near a moving point,WP09,0.42,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,307,310,09:38:43.433,378.0,295.0,378.44,296.2,23.21,Near a moving point,WP20,0.785,95.42,223.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,336,340,09:38:44.434,368.0,338.0,368.59,338.36,22.9,Near a moving point,WP11,0.636,94.06,224.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,388,401,09:38:46.469,368.0,17.0,368.69,16.21,22.84,Near a moving point,WP13,0.351,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,394,405,09:38:46.603,362.0,16.0,362.09,15.54,22.78,Near a moving point,WP13,0.182,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,159,136,09:38:37.627,128.0,307.0,128.14,312.25,22.63,Near a moving point,WP07,0.447,95.05,249.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,315,319,09:38:43.733,121.0,246.0,120.97,246.23,22.6,Near a moving point,WP07,0.624,97.2,250.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,333,338,09:38:44.367,367.0,339.0,366.91,339.85,22.56,Near a moving point,WP11,0.396,94.01,225.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,517,563,09:38:51.875,437.0,172.0,436.92,169.05,22.54,Near a moving point,WP12,0.22,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,340,343,09:38:44.534,369.0,336.0,369.58,336.19,22.37,Near a moving point,WP11,0.366,94.13,224.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,34,29,09:38:34.057,255.0,248.0,256.11,258.78,22.27,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,329,335,09:38:44.267,115.0,247.0,115.01,247.99,22.17,Near a moving point,WP07,0.273,97.15,250.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,227,212,09:38:40.163,174.0,237.0,174.17,240.27,22.01,Near a moving point,WP07,0.679,97.36,244.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,141,122,09:38:37.160,578.0,242.0,578.27,247.64,21.95,Near a moving point,WP09,1.492,96.88,203.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,418,461,09:38:48.471,397.0,255.0,397.62,253.37,21.8,Near a moving point,WP12,0.26,96.8,221.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,100,90,09:38:36.092,104.0,352.0,104.24,359.09,21.79,Near a moving point,WP07,0.165,93.55,252.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,98,89,09:38:36.059,104.0,353.0,104.23,360.13,21.73,Near a moving point,WP07,0.532,93.51,252.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,119,105,09:38:36.593,109.0,338.0,109.23,344.6,21.57,Near a moving point,WP07,0.578,94.01,251.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,499,536,09:38:50.974,74.0,38.0,74.24,35.69,21.57,Near a moving point,WP13,0.18,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,224,210,09:38:40.096,175.0,239.0,175.27,242.18,21.39,Near a moving point,WP07,0.244,97.3,244.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,385,397,09:38:46.336,376.0,17.0,376.41,16.56,21.32,Near a moving point,WP13,0.679,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,544,605,09:38:53.276,438.0,135.0,437.98,131.47,21.26,Near a moving point,WP12,0.144,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,179,167,09:38:38.661,80.0,315.0,80.26,319.66,21.25,Near a moving point,WP10,0.411,94.84,254.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,111,97,09:38:36.326,107.0,344.0,107.25,350.42,21.23,Near a moving point,WP07,0.457,93.83,251.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,528,572,09:38:52.175,440.0,165.0,440.3,161.92,21.23,Near a moving point,WP12,0.342,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,182,169,09:38:38.728,164.0,268.0,164.36,272.53,21.2,Near a moving point,WP07,0.22,96.32,245.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,160,137,09:38:37.660,130.0,306.0,130.2,311.12,21.19,Near a moving point,WP07,0.036,95.09,249.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,252,238,09:38:41.030,162.0,225.0,162.07,227.52,20.92,Near a moving point,WP07,0.184,97.79,246.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,165,142,09:38:37.827,586.0,188.0,586.26,192.94,20.84,Near a moving point,WP09,0.834,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,206,192,09:38:39.496,98.0,287.0,98.29,290.44,20.8,Near a moving point,WP10,0.496,95.78,252.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,370,368,09:38:45.368,89.0,261.0,89.28,261.34,20.8,Near a moving point,WP07,0.918,96.73,253.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,433,477,09:38:49.005,408.0,245.0,407.95,243.32,20.79,Near a moving point,WP12,0.506,97.12,220.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,364,364,09:38:45.235,95.0,258.0,95.37,257.81,20.78,Near a moving point,WP07,0.432,96.84,252.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,106,93,09:38:36.192,574.0,264.0,574.27,270.65,20.48,Near a moving point,WP09,0.61,96.13,203.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,511,553,09:38:51.541,436.0,180.0,436.03,177.31,20.42,Near a moving point,WP12,0.269,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,509,551,09:38:51.474,436.0,183.0,436.4,179.98,20.39,Near a moving point,WP12,0.655,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,420,463,09:38:48.538,399.0,254.0,399.05,252.68,20.17,Near a moving point,WP12,0.288,96.82,221.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,359,361,09:38:45.134,98.0,256.0,98.35,256.03,20.16,Near a moving point,WP07,0.493,96.9,252.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,126,113,09:38:36.860,573.0,256.0,573.15,261.8,20.15,Near a moving point,WP09,0.617,96.42,203.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,521,567,09:38:52.008,438.0,169.0,438.26,165.82,19.9,Near a moving point,WP12,0.219,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,404,444,09:38:47.904,388.0,268.0,387.18,266.7,19.8,Near a moving point,WP12,0.666,96.37,222.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,109,95,09:38:36.259,106.0,346.0,106.1,353.01,19.73,Near a moving point,WP07,0.489,93.74,251.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,264,248,09:38:41.364,253.0,229.0,253.39,231.77,19.7,Orange area,,,97.59,236.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,176,165,09:38:38.595,161.0,272.0,161.22,276.41,19.57,Near a moving point,WP07,0.791,96.2,246.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,84,79,09:38:35.725,572.0,271.0,572.46,278.44,19.56,Near a moving point,WP09,0.589,95.88,204.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,562,691,09:38:56.145,158.0,312.0,158.15,308.02,19.49,Orange area,,,95.17,246.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,339,342,09:38:44.500,369.0,336.0,369.05,336.75,19.21,Near a moving point,WP11,0.184,94.11,224.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,508,550,09:38:51.441,436.0,183.0,436.21,180.28,19.2,Near a moving point,WP12,0.501,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,36,30,09:38:34.090,254.0,247.0,255.21,257.56,19.19,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,18,18,09:38:33.690,565.0,274.0,564.65,291.54,19.15,Near a moving point,WP19,0.474,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,121,107,09:38:36.659,109.0,335.0,109.13,341.18,19.14,Near a moving point,WP07,1.871,94.13,251.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,112,98,09:38:36.359,108.0,344.0,108.16,350.84,19.14,Near a moving point,WP07,0.502,93.81,251.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,11,14,09:38:33.556,568.0,281.0,563.29,297.89,19.12,Near a moving point,WP19,0.785,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,210,194,09:38:39.562,99.0,285.0,99.27,288.32,18.87,Near a moving point,WP10,0.655,95.85,252.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,295,286,09:38:42.632,359.0,373.0,359.33,374.61,18.85,Near a moving point,WP11,0.042,92.89,225.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,350,355,09:38:44.934,371.0,327.0,371.19,327.29,18.77,Near a moving point,WP11,0.99,94.42,224.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,191,181,09:38:39.128,169.0,258.0,169.28,262.11,18.63,Near a moving point,WP07,0.361,96.66,245.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,373,370,09:38:45.435,86.0,261.0,86.32,261.05,18.5,Near a moving point,WP07,0.708,96.74,253.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,103,92,09:38:36.159,105.0,350.0,105.15,357.04,18.49,Near a moving point,WP07,0.518,93.61,251.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,9,13,09:38:33.523,568.0,282.0,562.3,298.91,18.41,Near a moving point,WP19,2.155,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,249,236,09:38:40.964,163.0,227.0,163.29,229.36,18.37,Near a moving point,WP07,0.458,97.73,245.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,166,143,09:38:37.861,587.0,187.0,587.11,191.8,18.34,Near a moving point,WP09,0.495,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,125,112,09:38:36.826,572.0,256.0,572.24,261.76,18.22,Near a moving point,WP09,0.332,96.42,204.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,393,404,09:38:46.569,47.0,273.0,48.65,271.1,18.04,Near a moving point,WP08,0.561,96.44,257.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,460,505,09:38:49.939,427.0,222.0,427.24,219.94,17.94,Near a moving point,WP12,0.248,97.87,218.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,483,518,09:38:50.373,431.0,211.0,431.17,208.87,17.94,Near a moving point,WP12,0.472,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,186,176,09:38:38.962,264.0,263.0,264.39,267.02,17.86,Orange area,,,96.44,235.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,310,317,09:38:43.666,364.0,359.0,364.48,359.76,17.64,Near a moving point,WP11,0.568,93.37,225.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,175,164,09:38:38.561,160.0,272.0,160.17,276.66,17.58,Near a moving point,WP07,0.604,96.19,246.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,485,519,09:38:50.406,431.0,210.0,431.17,207.77,17.41,Near a moving point,WP12,0.403,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,502,539,09:38:51.074,435.0,193.0,435.14,190.99,17.35,Near a moving point,WP12,0.453,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,193,183,09:38:39.195,91.0,298.0,91.24,301.71,17.31,Near a moving point,WP10,0.329,95.42,253.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,363,363,09:38:45.201,96.0,258.0,96.13,257.9,17.29,Near a moving point,WP07,0.381,96.84,252.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,168,145,09:38:37.927,233.0,235.0,233.09,239.89,17.07,Orange area,,,97.34,238.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,409,449,09:38:48.071,391.0,265.0,391.22,263.76,17.04,Near a moving point,WP12,0.845,96.47,222.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,405,445,09:38:47.937,222.0,251.0,221.71,249.48,16.97,Near a moving point,WP14,0.417,97.04,239.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,17,17,09:38:33.656,564.0,276.0,564.23,293.81,16.86,Near a moving point,WP19,0.108,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,158,135,09:38:37.594,127.0,308.0,127.1,313.54,16.84,Near a moving point,WP07,0.341,95.01,249.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,156,134,09:38:37.560,246.0,260.0,246.25,265.42,16.74,Orange area,,,96.5,237.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,118,104,09:38:36.559,245.0,245.0,245.24,251.46,16.65,Orange area,,,96.96,237.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,19,18,09:38:33.690,91.0,193.0,90.19,211.02,16.55,Near a moving point,WP04,0.418,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,4,10,09:38:33.423,103.0,201.0,92.45,216.75,16.54,Near a moving point,WP04,0.089,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,306,309,09:38:43.399,378.0,295.0,378.38,295.92,16.52,Near a moving point,WP20,0.25,95.43,223.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,53,52,09:38:34.824,101.0,378.0,101.35,386.85,16.42,Near a moving point,WP07,0.44,92.65,252.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,423,466,09:38:48.638,401.0,253.0,401.01,251.29,16.41,Near a moving point,WP12,0.322,96.87,221.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,549,613,09:38:53.543,160.0,318.0,159.8,314.52,16.31,Orange area,,,94.96,246.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,351,356,09:38:44.968,370.0,326.0,370.21,326.31,16.26,Near a moving point,WP11,0.214,94.45,224.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,425,468,09:38:48.705,181.0,238.0,181.48,236.03,16.24,Near a moving point,WP14,0.868,97.5,244.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,406,446,09:38:47.971,389.0,267.0,389.36,265.92,16.02,Near a moving point,WP12,0.496,96.4,222.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,164,141,09:38:37.794,585.0,193.0,585.21,197.95,15.93,Near a moving point,WP09,0.63,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,513,555,09:38:51.608,436.0,178.0,436.46,175.05,15.89,Near a moving point,WP12,0.292,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,605,888,09:39:02.719,240.0,245.0,239.9,239.44,15.79,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,391,403,09:38:46.536,48.0,273.0,47.56,272.45,15.7,Near a moving point,WP08,0.881,96.4,257.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,520,566,09:38:51.975,438.0,169.0,438.0,166.02,15.62,Near a moving point,WP12,0.789,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,426,470,09:38:48.771,180.0,237.0,179.82,235.55,15.53,Near a moving point,WP14,0.553,97.51,244.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,491,522,09:38:50.506,431.0,207.0,431.19,204.76,15.48,Near a moving point,WP12,0.403,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,492,523,09:38:50.540,431.0,207.0,431.34,204.61,15.41,Near a moving point,WP12,0.745,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,422,465,09:38:48.605,400.0,254.0,400.41,252.2,15.36,Near a moving point,WP12,0.403,96.84,221.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,561,690,09:38:56.112,159.0,314.0,159.32,310.36,15.25,Orange area,,,95.1,246.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,512,554,09:38:51.574,435.0,179.0,435.41,176.11,15.22,Near a moving point,WP12,0.655,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,208,193,09:38:39.529,99.0,285.0,99.42,288.36,15.18,Near a moving point,WP10,0.218,95.85,252.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,545,606,09:38:53.309,438.0,134.0,438.28,130.16,15.17,Near a moving point,WP12,0.598,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,115,100,09:38:36.426,248.0,257.0,248.2,263.56,15.14,Orange area,,,96.56,237.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,20,19,09:38:33.723,91.0,193.0,91.16,209.11,15.07,Near a moving point,WP04,0.79,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,1,8,09:38:33.356,104.0,202.0,91.97,219.54,15.07,Near a moving point,WP04,0.827,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,417,460,09:38:48.438,397.0,256.0,396.91,254.77,15.05,Near a moving point,WP12,0.352,96.76,221.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,12,15,09:38:33.590,567.0,280.0,563.01,296.38,14.94,Near a moving point,WP19,0.877,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,507,549,09:38:51.407,436.0,184.0,435.88,181.53,14.82,Near a moving point,WP12,0.959,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,360,362,09:38:45.168,97.0,256.0,97.38,256.39,14.68,Near a moving point,WP07,0.642,96.89,252.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,594,835,09:39:00.950,505.0,356.0,505.38,351.37,14.67,Near a moving point,WP23,1.218,93.56,210.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,297,288,09:38:42.699,360.0,371.0,360.27,372.72,14.62,Near a moving point,WP11,1.566,92.95,225.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,550,614,09:38:53.576,438.0,128.0,437.98,124.23,14.59,Near a moving point,WP12,0.492,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,276,264,09:38:41.898,148.0,228.0,148.13,230.36,14.56,Near a moving point,WP07,0.472,97.7,247.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,44,41,09:38:34.457,100.0,385.0,100.71,394.61,13.97,Near a moving point,WP07,0.337,92.4,252.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,487,520,09:38:50.440,431.0,209.0,431.15,206.82,13.89,Near a moving point,WP12,0.17,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,23,20,09:38:33.756,88.0,193.0,91.3,208.31,13.84,Near a moving point,WP04,1.208,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,218,202,09:38:39.829,177.0,245.0,177.23,248.62,13.8,Near a moving point,WP07,0.447,97.09,244.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,559,683,09:38:55.879,253.0,259.0,253.14,254.95,13.77,Orange area,,,96.84,236.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,313,318,09:38:43.700,121.0,244.0,121.19,245.27,13.76,Near a moving point,WP07,1.056,97.23,250.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,15,16,09:38:33.623,94.0,195.0,91.65,212.18,13.74,Near a moving point,WP04,0.666,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,416,459,09:38:48.404,397.0,256.0,397.12,254.28,13.59,Near a moving point,WP12,0.57,96.77,221.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,429,473,09:38:48.872,406.0,248.0,405.79,246.38,13.54,Near a moving point,WP12,0.41,97.02,221.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,40,39,09:38:34.390,217.0,26.0,216.52,35.34,13.41,Near a moving point,WP05,0.642,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,21,19,09:38:33.723,564.0,275.0,564.62,291.28,13.34,Near a moving point,WP19,0.488,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,506,543,09:38:51.207,437.0,190.0,437.49,187.59,13.13,Near a moving point,WP12,0.226,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,32,28,09:38:34.023,569.0,276.0,568.66,286.56,13.11,Near a moving point,WP19,0.492,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,462,506,09:38:49.973,428.0,221.0,428.2,218.39,12.98,Near a moving point,WP12,0.499,97.92,218.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,421,464,09:38:48.571,400.0,254.0,400.44,252.6,12.9,Near a moving point,WP12,0.49,96.82,221.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,532,588,09:38:52.709,438.0,148.0,438.65,144.42,12.9,Near a moving point,WP12,0.376,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,593,835,09:39:00.950,247.0,271.0,247.28,266.2,12.69,Orange area,,,96.48,237.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,113,99,09:38:36.392,108.0,343.0,108.17,349.77,12.65,Near a moving point,WP07,0.143,93.85,251.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,174,163,09:38:38.528,257.0,254.0,257.2,258.39,12.59,Orange area,,,96.72,236.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,189,180,09:38:39.095,169.0,258.0,169.4,261.99,12.58,Near a moving point,WP07,0.732,96.66,245.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,468,509,09:38:50.073,429.0,218.0,429.46,215.75,12.54,Near a moving point,WP12,0.3,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,296,287,09:38:42.665,360.0,372.0,360.28,373.8,12.5,Near a moving point,WP11,0.639,92.92,225.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,529,573,09:38:52.208,440.0,164.0,440.85,160.82,12.5,Near a moving point,WP12,0.35,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,401,435,09:38:47.604,382.0,274.0,382.27,272.63,12.48,Near a moving point,WP12,0.591,96.18,223.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,427,471,09:38:48.805,178.0,237.0,178.36,235.4,12.44,Near a moving point,WP14,0.822,97.52,244.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,105,93,09:38:36.192,105.0,348.0,105.18,354.88,12.37,Near a moving point,WP07,0.677,93.68,251.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,525,569,09:38:52.075,438.0,167.0,438.36,164.2,12.21,Near a moving point,WP12,0.556,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,606,895,09:39:02.952,240.0,256.0,239.87,249.01,12.19,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,434,478,09:38:49.038,408.0,244.0,408.38,242.53,12.07,Near a moving point,WP12,0.721,97.15,220.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,533,589,09:38:52.742,439.0,147.0,438.67,143.45,11.97,Near a moving point,WP12,0.44,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,479,516,09:38:50.306,431.0,212.0,431.19,209.81,11.95,Near a moving point,WP12,0.702,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,610,906,09:39:03.319,240.0,275.0,238.56,268.81,11.85,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,408,448,09:38:48.037,391.0,265.0,390.73,263.63,11.65,Near a moving point,WP12,0.745,96.47,222.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,437,480,09:38:49.105,106.0,204.0,105.92,202.45,11.6,Near a moving point,WP15,0.422,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,124,111,09:38:36.793,572.0,257.0,572.21,262.99,11.59,Near a moving point,WP09,0.241,96.38,204.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,538,594,09:38:52.909,438.0,143.0,438.32,139.62,11.57,Near a moving point,WP12,0.55,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,613,919,09:39:03.753,230.0,264.0,230.96,254.5,11.57,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,269,258,09:38:41.698,145.0,225.0,144.42,228.41,11.57,Near a moving point,WP07,0.467,97.77,247.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,16,17,09:38:33.656,92.0,194.0,91.75,211.4,11.54,Near a moving point,WP04,0.813,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,79,76,09:38:35.625,572.0,273.0,572.44,280.44,11.28,Near a moving point,WP09,0.425,95.81,204.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,466,508,09:38:50.039,429.0,219.0,429.15,216.88,11.26,Near a moving point,WP12,0.26,97.97,218.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,183,170,09:38:38.761,165.0,267.0,165.29,271.04,11.23,Near a moving point,WP07,0.475,96.37,245.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,446,490,09:38:49.439,416.0,235.0,416.21,233.29,11.16,Near a moving point,WP12,0.25,97.44,220.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,481,517,09:38:50.340,431.0,212.0,431.26,209.81,11.01,Near a moving point,WP12,0.651,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,54,53,09:38:34.858,100.0,377.0,100.4,385.79,11.0,Near a moving point,WP07,0.64,92.68,252.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,419,462,09:38:48.504,398.0,255.0,398.47,253.17,10.98,Near a moving point,WP12,0.221,96.81,221.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,555,617,09:38:53.676,438.0,126.0,437.89,122.1,10.95,Near a moving point,WP12,0.589,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,13,15,09:38:33.590,96.0,197.0,91.81,212.63,10.86,Near a moving point,WP04,0.361,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,67,64,09:38:35.225,70.0,177.0,70.51,185.14,10.84,Near a moving point,WP04,0.708,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,114,100,09:38:36.426,108.0,342.0,108.17,348.66,10.69,Near a moving point,WP07,0.948,93.88,251.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,447,491,09:38:49.472,416.0,234.0,416.1,232.21,10.68,Near a moving point,WP12,0.447,97.48,220.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,444,488,09:38:49.372,415.0,237.0,415.21,235.29,10.47,Near a moving point,WP12,0.465,97.38,220.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,560,684,09:38:55.912,252.0,254.0,252.03,249.94,10.45,Orange area,,,97.0,236.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,574,744,09:38:57.914,241.0,261.0,241.1,256.52,10.39,Orange area,,,96.79,237.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,518,564,09:38:51.908,437.0,172.0,437.45,168.76,10.32,Near a moving point,WP12,0.48,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,127,114,09:38:36.893,573.0,255.0,573.12,260.89,10.31,Near a moving point,WP09,0.496,96.45,203.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,314,319,09:38:43.733,366.0,358.0,365.97,358.36,10.21,Near a moving point,WP11,0.533,93.41,225.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,443,486,09:38:49.305,413.0,239.0,413.41,237.0,10.19,Near a moving point,WP12,0.536,97.32,220.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,436,479,09:38:49.072,410.0,244.0,410.62,241.8,10.17,Near a moving point,WP12,0.692,97.17,220.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,400,434,09:38:47.570,382.0,275.0,382.24,273.92,10.07,Near a moving point,WP12,0.29,96.14,223.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,355,359,09:38:45.068,101.0,255.0,101.1,255.13,9.89,Near a moving point,WP07,0.301,96.93,252.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,558,678,09:38:55.712,254.0,259.0,254.58,254.59,9.87,Orange area,,,96.85,236.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,600,878,09:39:02.385,159.0,316.0,160.05,309.66,9.84,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,440,482,09:38:49.172,411.0,242.0,411.51,240.02,9.7,Near a moving point,WP12,0.609,97.23,220.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,489,521,09:38:50.473,431.0,208.0,431.19,205.91,9.67,Near a moving point,WP12,0.459,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,233,218,09:38:40.363,171.0,233.0,171.3,236.59,9.57,Near a moving point,WP07,0.403,97.49,245.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,348,353,09:38:44.868,106.0,253.0,106.08,253.35,9.55,Near a moving point,WP07,0.391,96.98,251.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,445,489,09:38:49.405,415.0,236.0,415.6,233.78,9.45,Near a moving point,WP12,0.419,97.43,220.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,439,481,09:38:49.138,411.0,243.0,411.23,241.43,9.38,Near a moving point,WP12,0.282,97.18,220.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,7,12,09:38:33.490,100.0,199.0,92.58,215.0,9.37,Near a moving point,WP04,0.282,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,557,677,09:38:55.678,255.0,261.0,255.06,256.82,9.35,Orange area,,,96.78,236.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,424,467,09:38:48.671,402.0,252.0,402.18,250.74,9.29,Near a moving point,WP12,0.02,96.88,221.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,82,78,09:38:35.692,573.0,271.0,573.38,278.51,9.23,Near a moving point,WP09,0.51,95.88,203.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,569,718,09:38:57.046,251.0,264.0,250.85,259.46,9.11,Orange area,,,96.69,236.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,55,54,09:38:34.891,100.0,377.0,100.39,385.78,9.1,Near a moving point,WP07,0.93,92.68,252.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,277,265,09:38:41.931,148.0,229.0,148.19,230.86,9.05,Near a moving point,WP07,0.506,97.69,247.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,220,208,09:38:40.029,176.0,241.0,176.18,244.1,9.02,Near a moving point,WP07,0.073,97.24,244.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,552,615,09:38:53.610,438.0,127.0,438.52,123.74,9.0,Near a moving point,WP12,0.59,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,442,485,09:38:49.272,412.0,239.0,412.52,237.12,8.96,Near a moving point,WP12,0.206,97.32,220.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,10,14,09:38:33.556,97.0,197.0,92.0,213.72,8.92,Near a moving point,WP04,0.228,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,551,614,09:38:53.576,160.0,317.0,159.71,313.12,8.89,Orange area,,,95.01,246.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,571,740,09:38:57.780,247.0,279.0,246.64,275.24,8.87,Orange area,,,96.18,237.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,435,479,09:38:49.072,107.0,203.0,107.54,200.51,8.85,Near a moving point,WP15,0.587,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,107,94,09:38:36.226,106.0,347.0,106.17,353.92,8.79,Near a moving point,WP07,0.447,93.71,251.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,294,285,09:38:42.599,358.0,373.0,358.32,374.77,8.67,Near a moving point,WP11,0.424,92.89,225.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,135,118,09:38:37.026,107.0,323.0,107.05,329.09,8.66,Near a moving point,WP07,1.0,94.52,251.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,530,586,09:38:52.642,439.0,150.0,438.93,146.48,8.62,Near a moving point,WP12,0.283,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,341,344,09:38:44.567,369.0,335.0,369.38,335.54,8.58,Near a moving point,WP11,0.405,94.15,224.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,451,497,09:38:49.672,92.0,211.0,91.81,209.17,8.53,Near a moving point,WP15,0.089,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,259,242,09:38:41.164,159.0,222.0,159.17,224.41,8.46,Near a moving point,WP07,0.803,97.89,246.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,123,109,09:38:36.726,571.0,259.0,571.17,265.08,8.42,Near a moving point,WP09,0.598,96.31,204.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,8,13,09:38:33.523,98.0,197.0,92.1,214.05,8.26,Near a moving point,WP04,0.591,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,581,765,09:38:58.615,168.0,303.0,168.71,297.79,8.16,Orange area,,,95.5,245.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,402,436,09:38:47.637,383.0,273.0,382.94,272.02,7.99,Near a moving point,WP12,0.228,96.2,223.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,263,245,09:38:41.264,156.0,222.0,156.25,224.21,7.93,Near a moving point,WP07,0.228,97.9,246.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,304,302,09:38:43.166,244.0,261.0,244.25,262.65,7.93,Orange area,,,96.59,237.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,472,511,09:38:50.139,431.0,216.0,430.5,213.94,7.88,Near a moving point,WP12,0.566,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,58,55,09:38:34.924,101.0,376.0,101.34,384.65,7.79,Near a moving point,WP07,0.186,92.72,252.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,608,901,09:39:03.152,234.0,271.0,234.94,265.67,7.72,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,200,188,09:38:39.362,257.0,259.0,257.47,262.84,7.63,Orange area,,,96.58,236.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,177,166,09:38:38.628,52.0,139.0,52.24,143.37,7.6,Near a moving point,WP04,0.745,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,566,712,09:38:56.846,245.0,272.0,245.3,267.83,7.49,Orange area,,,96.42,237.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,438,480,09:38:49.105,410.0,243.0,410.02,241.42,7.47,Near a moving point,WP12,0.654,97.18,220.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,470,510,09:38:50.106,430.0,218.0,429.92,215.83,7.44,Near a moving point,WP12,0.416,98.0,218.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,273,261,09:38:41.798,248.0,252.0,247.94,253.79,7.3,Orange area,,,96.88,237.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,353,358,09:38:45.034,370.0,325.0,370.4,325.44,7.28,Near a moving point,WP11,1.0,94.48,224.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,80,77,09:38:35.658,65.0,171.0,65.06,178.55,7.27,Near a moving point,WP04,0.442,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,31,27,09:38:33.990,568.0,276.0,568.7,287.04,7.22,Near a moving point,WP19,1.168,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,577,749,09:38:58.081,480.0,425.0,480.48,420.06,7.16,Recurring narrow opening,,,91.35,213.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,449,496,09:38:49.639,92.0,211.0,92.12,209.08,7.08,Near a moving point,WP15,0.451,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,202,190,09:38:39.429,172.0,252.0,172.25,255.8,7.01,Near a moving point,WP07,0.398,96.86,245.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,146,126,09:38:37.293,578.0,235.0,578.23,240.46,6.97,Near a moving point,WP09,0.342,97.11,203.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,501,538,09:38:51.040,435.0,194.0,434.84,191.56,6.83,Near a moving point,WP12,0.684,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,539,595,09:38:52.942,438.0,143.0,438.43,139.2,6.7,Near a moving point,WP12,0.32,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,192,182,09:38:39.162,169.0,257.0,169.26,261.0,6.51,Near a moving point,WP07,0.378,96.69,245.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,603,884,09:39:02.585,165.0,307.0,164.36,302.08,6.42,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,300,295,09:38:42.932,362.0,368.0,362.3,369.6,6.39,Near a moving point,WP11,0.233,93.05,225.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,318,322,09:38:43.833,366.0,355.0,366.4,356.63,6.29,Near a moving point,WP11,0.546,93.47,225.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,411,455,09:38:48.271,394.0,259.0,393.86,257.49,6.28,Near a moving point,WP12,0.233,96.67,222.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,217,201,09:38:39.796,177.0,245.0,177.26,248.4,6.23,Near a moving point,WP07,0.268,97.1,244.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,413,457,09:38:48.338,395.0,257.0,395.3,256.05,6.18,Near a moving point,WP12,0.43,96.71,222.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,553,616,09:38:53.643,437.0,126.0,437.76,122.53,6.08,Near a moving point,WP12,0.6,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,464,507,09:38:50.006,84.0,213.0,83.85,210.91,6.07,Near a moving point,WP15,0.258,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,85,80,09:38:35.758,63.0,169.0,62.65,177.06,6.04,Near a moving point,WP04,0.411,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,240,225,09:38:40.597,337.0,391.0,337.37,393.78,6.0,Near a moving point,WP11,0.566,92.29,228.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,292,281,09:38:42.465,39.0,391.0,39.28,392.9,5.99,"Wall detail, unresolved",,,92.49,258.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,515,561,09:38:51.808,30.0,225.0,30.32,221.91,5.97,Near a moving point,WP15,0.572,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,583,785,09:38:59.282,248.0,271.0,248.09,266.0,5.93,Orange area,,,96.48,237.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,597,839,09:39:01.084,594.0,253.0,594.59,247.56,5.9,"Wall detail, unresolved",,,96.87,201.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,236,222,09:38:40.496,169.0,231.0,169.37,234.05,5.79,Near a moving point,WP07,0.32,97.57,245.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,573,743,09:38:57.881,242.0,265.0,241.64,260.79,5.77,Orange area,,,96.66,237.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,316,320,09:38:43.766,366.0,357.0,366.28,358.17,5.76,Near a moving point,WP11,0.836,93.42,225.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,328,334,09:38:44.234,116.0,248.0,115.99,248.47,5.72,Near a moving point,WP07,0.342,97.13,250.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,221,208,09:38:40.029,669.0,419.0,669.37,422.13,5.62,Bright strip,WP22,0.677,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,73,70,09:38:35.425,570.0,275.0,570.26,282.96,5.56,Near a moving point,WP09,0.332,95.73,204.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,42,40,09:38:34.424,80.0,188.0,80.28,197.51,5.54,Near a moving point,WP04,0.341,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,185,175,09:38:38.928,48.0,135.0,48.15,139.08,5.47,Near a moving point,WP04,0.624,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,203,191,09:38:39.462,255.0,255.0,255.31,258.54,5.37,Orange area,,,96.72,236.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,531,587,09:38:52.675,439.0,149.0,439.22,145.5,5.32,Near a moving point,WP12,0.63,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,548,609,09:38:53.409,438.0,132.0,438.32,128.4,5.31,Near a moving point,WP12,0.466,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,602,884,09:39:02.585,240.0,270.0,239.36,265.1,5.26,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,62,59,09:38:35.058,567.0,278.0,567.56,286.4,5.24,Near a moving point,WP09,0.086,95.62,204.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,90,84,09:38:35.892,574.0,268.0,574.27,275.13,5.23,Near a moving point,WP09,0.569,95.99,203.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,432,476,09:38:48.972,408.0,246.0,408.32,244.17,5.18,Near a moving point,WP12,0.392,97.09,220.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,238,224,09:38:40.563,169.0,231.0,169.1,234.08,5.16,Near a moving point,WP07,0.661,97.57,245.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,580,764,09:38:58.581,168.0,304.0,167.92,300.43,5.13,Orange area,,,95.41,245.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,207,193,09:38:39.529,174.0,250.0,174.45,253.42,5.12,Near a moving point,WP07,0.56,96.94,244.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,578,751,09:38:58.147,164.0,313.0,164.39,308.34,5.02,Orange area,,,95.16,245.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,575,745,09:38:57.947,163.0,313.0,163.89,308.48,5.0,Orange area,,,95.15,245.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,301,296,09:38:42.966,362.0,368.0,362.3,369.23,4.97,Near a moving point,WP11,0.081,93.07,225.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,415,458,09:38:48.371,395.0,257.0,395.62,255.37,4.97,Near a moving point,WP12,0.089,96.74,222.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,592,800,09:38:59.782,235.0,273.0,235.34,268.1,4.97,Orange area,,,96.42,238.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,607,896,09:39:02.986,235.0,278.0,235.12,271.93,4.94,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,399,420,09:38:47.103,36.0,277.0,36.27,276.22,4.92,Near a moving point,WP08,0.479,96.28,258.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,245,233,09:38:40.864,261.0,253.0,261.4,255.47,4.92,Orange area,,,96.82,235.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,475,513,09:38:50.206,78.0,215.0,78.04,212.92,4.91,Near a moving point,WP15,0.685,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,516,562,09:38:51.841,29.0,225.0,29.09,221.87,4.91,Near a moving point,WP15,0.447,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,75,72,09:38:35.492,571.0,275.0,571.51,282.84,4.91,Near a moving point,WP09,0.53,95.74,204.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,579,764,09:38:58.581,236.0,269.0,235.91,265.37,4.89,Orange area,,,96.51,238.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,39,38,09:38:34.357,81.0,188.0,81.25,197.72,4.84,Near a moving point,WP04,0.636,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,572,741,09:38:57.814,242.0,267.0,242.54,262.99,4.78,Orange area,,,96.58,237.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,198,187,09:38:39.329,170.0,254.0,170.31,257.47,4.76,Near a moving point,WP07,0.347,96.81,245.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,526,570,09:38:52.108,439.0,167.0,439.2,163.82,4.71,Near a moving point,WP12,0.156,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,344,346,09:38:44.634,370.0,333.0,370.33,333.6,4.69,Near a moving point,WP11,0.416,94.21,224.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,342,345,09:38:44.601,370.0,334.0,369.86,334.41,4.53,Near a moving point,WP11,0.231,94.19,224.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,565,706,09:38:56.646,481.0,416.0,481.27,411.79,4.5,Recurring narrow opening,,,91.62,213.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,255,240,09:38:41.097,160.0,225.0,160.22,227.52,4.47,Near a moving point,WP07,1.196,97.79,246.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,570,733,09:38:57.547,245.0,271.0,244.95,266.96,4.46,Orange area,,,96.45,237.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,331,337,09:38:44.334,114.0,248.0,114.27,248.35,4.45,Near a moving point,WP07,0.35,97.14,250.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,155,133,09:38:37.527,246.0,262.0,246.22,267.46,4.39,Orange area,,,96.44,237.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,267,255,09:38:41.598,341.0,385.0,341.45,387.09,4.38,Near a moving point,WP11,0.17,92.5,227.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,268,257,09:38:41.664,146.0,225.0,145.79,226.94,4.37,Near a moving point,WP07,0.219,97.82,247.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,28,24,09:38:33.890,565.0,274.0,566.35,287.15,4.3,Near a moving point,WP19,0.569,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,303,298,09:38:43.032,362.0,366.0,362.29,367.46,4.29,Near a moving point,WP11,0.755,93.12,225.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,410,454,09:38:48.238,393.0,259.0,393.43,257.73,4.29,Near a moving point,WP12,0.347,96.66,222.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,272,260,09:38:41.764,248.0,252.0,248.28,254.35,4.27,Orange area,,,96.86,237.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,35,30,09:38:34.090,85.0,191.0,86.11,201.6,4.04,Near a moving point,WP04,0.345,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,595,837,09:39:01.017,235.0,266.0,235.26,260.87,4.0,Orange area,,,96.66,238.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,72,69,09:38:35.391,570.0,276.0,570.44,283.92,3.88,Near a moving point,WP09,0.368,95.7,204.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,522,567,09:38:52.008,24.0,227.0,24.05,223.51,3.79,Near a moving point,WP15,0.56,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,305,308,09:38:43.366,329.0,320.0,329.09,321.49,3.77,"Wall detail, unresolved",,,94.63,228.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,596,838,09:39:01.050,594.0,255.0,594.32,250.59,3.77,"Wall detail, unresolved",,,96.77,201.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,291,281,09:38:42.465,150.0,232.0,150.22,233.85,3.7,Near a moving point,WP07,0.12,97.59,247.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,308,315,09:38:43.600,364.0,361.0,363.96,361.88,3.67,Near a moving point,WP11,0.466,93.3,225.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,568,714,09:38:56.913,246.0,279.0,246.09,274.62,3.6,Orange area,,,96.2,237.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,567,713,09:38:56.880,246.0,279.0,246.63,274.33,3.58,Orange area,,,96.21,237.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,293,284,09:38:42.565,358.0,374.0,358.3,375.82,3.57,Near a moving point,WP11,0.778,92.85,225.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,514,556,09:38:51.641,436.0,177.0,435.98,174.31,3.54,Near a moving point,WP12,0.351,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,278,265,09:38:41.931,345.0,382.0,345.23,383.86,3.49,Near a moving point,WP11,0.5,92.6,227.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,412,456,09:38:48.304,395.0,258.0,394.69,256.83,3.47,Near a moving point,WP12,0.071,96.69,222.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,38,37,09:38:34.324,81.0,189.0,82.0,198.79,3.44,Near a moving point,WP04,0.272,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,288,278,09:38:42.365,674.0,423.0,674.37,425.31,3.42,Bright strip,WP22,0.367,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,302,297,09:38:42.999,362.0,368.0,362.3,369.5,3.41,Near a moving point,WP11,0.747,93.06,225.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,24,21,09:38:33.790,561.0,274.0,565.19,288.97,3.4,Near a moving point,WP19,0.33,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,243,229,09:38:40.730,262.0,261.0,262.34,263.59,3.25,Orange area,,,96.55,235.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,589,795,09:38:59.616,376.0,36.0,376.71,31.32,3.18,Near a moving point,WP12,0.21,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,428,472,09:38:48.838,406.0,249.0,406.7,246.9,3.15,Near a moving point,WP12,0.594,97.0,220.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,29,25,09:38:33.923,564.0,274.0,566.66,286.97,3.14,Near a moving point,WP19,0.226,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,63,60,09:38:35.091,567.0,278.0,567.74,286.45,3.0,Near a moving point,WP09,0.175,95.62,204.5,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,588,794,09:38:59.582,377.0,35.0,376.98,30.77,2.92,Near a moving point,WP12,0.644,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,582,770,09:38:58.781,667.0,403.0,666.94,398.56,2.9,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,214,199,09:38:39.729,177.0,246.0,177.31,249.44,2.86,Near a moving point,WP07,0.361,97.06,244.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,68,65,09:38:35.258,69.0,176.0,69.37,184.09,2.78,Near a moving point,WP04,0.432,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,586,792,09:38:59.516,378.0,36.0,379.0,31.28,2.71,Near a moving point,WP12,0.34,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,598,859,09:39:01.751,237.0,274.0,236.48,268.81,2.71,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,270,259,09:38:41.731,22.0,109.0,22.53,110.58,2.58,Passing point nearby,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,77,74,09:38:35.558,572.0,274.0,572.21,281.6,2.55,Near a moving point,WP09,0.17,95.78,204.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,248,236,09:38:40.964,20.0,114.0,20.22,116.36,2.49,Near a moving point,WP04,0.597,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,609,902,09:39:03.186,236.0,279.0,235.35,270.95,2.47,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,108,94,09:38:36.226,573.0,264.0,573.28,270.65,2.42,Near a moving point,WP09,0.425,96.13,203.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,78,75,09:38:35.592,572.0,273.0,572.46,280.57,2.38,Near a moving point,WP09,0.076,95.81,204.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,110,96,09:38:36.292,573.0,263.0,573.26,269.62,2.33,Near a moving point,WP09,0.28,96.17,203.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,64,60,09:38:35.091,70.0,179.0,70.71,187.07,2.32,Near a moving point,WP04,0.532,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,584,790,09:38:59.449,380.0,37.0,380.54,32.47,2.3,Near a moving point,WP12,0.669,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,287,277,09:38:42.332,674.0,424.0,674.31,425.38,2.15,Bright strip,WP22,0.452,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,76,73,09:38:35.525,572.0,275.0,572.22,282.59,2.12,Near a moving point,WP09,0.636,95.75,204.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,298,289,09:38:42.732,250.0,239.0,250.16,240.6,2.01,Orange area,,,97.31,237.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,94,87,09:38:35.992,574.0,267.0,574.41,274.06,1.96,Near a moving point,WP09,0.262,96.02,203.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,554,616,09:38:53.643,134.0,291.0,134.49,287.37,1.87,"Wall detail, unresolved",,,95.86,248.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,345,347,09:38:44.667,369.0,333.0,369.58,333.13,1.83,Near a moving point,WP11,0.668,94.23,224.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,69,67,09:38:35.325,68.0,175.0,68.33,182.92,1.78,Near a moving point,WP04,0.474,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,65,61,09:38:35.124,70.0,179.0,70.39,187.47,1.71,Near a moving point,WP04,0.557,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,556,619,09:38:53.743,437.0,124.0,438.02,120.7,1.7,Near a moving point,WP12,0.777,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,244,231,09:38:40.797,166.0,229.0,166.03,231.85,1.64,Near a moving point,WP07,0.144,97.64,245.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,93,86,09:38:35.959,574.0,267.0,574.4,274.06,1.55,Near a moving point,WP09,0.522,96.02,203.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,150,129,09:38:37.393,669.0,420.0,669.36,425.47,1.5,Bright strip,WP22,0.357,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,309,316,09:38:43.633,364.0,360.0,364.2,361.22,1.49,Near a moving point,WP11,0.837,93.32,225.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,564,705,09:38:56.613,481.0,423.0,481.61,419.03,1.47,Recurring narrow opening,,,91.38,213.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,209,194,09:38:39.562,174.0,251.0,174.28,254.31,1.46,Near a moving point,WP07,0.692,96.91,244.8,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,317,321,09:38:43.800,366.0,356.0,366.43,356.37,1.45,Near a moving point,WP11,0.261,93.48,225.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,604,887,09:39:02.685,231.0,263.0,230.79,256.33,1.39,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,591,797,09:38:59.682,375.0,36.0,375.49,31.07,1.36,Near a moving point,WP12,0.44,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,99,90,09:38:36.092,59.0,163.0,59.13,170.04,1.34,Near a moving point,WP04,0.436,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,524,568,09:38:52.041,24.0,227.0,23.99,223.85,1.34,Near a moving point,WP15,0.067,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,266,254,09:38:41.564,341.0,385.0,340.98,387.64,1.32,Near a moving point,WP11,0.483,92.48,227.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,289,279,09:38:42.398,151.0,231.0,151.42,232.17,1.26,Near a moving point,WP07,0.333,97.64,247.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,587,793,09:38:59.549,378.0,37.0,378.62,31.73,1.26,Near a moving point,WP12,0.24,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,337,341,09:38:44.467,112.0,249.0,111.99,249.39,1.22,Near a moving point,WP07,0.364,97.11,251.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,74,71,09:38:35.458,571.0,275.0,571.31,282.87,1.14,Near a moving point,WP09,0.241,95.74,204.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,324,326,09:38:43.967,119.0,247.0,119.51,248.19,1.13,Near a moving point,WP07,0.5,97.14,250.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,585,791,09:38:59.482,379.0,36.0,379.15,31.35,1.12,Near a moving point,WP12,0.6,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,312,318,09:38:43.700,365.0,356.0,365.24,357.37,1.1,Near a moving point,WP11,0.73,93.45,225.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,167,144,09:38:37.894,59.0,147.0,59.15,151.69,1.07,Near a moving point,WP04,0.391,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,398,419,09:38:47.070,479.0,420.0,479.33,419.31,1.05,Recurring narrow opening,,,91.38,213.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,258,241,09:38:41.130,160.0,223.0,160.25,225.49,1.03,Near a moving point,WP07,0.192,97.85,246.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,590,796,09:38:59.649,375.0,36.0,375.68,30.79,1.03,Near a moving point,WP12,0.488,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,184,174,09:38:38.895,47.0,135.0,47.14,139.11,1.01,Near a moving point,WP04,0.914,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,321,324,09:38:43.900,119.0,246.0,119.26,247.34,0.99,Near a moving point,WP07,0.307,97.17,250.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,237,223,09:38:40.530,169.0,231.0,169.18,233.84,0.97,Near a moving point,WP07,0.192,97.58,245.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,26,23,09:38:33.857,563.0,274.0,565.51,287.24,0.95,Near a moving point,WP19,0.149,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,279,266,09:38:41.965,148.0,229.0,148.3,230.96,0.95,Near a moving point,WP07,0.277,97.68,247.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,322,325,09:38:43.933,119.0,248.0,119.39,248.22,0.89,Near a moving point,WP07,0.472,97.14,250.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,33,29,09:38:34.057,567.0,276.0,568.2,286.59,0.85,Near a moving point,WP19,0.62,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,117,102,09:38:36.492,571.0,262.0,571.5,268.38,0.83,Near a moving point,WP09,0.12,96.21,204.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,251,238,09:38:41.030,20.0,113.0,20.01,115.52,0.77,Near a moving point,WP04,0.508,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,66,63,09:38:35.191,70.0,177.0,69.77,185.88,0.68,Near a moving point,WP04,0.228,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,320,323,09:38:43.867,366.0,356.0,366.05,355.97,0.68,Near a moving point,WP11,0.275,93.49,225.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,71,68,09:38:35.358,68.0,175.0,68.56,182.83,0.65,Near a moving point,WP04,0.535,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,280,266,09:38:41.965,345.0,381.0,345.46,382.97,0.62,Near a moving point,WP11,0.331,92.63,227.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,311,317,09:38:43.666,121.0,246.0,121.32,246.81,0.62,Near a moving point,WP07,0.584,97.18,250.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,0,8,09:38:33.356,682.0,408.0,670.51,424.57,0.59,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,25,22,09:38:33.823,562.0,274.0,565.78,288.38,0.56,Near a moving point,WP19,0.644,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,37,36,09:38:34.290,83.0,189.0,83.15,199.01,0.55,Near a moving point,WP04,0.687,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,282,267,09:38:41.998,345.0,381.0,345.31,383.04,0.53,Near a moving point,WP11,0.27,92.63,227.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,131,116,09:38:36.960,59.0,157.0,59.09,163.07,0.53,Near a moving point,WP04,0.975,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,235,221,09:38:40.463,170.0,231.0,170.2,234.02,0.51,Near a moving point,WP07,0.481,97.57,245.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,612,918,09:39:03.720,672.0,417.0,671.26,411.56,0.49,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,576,747,09:38:58.014,238.0,271.0,237.81,266.89,0.48,Orange area,,,96.46,238.2,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,275,263,09:38:41.865,344.0,383.0,344.46,384.57,0.47,Near a moving point,WP11,0.426,92.58,227.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,211,195,09:38:39.596,175.0,249.0,175.31,252.85,0.45,Near a moving point,WP07,0.326,96.95,244.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,86,81,09:38:35.792,672.0,418.0,672.25,425.26,0.43,Bright strip,WP22,0.192,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,122,108,09:38:36.693,571.0,259.0,571.16,265.24,0.43,Near a moving point,WP09,0.564,96.31,204.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,70,68,09:38:35.358,569.0,276.0,569.71,284.0,0.42,Near a moving point,WP09,0.467,95.7,204.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,56,54,09:38:34.891,671.0,415.0,671.73,423.7,0.42,Bright strip,WP22,0.473,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,327,333,09:38:44.200,116.0,248.0,116.4,248.31,0.41,Near a moving point,WP07,0.256,97.14,250.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,601,880,09:39:02.452,166.0,307.0,165.37,301.74,0.41,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,242,227,09:38:40.663,338.0,389.0,338.22,391.57,0.39,Near a moving point,WP11,0.682,92.36,228.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,188,180,09:38:39.095,675.0,419.0,675.52,422.8,0.38,Bright strip,WP22,0.354,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,283,269,09:38:42.065,18.0,109.0,18.1,110.64,0.36,Near a moving point,WP04,0.291,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,148,127,09:38:37.327,670.0,419.0,670.53,424.29,0.34,Bright strip,WP22,0.816,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,171,157,09:38:38.328,676.0,420.0,676.41,424.61,0.32,Bright strip,WP22,0.713,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,97,88,09:38:36.025,575.0,267.0,575.16,274.02,0.32,Near a moving point,WP09,0.511,96.02,203.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,59,56,09:38:34.958,670.0,415.0,670.61,423.67,0.31,Bright strip,WP22,0.911,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,89,83,09:38:35.859,573.0,269.0,573.49,276.37,0.3,Near a moving point,WP09,0.28,95.95,203.9,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,325,327,09:38:44.000,119.0,248.0,119.0,248.0,0.28,Near a moving point,WP07,0.504,97.15,250.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,144,124,09:38:37.227,671.0,419.0,671.4,424.64,0.27,Bright strip,WP22,0.16,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,47,46,09:38:34.624,565.0,278.0,565.5,287.43,0.27,Near a moving point,WP09,0.108,95.59,204.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,88,83,09:38:35.859,62.0,167.0,62.28,174.38,0.22,Near a moving point,WP04,0.5,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,284,270,09:38:42.098,18.0,108.0,18.33,110.15,0.21,Near a moving point,WP04,0.358,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,290,279,09:38:42.398,674.0,424.0,674.29,425.37,0.2,Bright strip,WP22,0.729,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,286,276,09:38:42.298,673.0,423.0,673.49,425.08,0.19,Bright strip,WP22,0.257,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,611,917,09:39:03.686,652.0,373.0,648.16,364.78,0.19,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,599,860,09:39:01.784,236.0,273.0,236.34,268.88,0.18,Orange area,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,262,245,09:38:41.264,19.0,111.0,19.19,113.22,0.18,Near a moving point,WP04,1.044,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,212,196,09:38:39.629,175.0,249.0,175.33,252.11,0.17,Near a moving point,WP07,0.62,96.98,244.7,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,87,82,09:38:35.825,672.0,418.0,672.45,425.23,0.17,Bright strip,WP22,0.488,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,46,45,09:38:34.591,675.0,414.0,675.8,423.48,0.16,Bright strip,WP22,0.435,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,334,338,09:38:44.367,113.0,248.0,112.75,248.93,0.16,Near a moving point,WP07,0.567,97.12,251.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,116,101,09:38:36.459,571.0,262.0,571.41,268.37,0.15,Near a moving point,WP09,0.411,96.21,204.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,129,115,09:38:36.926,58.0,157.0,57.97,163.2,0.14,Near a moving point,WP04,0.125,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,172,159,09:38:38.394,677.0,421.0,677.39,425.2,0.14,Bright strip,WP22,0.41,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,102,91,09:38:36.125,59.0,163.0,58.84,170.33,0.13,Near a moving point,WP04,0.913,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,326,328,09:38:44.033,119.0,247.0,119.17,248.21,0.13,Near a moving point,WP07,0.583,97.14,250.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,358,361,09:38:45.134,672.0,423.0,672.47,422.98,0.13,Bright strip,WP22,0.48,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,256,240,09:38:41.097,674.0,419.0,674.5,421.47,0.13,Bright strip,WP22,0.433,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,61,58,09:38:35.024,100.0,375.0,100.35,383.41,0.13,Near a moving point,WP07,1.266,92.76,252.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,274,262,09:38:41.831,344.0,383.0,344.43,385.47,0.13,Near a moving point,WP11,0.74,92.55,227.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,362,363,09:38:45.201,674.0,423.0,674.23,422.66,0.12,Bright strip,WP22,0.313,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,250,237,09:38:40.997,20.0,113.0,20.28,115.74,0.12,Near a moving point,WP04,0.522,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,382,394,09:38:46.236,675.0,422.0,675.41,421.57,0.11,Bright strip,WP22,0.396,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,219,205,09:38:39.929,36.0,123.0,36.27,126.34,0.11,Near a moving point,WP04,1.067,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,226,212,09:38:40.163,671.0,419.0,671.41,422.15,0.11,Bright strip,WP22,0.44,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,132,116,09:38:36.960,674.0,418.0,674.39,423.97,0.11,Bright strip,WP22,0.875,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,22,20,09:38:33.756,673.0,411.0,676.44,427.05,0.11,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,265,249,09:38:41.397,21.0,111.0,21.06,112.88,0.11,Near a moving point,WP04,0.436,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,104,93,09:38:36.192,58.0,162.0,58.07,168.85,0.1,Near a moving point,WP04,0.504,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,271,260,09:38:41.764,146.0,227.0,146.26,229.34,0.1,Near a moving point,WP07,0.588,97.74,247.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,387,398,09:38:46.369,673.0,422.0,673.41,421.1,0.1,Bright strip,WP22,0.227,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,30,26,09:38:33.957,564.0,274.0,567.05,286.24,0.1,Near a moving point,WP19,0.385,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,45,42,09:38:34.490,676.0,414.0,676.53,423.81,0.1,Bright strip,WP22,0.624,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,43,41,09:38:34.457,676.0,414.0,676.99,423.6,0.1,Bright strip,WP22,0.842,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,92,86,09:38:35.959,674.0,419.0,674.58,426.04,0.1,Bright strip,WP22,0.136,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,81,77,09:38:35.658,670.0,417.0,670.33,424.45,0.09,Bright strip,WP22,0.496,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,52,52,09:38:34.824,672.0,414.0,672.69,422.84,0.09,Bright strip,WP22,0.745,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,48,47,09:38:34.657,674.0,414.0,674.39,423.1,0.09,Bright strip,WP22,0.396,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,128,114,09:38:36.893,675.0,418.0,675.26,423.96,0.09,Bright strip,WP22,0.936,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,319,323,09:38:43.867,120.0,248.0,120.0,247.84,0.08,Near a moving point,WP07,0.279,97.15,250.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,170,155,09:38:38.261,675.0,420.0,675.37,424.74,0.08,Bright strip,WP22,1.085,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,201,189,09:38:39.395,172.0,253.0,172.31,256.58,0.08,Near a moving point,WP07,0.212,96.83,245.0,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,234,220,09:38:40.430,171.0,232.0,171.16,235.21,0.08,Near a moving point,WP07,0.53,97.53,245.1,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,50,50,09:38:34.757,673.0,413.0,673.58,422.08,0.07,Bright strip,WP22,1.337,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,190,181,09:38:39.128,675.0,419.0,675.48,422.64,0.07,Bright strip,WP22,0.272,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,253,239,09:38:41.064,20.0,113.0,20.24,115.35,0.07,Near a moving point,WP04,0.067,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,352,357,09:38:45.001,671.0,423.0,671.48,422.98,0.07,Bright strip,WP22,0.479,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,197,186,09:38:39.295,673.0,418.0,673.31,422.04,0.07,Bright strip,WP22,0.865,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,137,120,09:38:37.093,673.0,418.0,673.38,423.62,0.07,Bright strip,WP22,1.063,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,60,57,09:38:34.991,100.0,375.0,100.37,383.82,0.06,Near a moving point,WP07,1.334,92.75,252.4,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,51,51,09:38:34.791,672.0,414.0,672.56,422.81,0.06,Bright strip,WP22,0.706,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,213,198,09:38:39.696,176.0,247.0,176.23,250.36,0.06,Near a moving point,WP07,0.511,97.03,244.6,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,49,49,09:38:34.724,673.0,414.0,673.6,423.2,0.06,Bright strip,WP22,0.212,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,281,267,09:38:41.998,149.0,229.0,149.14,231.07,0.06,Near a moving point,WP07,0.41,97.68,247.3,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,130,115,09:38:36.926,675.0,418.0,675.4,423.9,0.06,Bright strip,WP22,0.922,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,14,16,09:38:33.623,677.0,409.0,675.21,426.67,0.06,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,187,178,09:38:39.028,676.0,419.0,676.27,422.82,0.06,Bright strip,WP22,0.607,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,96,88,09:38:36.025,675.0,419.0,675.47,425.95,0.06,Bright strip,WP22,0.799,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,134,117,09:38:36.993,674.0,418.0,674.28,423.81,0.06,Bright strip,WP22,0.91,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,285,274,09:38:42.232,672.0,422.0,672.31,424.22,0.05,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,83,78,09:38:35.692,670.0,417.0,670.46,424.56,0.05,Bright strip,WP22,0.528,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,199,188,09:38:39.362,672.0,419.0,672.52,422.92,0.05,Bright strip,WP22,0.43,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,136,119,09:38:37.060,673.0,418.0,673.55,423.54,0.05,Bright strip,WP22,0.961,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,194,184,09:38:39.229,674.0,417.0,674.47,421.11,0.05,Bright strip,WP22,1.656,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,3,9,09:38:33.389,681.0,409.0,670.97,425.23,0.05,Bright strip,,,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,95,87,09:38:35.992,674.0,419.0,674.44,426.08,0.05,Bright strip,WP22,0.941,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,354,359,09:38:45.068,672.0,423.0,672.22,422.94,0.04,Bright strip,WP22,0.344,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,91,84,09:38:35.892,673.0,418.0,673.37,425.12,0.04,Bright strip,WP22,0.869,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,195,185,09:38:39.262,673.0,419.0,673.38,422.49,0.04,Bright strip,WP22,0.212,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,361,362,09:38:45.168,673.0,422.0,673.45,422.48,0.04,Bright strip,WP22,0.521,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,366,365,09:38:45.268,674.0,423.0,674.48,422.82,0.04,Bright strip,WP22,0.694,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,356,360,09:38:45.101,672.0,422.0,672.29,422.16,0.04,Bright strip,WP22,0.71,,,Single view. Unknown depth. Sightlines do not locate the source.
+R6387,365,364,09:38:45.235,674.0,422.0,674.23,422.4,0.04,Bright strip,WP22,0.765,,,Single view. Unknown depth. Sightlines do not locate the source.

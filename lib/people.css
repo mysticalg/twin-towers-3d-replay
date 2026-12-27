@@ -1,0 +1,82 @@
+#peopleBadge,#peopleLive,#peopleNav,#personPin,#personLayerHint{pointer-events:auto;font-variant-numeric:tabular-nums}
+#peopleBadge[hidden],#peopleLive[hidden],#peopleNav[hidden],#personPin[hidden],#personLayerHint[hidden]{display:none}
+#peopleBadge{display:flex;align-items:center;gap:8px;margin-top:8px;border-top:1px solid #d3f0f137;padding:6px 0 0;width:100%;color:#aaeddb;border-radius:0;line-height:1.26;font-size:12px;text-align:left;justify-content:flex-start}
+#peopleBadge output{font:11px var(--mono);color:#eff4ef;margin-left:auto;letter-spacing:-.03em}
+#peopleBadge i{display:inline-block;font:700 13px var(--type);margin-top:-5px}
+#peopleBadge[aria-expanded=true] i{transform:rotate(180deg);margin-top:3px}
+#peopleBadge:hover span{text-decoration:underline;color:#effff7}
+#peopleLive,#peopleNav,#personLayerHint{z-index:5;position:absolute;color:#f3f8f8;background:#102732f2;border:1px solid #bdede040;box-shadow:0 4px 16px #0d283a22;border-radius:10px}
+#peopleLive{left:22px;width:252px;padding:8px 13px 11px;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain;font-size:12px}
+.lifeHead,.lifeLine,.lifeActions,.lifeFilters,#lifeButtons,#peopleNav>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:7px}
+#peopleLive .lifeHead{margin:0 0 7px;font-size:13px;font-weight:640}
+#peopleLive .lifeHead button:first-child{padding:0;color:#adf1dd}
+#hideCounter{font-size:19px;line-height:1;padding:1px 3px;color:#bbd9d8}
+#peopleLive .lifeLine{line-height:1.7;font-size:11.8px}
+#peopleLive hr{margin:8px 0 6px;border:none;border-top:1px solid #96cbc93d}
+#peopleLive .lifeLine b,.lifeLine b{font-weight:630;font-variant-numeric:tabular-nums}
+#peopleLive .lifeLine span,#peopleLive .lifeTotals span{color:#cededd}
+#peopleLive .lifeTotals{border-bottom:1px solid #abcece2b;padding-bottom:8px}
+.lifeTotals{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-variant-numeric:tabular-nums}
+.lifeTotals>div>span{font-size:11.5px;display:block}
+.lifeTotals>div>b{display:block;font:550 19px/1.28 var(--mono);letter-spacing:-.045em;margin-top:3px}
+.lifeBuilding{margin:5px 0 6px}
+.lifeMeter{margin:2px 0 4px;height:3px;background:#b9cfc938;border-radius:2px;overflow:hidden}
+.lifeMeter i{display:block;height:100%;border-radius:1px;background:#96dec7}
+#peopleLive #lossDetail{width:100%;padding:0}
+#peopleLive #lossDetail span,#peopleLive #lossDetail b{color:#ffdfb1}
+#peopleLive #lossDetail:hover span{text-decoration:underline}
+#lifeFoot{margin:4px 0 9px;color:#c3d4d8;line-height:1.32;font-size:10.7px}
+.lifeActions{flex-wrap:wrap;justify-content:flex-start}
+#peopleLive .lifeActions button,#peopleNav button,#personLayerHint{background:#ffffff12;color:#b3f5de;line-height:1.3;font-size:12px;font-weight:590;padding:6px 10px}
+#peopleLive .lifeActions button{flex:1}
+#peopleLive .lifeActions button:last-child{flex:1.6;background:#32635e;color:white}
+#peopleLive button:hover,#peopleNav button:hover,#personLayerHint:hover{background:#437671}
+#peopleNav{bottom:18px;left:50%;transform:translate(-50%,0);width:min(336px,calc(100% - 28px));padding:8px 10px;line-height:1.25;z-index:4}
+#peopleNav>div:first-child{gap:4px}
+#peopleNav>div:first-child button{font-size:17px;line-height:1;padding:3px 8px}
+#peopleNav #lifeWhich{flex:1;font-size:12px;font-weight:670;color:#f4faf7;line-height:1.42;white-space:nowrap}
+#peopleNav #lifeClose{background:transparent;color:white}
+#lifeState{text-align:center;font-size:11.8px;color:#f9deb1;margin:6px 0 7px}
+#lifeButtons{gap:4px}
+#lifeButtons button{font-size:11.4px;flex:auto;padding:5px 6px;white-space:nowrap}
+#personLayerHint{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:#112932de;white-space:nowrap}
+#personPin{position:absolute;z-index:3;top:0;left:0;font-size:11px;font-weight:630;white-space:nowrap;background:#16343bed;color:#ffdeac;padding:5px 7px;border:1px solid #edc89e94;box-shadow:0 2px 6px #0b22334d}
+#personPin:before{content:"";position:absolute;right:100%;top:50%;display:block;width:22px;border-top:1px solid #ffd99d;transform:rotate(-40deg);transform-origin:right center}
+#world:has(#peopleNav:not([hidden])) :is(#decks,#deckPoint){display:none!important}
+#world:has(#peopleNav:not([hidden])) #orbitHint,#world:has(#personLayerHint:not([hidden])) #orbitHint{display:none}
+#world.compact #peopleLive{left:12px;width:236px}
+#world.compact #peopleBadge{font-size:11px;margin-top:5px;padding-top:4px}
+#world.compact #peopleSummary{font-size:10px}
+#world.thin #peopleSummary,#world.thin #peopleBadge i{display:none}
+#world.thin #peopleBadge{margin-top:3px}
+#world.thin #peopleNav{bottom:4px;padding:4px 6px}
+#world.thin #lifeState{margin:3px 0}
+#peopleLive.short #lifeRows,#peopleLive.short hr{display:none}
+#peopleLive.short .lifeTotals>div>b{font-size:15px;margin:1px 0}
+#peopleLive.short .lifeHead{margin-bottom:1px}
+#peopleLive.short #lifeFoot{font-size:10px}
+#peopleLive.short .lifeLine{line-height:1.48}
+#peopleLive.short .lifeActions button{padding:4px 6px}
+.dayTabs.lifeTabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lifePage .big{padding:14px 18px;background:#15343d;color:white;border-radius:9px;margin-bottom:13px}
+.lifePage .big>div>span{color:#c9e4df;font-weight:590;font-size:13px}
+.lifePage .big>div>b{font-size:25px}
+.lifePage .lifeLine{font-size:13px;line-height:1.6}
+.lifeProjection{background:#edf4f1;padding:11px 16px 4px;border-radius:8px}
+.lifePage .lifeBuilding{margin:0 0 5px}
+.lifePage .lifeProjection .lifeTotals{padding:10px 0;margin:7px 0 0;border-top:1px solid #c4d7d0}
+.lifeProjection .lifeTotals>div{padding:6px 11px;border-radius:5px;background:white}
+.lifeProjection .lifeMeter i{background:#238c77}
+#modalBody .lifeProjection h3,#modalBody .lifePage .dayDatum h3{margin:3px 0 6px}
+.lifePage .lifeActions{margin:11px 0 16px;justify-content:flex-start}
+.lifePage .lifeActions button{background:#e0ece7;color:#1f524f;padding:9px 11px;line-height:1.3;font-size:13px;font-weight:625;border-radius:7px}
+.lifePage .lifeActions button:hover{background:#c4ddd6}
+.lifeFilters select{flex:1;min-width:0}
+#lifeInfo{padding:11px 14px}
+#lifeInfo .lifeLine{color:#235c53;font-weight:615}
+#modalBody #lifeInfo p{font-size:13.3px}
+#lifeInfo p:empty{display:none}
+#lifeOptions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:13px;font-size:12.5px}
+#lifeOptions label{display:flex;gap:6px;align-items:center}
+#lifeOptions input{accent-color:#137460}
+@media(max-width:620px){.lifeFilters{gap:4px}#modalBody .lifeFilters select{padding:6px 3px;font-size:12px}.lifePage .lifeTotals{gap:6px}.lifePage .lifeLine,.lifePage .lifeActions button{font-size:12px}#lifeOptions{grid-template-columns:1fr}.lifeProjection .lifeTotals{grid-template-columns:1fr}.lifeProjection .lifeTotals .lifeLine{font-size:12px}#peopleLive{left:10px!important}#peopleNav{bottom:7px}}

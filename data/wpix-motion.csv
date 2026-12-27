@@ -1,0 +1,24 @@
+﻿code,direction,method,first,last,observed,dx,dy,note
+WP01,Down,fields,333,373,40,-0.6,286.5,A small feature descends against smoke and then a lighter wall. Its contrast changes sign. The last usable point remains above the ground.
+WP02,Down,fields,215,241,25,8.5,108.6,A separate short descent next to the broken edge. The hanging strip farther right remains visible.
+WP03,Up,fleck,0,71,61,4.3,-85.5,A faint point rises in the upper-left area.
+WP04,Up,fleck,0,283,273,-83.7,-113.0,A small bright point crosses the left wall edge and continues upward.
+WP05,Up,fleck,18,57,39,-12.7,-8.1,A short sequence in the smoke near the top.
+WP06,Across,fleck,85,109,25,-26.2,-6.6,A separate segment near the upper edge.
+WP07,Up,fleck,36,371,312,-18.3,-135.8,"A small bright point rises across the cladding, changes direction and drifts left. Several apparent pulses fall on this path."
+WP08,Across,fleck,398,456,52,-47.9,18.9,A bright point moves left near the frame boundary.
+WP09,Up,fleck,43,162,103,22.9,-139.6,A small point moves upward near the corner.
+WP10,Up,fleck,162,295,107,46.9,-130.5,A second faint track rises into the smoke.
+WP11,Up,fleck,193,361,151,39.1,-81.7,A bright point crosses a row of windows.
+WP12,Up,fleck,384,833,381,-32.9,-270.0,A point rises through the darker area and crosses the upper edge of the wall.
+WP13,Across,fleck,325,563,237,-513.7,49.0,A point sweeps from right to left near the top of the picture. It passes through many of the strongest light-change detections.
+WP14,Across,fleck,431,522,71,-176.3,-2.3,A point moves away from the bright area toward the left.
+WP15,Across,fleck,473,570,78,-91.4,26.5,"A faint point moves left, above a second path."
+WP16,Across,fleck,476,549,42,-58.2,24.5,A point drifts diagonally across the dark region.
+WP17,Down,fleck,671,707,23,-2.6,21.4,Small contrast changes move down in a short interval.
+WP18,Across,fleck,805,890,60,-69.2,-30.1,A short track moves left in front of the wall.
+WP19,Up,fleck,5,32,28,5.8,-25.5,A point moves from the top of a bright column into the darker gap. Its last few samples nearly stop. WP09 starts nearby after a gap.
+WP20,Up,fleck,302,370,54,-35.9,-25.1,A faint intermittent point passes upward in front of the windows and then turns left.
+WP21,Across,fleck,885,911,22,14.7,-5.4,A separate short segment near the top of the picture. Its relation to the end of WP12 is uncertain.
+WP22,Local,strip,35,845,744,-7.7,-3.2,The bright tip of a narrow strip changes position and brightness near the right edge. It stays near the same height and appears separate from the passing points.
+WP23,Down,fields,826,846,8,8.0,55.6,Three brief pairs or runs of bright points align on a downward path. Both fields show the points. Continuity across the two gaps is uncertain.

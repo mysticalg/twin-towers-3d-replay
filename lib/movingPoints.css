@@ -1,0 +1,27 @@
+#sourceHead #traceOpen{background:#245450;color:#e8fcf8;font-weight:610;font-size:12px;line-height:1.2;padding:5px 7px;white-space:nowrap}
+#sourceHead #traceOpen[hidden],.filmPoint[hidden],#filmSight[hidden]{display:none}
+#clipImage .filmPoint,#world #filmSight{position:absolute;display:block;left:0;top:0;width:26px;height:26px;margin:-13px 0 0 -13px;background:transparent;padding:0;z-index:3;border:none;border-radius:50%;pointer-events:auto;cursor:pointer}
+#clipImage .filmPoint:hover,#clipImage .filmPoint:focus-visible,#world #filmSight:hover{outline:2px solid #b7fbf1;background:#75e8c624}
+#world #filmSight{width:18px;height:18px;margin:-9px 0 0 -9px;border:2px solid #ffe0a3;box-shadow:0 0 0 1px #1a3037aa,inset 0 0 0 1px #1a3037aa}
+.dayTabs[aria-label=Study]{grid-template-columns:1.27fr .93fr 1fr .71fr .9fr}
+.traceIntro,.tracePick,.traceFacts,.traceMap{display:flex;gap:10px;align-items:center}
+#modalBody .traceIntro h3{margin:0}
+.traceIntro div{flex:1}
+.traceIntro .traceAtlas{color:#115954;font-weight:645;white-space:nowrap}
+.tracePick{margin:9px 0;font-size:13px;font-weight:600}
+.tracePick select{font-size:13px;min-width:0;flex:1 0 0}
+.tracePick label{min-width:39px}
+.tracePick select:last-child{flex:1.6}
+.traceFacts{font:12px/1.55 var(--mono);gap:3px 12px;flex-wrap:wrap}
+.traceMap{margin:8px 0 12px;gap:16px}
+.traceMap canvas{border-radius:5px;width:132px;max-width:39%;height:auto}
+.traceMap>div{min-width:0;flex:1;display:grid;gap:4px;font-size:12px;font-weight:540}
+.traceMap input{width:100%;accent-color:#11665e}
+.traceMap output{font:12px/1.45 var(--mono)}
+#pointLink,#visitPoint{justify-self:start;padding:4px 8px;background:#205951;color:#fff;white-space:nowrap;font-size:12px}
+#lightDetail .dayLinks{margin-bottom:12px;align-items:center}
+@media(max-width:560px){.traceIntro{display:block;margin-bottom:12px}.dayTabs[aria-label=Study] button{font-size:11px;padding:6px 1px;letter-spacing:-.025em}.tracePick{gap:4px}.tracePick label{min-width:32px}.tracePick select{padding:5px;font-size:12px}.traceMap{gap:9px}.tracePick select:last-child{flex:1.4}}
+@media(max-width:405px){.dayTabs[aria-label=Study]{grid-template-columns:repeat(3,1fr)}#sourceHead:has(#traceOpen:not([hidden])) b{display:none}}
+#candidateLink{font:12px var(--mono);color:#aeefdf;white-space:nowrap;max-width:40%;overflow:hidden;text-overflow:ellipsis;text-decoration:none;background:#204547;border-radius:4px;padding:4px 7px}
+#candidateLink:hover{text-decoration:underline}
+@media(max-width:820px){#sourceHead:has(#candidateLink:not([hidden])) b{display:none}#candidateLink{font-size:10.5px}}

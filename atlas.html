@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Review changes in brightness and apparent downward motion in historical footage. Check seven original samples and open available times in the replay.">
+<link rel="icon" href="assets/mark.svg"><title>Footage index · Twin Towers replay</title>
+<link rel="stylesheet" href="lib/atlas.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img alt="" src="assets/mark.svg" width="35" height="35"><b>Twin Towers</b><span>3D replay</span></a><nav><a href="index.html#study=motion">Tracks</a><a href="docs/motion.html">How to read</a><a href="docs/guide.html">Field guide</a></nav></header>
+<main>
+<section class="top"><div><small>11 September 2001 &nbsp; / &nbsp; Image review</small><h1>Footage index</h1></div><p>Compare changes across seven samples. A passing speck, a reflection or a broadcast graphic can trigger several detections. The totals count image records, not confirmed events or people.</p></section>
+<div id="status" role="status">Opening the image index…</div>
+<section id="app" hidden>
+<div class="filters">
+<div class="line"><label class="q">Recording<input type="search" id="search" placeholder="Code or source name" autocomplete="off"></label>
+<label>Detection<select id="type"><option value="">Both types</option><option value="0">Light changes</option><option value="1">Downward tracks</option></select></label>
+<label>Evidence<select id="scope"><option value="available">With images</option><option value="linked">Timed to replay</option><option value="all">All records</option><option value="wp">WPIX reviewed</option><option value="wpNear">WPIX · matches</option><option value="wpOther">WPIX · unpaired</option></select></label>
+<label>Screen<select id="filter"><option value="">No further filter</option><option value="clear">Higher contrast, quieter areas</option><option value="busy">Busy background</option><option value="near">Near a downward track</option><option value="long">Longer descents</option><option value="isolated">Light · no nearby track</option></select></label>
+<button class="reset" id="reset">Reset</button></div>
+<details id="extra"><summary>Frames, region and priority</summary><div class="line numeric">
+<label>First frame<input type="number" min="0" id="lo" placeholder="Any"></label><label>Last frame<input type="number" min="0" id="hi" placeholder="Any"></label><label>Left · px<input type="number" min="0" id="left" placeholder="0"></label><label>Right · px<input type="number" min="0" id="right" placeholder="Width"></label><label>Top · px<input type="number" min="0" id="up" placeholder="0"></label><label>Bottom · px<input type="number" min="0" id="down" placeholder="Height"></label><label>Priority ≥<input type="number" id="min" min="0" max="100" step="0.1" placeholder="0"></label>
+</div><p>Coordinates and frame limits apply to the reference sample in the original image. Crops shown below are stabilised. Priority sets review order. It is not a probability.</p></details>
+</div>
+<div class="summary"><b id="total"></b> <span id="tally"></span><button id="download">Export filtered CSV ↓</button></div>
+<div class="body">
+<aside><div class="rail"><label>Order<select id="sort"><option value="rank">Priority ↓</option><option value="key">Recording · frame</option><option value="duration">Frame span ↓</option></select></label><div><button id="older" aria-label="Previous page">‹</button><span id="pages"></span><button id="newer" aria-label="Next page">›</button></div></div>
+<div id="list" role="list" aria-label="Detections"></div>
+</aside>
+<article id="review">
+<div class="title"><div><small id="meta"></small><h2 id="record"></h2><div id="ref"></div></div>
+<div id="nav"><button id="prev" aria-label="Previous detection">↑</button><button id="next" aria-label="Next detection">↓</button><button id="copy">Copy link</button></div></div>
+<div id="classify" class="tags"></div>
+<div class="viewer">
+<div id="pics"><div><div class="plate"><canvas width="616" height="360" id="scene" aria-label="Reference image and native pixel locations"></canvas></div><span id="contextTitle"></span></div>
+<div><div class="plate"><canvas width="360" height="360" id="crop" aria-label="Stabilised crop for the selected sample"></canvas></div><span id="detailTitle"></span></div></div>
+<div id="samples"></div>
+<div class="controls"><button id="prior" aria-label="Previous sample">‹</button><button id="play">Play samples</button><button id="after" aria-label="Next sample">›</button><label><input id="marks" type="checkbox" checked> Marks</label><label><input id="pixels" type="checkbox"> Pixels</label><span id="stamp"></span></div>
+</div>
+<p id="imageNote"></p><div class="recordLinks"><a id="replay" class="primary" href="index.html">Compare in replay ↗</a><a id="nearLink" href="index.html" hidden></a><button id="oneClip">Only this source</button><button id="trailCSV">Sample data ↓</button></div>
+<p id="comment"></p>
+<div id="measures"></div>
+<details id="trajectory"><summary id="readings">Measured coordinates</summary><div class="table"><table><thead><tr><th>Frame</th><th>Local</th><th>X · px</th><th>Y · px</th><th>EDT est.</th></tr></thead><tbody id="sampleData"></tbody></table></div></details>
+</article>
+<div id="empty" hidden><h2>No matches</h2><p>Try a wider frame range or clear a filter.</p></div>
+</div>
+<footer><p id="local"></p><p>↑ ↓ change records. ← → step through the seven samples. Space plays the samples at equal intervals. Original frame spacing varies.</p></footer>
+</section>
+</main>
+<script>window.SiteStudy={}</script>
+<script src="lib/inflate.js"></script><script src="data/CLIPS.js"></script><script src="data/WPMOVE.js"></script>
+<script src="lib/atlasData.js"></script><script src="lib/atlas.js"></script>
+</body></html>

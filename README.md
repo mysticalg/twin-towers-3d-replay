@@ -8,10 +8,13 @@ An interactive study of the World Trade Center in Lower Manhattan on September 1
 
 ## Using the study
 
-Press **Space** to start or pause. Choose a chapter to jump through the day. Drag the scene to orbit, scroll to zoom, and use Shift-drag to move the centre. Click a label for the measurements and limits behind it. **Day studies** opens the plume, WTC 7 window charts, Infraspection recordings and soot catalogue. Press **5** for the afternoon or **6** to start shortly before the east penthouse moves. **Footage** opens a comparison clip. **Methods** links to the guide and source tables. The link button copies the current view.
+Press **Space** to start or pause. Choose a chapter to jump through the day. Drag the scene to orbit, scroll to zoom, and use Shift-drag to move the centre. Click a label for the measurements and limits behind it. **Day studies** opens the plume, WTC 7 window charts, Infraspection recordings and soot catalogue. The Tracks tab links observations directly to source frames. **People** opens a population estimate. Its optional 3D records include sensitive material about people who fell. The anonymous figures, paths and final positions are illustrative. Press **5** for the afternoon or **6** to start shortly before the east penthouse moves. **Footage** opens a comparison clip. **Methods** links to the guide and source tables. The link button copies the current view.
 
 | Starting point | What to inspect |
 | --- | --- |
+| [Anonymous records](https://mysticalg.github.io/twin-towers-3d-replay/docs/people.html) | Fall observations, estimated evacuation and the limits of location and time estimates |
+| [Light and motion](https://mysticalg.github.io/twin-towers-3d-replay/docs/motion.html) | WPIX frame comparisons, 23 visible-light paths and 22 infrared traces |
+| [Footage index](https://mysticalg.github.io/twin-towers-3d-replay/atlas.html#scope=linked) | Filter or export candidates. Among 441,120 proposals there are 21,723 timed links. These include repeated frames and false detections. |
 | [North opening](https://mysticalg.github.io/twin-towers-3d-replay/#t=35913&view=nOpening&rate=1) | Visible slab edges through the north wall |
 | [South section](https://mysticalg.github.io/twin-towers-3d-replay/#t=35579&view=sSection&layers=altSouth~1,deckAt~13.43&rate=60) | Floors 79–83, their level references, and the cut depth |
 | [Riesman comparison](https://mysticalg.github.io/twin-towers-3d-replay/#t=35941.4024&clip=U003&view=match&rate=0.25&loop=35939.45,35945.8) | Northeast corner at the start of the South Tower collapse |
