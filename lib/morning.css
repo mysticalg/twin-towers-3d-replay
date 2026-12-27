@@ -1,0 +1,25 @@
+#arrivalTimes{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:6px;margin:6px 0 0;border-top:1px solid #7da7ad44;padding-top:6px}
+#arrivalTimes[hidden]{display:none}
+#arrivalTimes button{font-size:12px;padding:5px 2px;background:none;border:0;color:#b4efdd;cursor:pointer;font-weight:600}
+#arrivalTimes button:hover{color:white;text-decoration:underline}
+#evPane .morningPair>button,#evPane .morningPair #evLand{margin:0;padding:6px 9px;width:auto;flex:1 1 50%;white-space:nowrap}
+#amReview{font-size:14px;line-height:1.45}
+#amReview small{display:block;font-size:12px;line-height:1.5}
+#amReview button{min-width:0;white-space:normal;display:flex;justify-content:center;flex-direction:column;text-align:center;align-items:center;gap:0;padding:8px;border:1px solid #62868455;background:#538e8a13;color:inherit;cursor:pointer;border-radius:7px;font:inherit;font-size:13px;font-weight:600}
+#amReview button:hover{background:#55999530}
+#amReview button[aria-pressed=true],#amReview #amOutside{background:#15695e;color:white}
+#amReview .amTabs,#amReview .amCounts,#amReview .amChoices,#amReview .amSlots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#amReview .amChoices{grid-template-columns:repeat(2,minmax(0,1fr));margin:.55em 0}
+#amReview .amSlots{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+#amReview .amSlots button{padding:6px 1px;font-size:12px}
+#amReview .amTime,#amReview .amEnds{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;gap:10px;margin:10px 0}
+#amReview .amEnds{margin:0 0 7px}
+#amReview .amTime b{font:600 23px ui-monospace,monospace;letter-spacing:-.6px}
+#amReview .amCounts{font-size:12px;padding-top:8px;border-top:1px solid #62868447}
+#amReview .amCounts strong{display:block;font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums}
+#amGraph{display:block;width:100%;height:auto;overflow:visible;cursor:crosshair;margin:9px 0 0}
+#amScrub{display:block;accent-color:#26887b;cursor:pointer;width:100%;margin:0}
+#amReview #amTotal{font-size:13px;line-height:1.55;margin:.8em 0}
+#amClue{margin:1em 0 .7em;font-size:13px;padding:.1em 0 .1em 10px;border-left:3px solid #c8a264}
+#amReview button small{display:block;white-space:normal;font-size:11px;margin-top:2px;font-weight:500}
+@media(max-width:530px){#amReview .amSlots{grid-template-columns:repeat(3,minmax(0,1fr))}#amReview .amTime{font-size:11px}#amReview .amCounts{font-size:11px}#amReview .amCounts strong{font-size:18px}#amReview button{font-size:12px;padding:6px}#arrivalTimes{gap:3px}#arrivalTimes button{font-size:11px}}
