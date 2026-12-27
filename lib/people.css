@@ -80,3 +80,21 @@
 #lifeOptions label{display:flex;gap:6px;align-items:center}
 #lifeOptions input{accent-color:#137460}
 @media(max-width:620px){.lifeFilters{gap:4px}#modalBody .lifeFilters select{padding:6px 3px;font-size:12px}.lifePage .lifeTotals{gap:6px}.lifePage .lifeLine,.lifePage .lifeActions button{font-size:12px}#lifeOptions{grid-template-columns:1fr}.lifeProjection .lifeTotals{grid-template-columns:1fr}.lifeProjection .lifeTotals .lifeLine{font-size:12px}#peopleLive{left:10px!important}#peopleNav{bottom:7px}}
+
+#world #personLayerHint:not([hidden]){display:flex;align-items:center;gap:3px;padding:3px 4px;max-width:calc(100% - 16px);z-index:9;left:auto;right:14px;transform:none;background:#102a33ef}
+#world #personLayerHint button{padding:6px 8px;line-height:1.3;font-size:12px;font-weight:600;white-space:nowrap;min-height:29px;border-radius:6px;color:#d6e8eb;background:transparent}
+#world #personLayerHint :is(#fallNow,#sillFollow){background:#2d5a58;color:#b1f8e4}
+#world #personLayerHint button:hover,#world #personLayerHint button:focus-visible{background:#427873;color:#fff}
+#world:has(#personLayerHint:not([hidden])) #brand3{display:none}
+#world:has(#personLayerHint:not([hidden])) #evInsideLink{bottom:62px}
+@media(max-width:1140px){
+ #world:has(#decks:not([hidden])) #personLayerHint:not([hidden]){bottom:72px}
+ #world:has(#decks:not([hidden])):has(#personLayerHint:not([hidden])) #evInsideLink{bottom:119px}
+}
+@media(max-width:725px){
+ #world #personLayerHint:not([hidden]){bottom:7px;right:7px;gap:2px}
+ #world:has(#decks:not([hidden])) #personLayerHint:not([hidden]){bottom:60px}
+ #world #personLayerHint button{font-size:11px;padding:4px 6px}
+ #world #personLayerHint:has(#sillFollow:not([hidden])):has(#fallNow:not([hidden])) #fallReview{display:none}
+}
+#world #personLayerHint [hidden],#world:has(#dkSection:not([hidden])) #personLayerHint,#world.inSoot #personLayerHint,#world.inRays #personLayerHint,#world.inTherm #personLayerHint{display:none!important}
