@@ -96,3 +96,26 @@
 #evTiming[hidden]{display:none}
 #evStatus{max-width:calc(100% - 28px);white-space:normal;text-align:center}
 @media(max-width:660px){#evTiming{font-size:10px}}
+
+#egGroundBar{display:flex;z-index:12;position:absolute;left:50%;bottom:64px;max-width:calc(100% - 24px);transform:translateX(-50%);align-items:center;gap:16px;padding:6px 7px 6px 13px;background:#122833ed;color:#e4f1f3;border-radius:12px;border:1px solid #7d9fa657;box-shadow:0 5px 20px #10262945;line-height:1.36;white-space:nowrap;user-select:none}
+#egGroundBar[hidden],#egGroundBar [hidden]{display:none}
+#egModelTag{display:block;font-size:12px;font-weight:670;color:#ffd0b5}
+#egGroundKey{display:flex;align-items:center;gap:6px;color:#dfebea;font-size:11px}
+#egGroundKey i,#egGroundKey em{width:8px;height:8px;background:#ff786c;border-radius:50%}
+#egGroundKey em{border-radius:0;width:7px;height:7px;transform:rotate(45deg);background:#ffc996;margin-left:6px}
+#egGroundKey.mainOnly{display:none}
+.egContactButtons{display:flex;gap:5px}
+#egGroundBar button{font-size:12px;font-weight:620;padding:8px 10px;color:#e0ecef;background:#344e58;border-radius:7px;border:none}
+#egGroundBar button:first-child,#egGroundBar button:hover,#egGroundBar button:focus-visible{background:#367065;color:#b5fae5}
+#egGroundBar button:focus-visible{outline:2px solid #ffcd89}
+@media (max-width:970px) and (min-width:661px){#evPane:not(.egMini)~#egGroundBar{left:12px;transform:none;max-width:calc(100% - 365px);flex-wrap:wrap;gap:4px}}
+@media (max-width:660px){#egGroundBar{bottom:55px;padding:6px 9px;gap:8px}#egGroundBar button{padding:7px 6px;font-size:11px}#egModelTag,#egGroundKey{font-size:10px}#egGroundKey{gap:4px}#evPane:not(.egMini)~#egGroundBar{display:none}}
+@media (max-width:395px){#egGroundBar{flex-direction:column;gap:4px}.egContactSummary{display:flex;align-items:center;gap:13px}}
+@media(max-height:415px){#egGroundBar{bottom:7px;gap:8px}#egGroundBar button{padding:6px;font-size:11px}}
+@media (min-width:971px) and (min-height:500px){
+ #egGroundBar:not(.egIsolated){left:19px;transform:none;top:104px;bottom:auto;display:flex;flex-direction:column;align-items:stretch;gap:7px;padding:11px}
+ #egGroundBar:not(.egIsolated) .egContactSummary{display:flex;align-items:flex-start;flex-direction:column;gap:4px}
+ #egGroundBar:not(.egIsolated) .egContactButtons{display:grid;grid-template-columns:1fr 1fr}
+ #egGroundBar:not(.egIsolated) #egGroundMap{grid-column:1/-1}
+}
+#egGroundBar[hidden]{display:none!important}
