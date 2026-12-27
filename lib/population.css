@@ -127,6 +127,17 @@
  .whoResults button small{font-size:11px}
  .personBook .egActions label{width:100%}
 }
+.personBook .whoFilters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.personBook .whoFilters button{border:1px solid #bbd2d2;color:#254a4a;background:#f3f9f8;border-radius:6px;font:inherit;font-weight:600;font-size:13px;padding:7px 10px;cursor:pointer}
+.personBook .whoFilters button:hover{background:#e3f3ee}
+.personBook .whoFilters button[aria-pressed="true"]{background:#135f56;color:#fff;border-color:#135f56}
+#evCard .egActions button[hidden],.personBook .egActions button[hidden]{display:none}
+#evTags button.storyTag.lastReport:before{background:transparent;border:1px solid currentColor}
+@media(max-width:620px){.personBook .whoFilters{gap:4px}.personBook .whoFilters button{padding:5px 7px;font-size:12px}.personBook label:has(#evLabels),.personBook label:has(#evPrior){width:auto}}
+#evCard.accountCard .egActions[hidden]{display:none}
+#evCard.accountCard .atFloor{padding-top:7px;font-size:12px;color:#bad7d7}
+#evCard.accountCard .atFloor button{background:none;color:#acedd7;padding:1px 3px;text-align:left;font-size:12px;text-decoration:underline;line-height:1.4}
+#evCard.accountCard .atFloor button:hover{color:#fff}
 
 #evPane #evNames:before{background:#88e5ce}
 #evCard.accountCard .storyTitle{display:flex;width:100%;min-width:0;text-align:left}
