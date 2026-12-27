@@ -98,3 +98,10 @@
  #world #personLayerHint:has(#sillFollow:not([hidden])):has(#fallNow:not([hidden])) #fallReview{display:none}
 }
 #world #personLayerHint [hidden],#world:has(#dkSection:not([hidden])) #personLayerHint,#world.inSoot #personLayerHint,#world.inRays #personLayerHint,#world.inTherm #personLayerHint{display:none!important}
+
+#world #personLayerHint #dustFigure {border:1px solid #a9d2d1ad;color:#d1f6ee}
+#world #personLayerHint #dustFigure[aria-pressed=true] {background:#a1e8d8;color:#133d43;border-color:transparent}
+@media(max-width:840px){
+ #world #personLayerHint:has(#dustFigure:not([hidden])):has(:is(#fallNow,#sillFollow):not([hidden])) #fallReview{display:none}
+ #world #personLayerHint:has(#dustFigure:not([hidden])):has(#sillFollow:not([hidden])) #fallNow{display:none}
+}
