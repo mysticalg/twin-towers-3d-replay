@@ -52,6 +52,13 @@
 }
 @media(max-width:355px){#walkRack #walkMode{display:none} #walkRack #walkFlight{min-width:35px}}
 
+#walkStairs {display:flex;gap:3px;flex-wrap:wrap}
+#pop #walkStairs h3 {width:100%;margin:8px 0 3px}
+#pop #walkStairs button {flex:1 1 auto;min-width:36px;text-align:center;justify-content:center;white-space:nowrap;padding:7px 3px;color:#b7e5dd;background:#274650;font-variant-numeric:tabular-nums}
+#pop #walkStairs button:is(:focus-visible,:hover) {background:#35616a;color:#fff}
+#pop #walkStairs button[data-stair$="+"]{color:#afe0fc}
+#pop #walkStairs button[data-stair^="A"]:not(:first-of-type){margin-left:5px}
+
 #world #signalLink{position:absolute;z-index:5;top:0;left:0;padding:6px 10px;min-height:31px;line-height:1.15;border:1px solid #91c6bf9c;border-radius:7px;box-shadow:0 1px 5px #1028314d;color:#aeefe0;background:#20363ef2;font-size:13px;font-weight:650;white-space:nowrap;cursor:pointer}
 #world #signalLink:hover,#world #signalLink:focus-visible{background:#37595d;color:white}
 #modal .signalKind{font-weight:700;color:#146b60}
