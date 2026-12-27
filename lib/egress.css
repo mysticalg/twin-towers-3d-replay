@@ -1,0 +1,94 @@
+/* Operations menu and 3D evacuation controls */
+#operations{display:flex;gap:9px;align-items:center;border-top:1px solid #cffaff2e;margin-top:7px;padding-top:7px;pointer-events:auto;line-height:1}
+#operations button{padding:4px 0;color:#bbebe0;line-height:1.13;font-size:12px;font-weight:600;min-width:0;white-space:nowrap}
+#operations button:hover{color:#fff;text-decoration:underline}
+#operations [hidden],#operations[hidden],#world.evActive :is(#compass,#peopleBadge,#operations,#dayNote,#viewers,#locationTag,#floorReveal,#brand3,#orbitHint,#sourceBound,#peopleLive,#personPin,#personLayerHint,#peopleNav,#decks,#deckPoint,#peopleTag,#pins,#marks,#swScaleNotice,#delta,#whereNow),#studio.comparing #operations{display:none!important}
+#world.evActive #clockBlock{min-width:auto;padding:10px 14px}
+#world.evActive #space{cursor:grab}
+#world.evActive #space:active{cursor:grabbing}
+#evPane,#evCard,#evStatus,#evBottom,#evTags{position:absolute;color:#f2faf8;z-index:9;line-height:1.3;user-select:none}
+#evPane,#evCard,#evStatus,#evLegend,#evWellBar{background:linear-gradient(105deg,#10272df5,#19313bf2);border:1px solid #abcad235;border-radius:13px;box-shadow:0 7px 22px #05151e38}
+#evPane{right:19px;top:17px;padding:13px;width:min(361px,48%);max-height:calc(100% - 93px);overflow:auto;overscroll-behavior:contain}
+.egTop,.egParts,.egModes,.egActions,.egControls,.egMeta,#evChoose,#evWellBar,#evLegend,#evStats{display:flex;align-items:center;justify-content:space-between;gap:6px}
+:is(#evPane,#evCard,#evBottom) :is(button,select){color:#dceeed;border:0;background:#334c56a8;border-radius:6px;padding:7px 9px;font-size:12px;font-weight:600;line-height:1.3}
+:is(#evPane,#evCard,#evBottom) button:is(:hover,:focus-visible),#evTags button:hover{background:#466776;color:white}
+:is(#evPane,#evCard,#evBottom) button[aria-pressed=true],#evCard .egActions button:first-child,#evLibrary{background:#386761;color:#a4f1d8}
+#evPane select option{background:#16323b}
+#evPane .egTop #evMin{font-size:15px;font-weight:680;background:transparent;padding-left:0;display:flex;gap:12px}
+#evPane .egTop #evBack{color:#a9e6d8}
+#evPane .egModes{margin:10px 0 8px;gap:4px}
+#evPane .egModes button{flex:1 0 auto;padding:7px 5px}
+#evTower,#evChoose{flex:1;min-width:0}
+#evChoose select{min-width:0;flex:1}
+#evStats{padding:12px 2px;gap:12px}
+#evStats>div{flex:1}
+#evStats small,#evCard small,.egMeta{font-size:11px;color:#adc6cd;font-weight:500}
+#evStats b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+.egControls button{flex:1 0 auto}
+#evPane .egMeta button,.egMeta a{color:#b5d0d4;background:transparent;padding:10px 1px 0;font-size:11px}
+#evPane.egMini{width:auto;padding:6px 11px}
+#evPane.egMini #evTools,#evPane:not(.egMini) #evCompact{display:none}
+#evCompact button{width:100%;margin-top:4px}
+#evCard{left:20px;bottom:22px;width:245px;padding:12px;max-height:calc(100% - 108px);overflow:auto}
+#evCard p{margin:5px 0 3px;font-size:14px;line-height:1.38}
+#evCard .egTop{font-size:13px;font-weight:630;color:#b0f0d4}
+#evCard .egTop button{padding:1px 6px;font-size:18px}
+#evCard .egActions{margin-top:10px}
+#evCard a {color:#a7e5d5}
+#evBottom{bottom:15px;left:50%;transform:translateX(-50%);max-width:calc(100% - 35px);display:flex;flex-direction:column;align-items:center;gap:7px}
+#evBottom #evWellBar{padding:4px}
+#evWellBar button{white-space:nowrap;color:var(--key)}
+#evBottom #evLegend{padding:9px 14px;gap:6px;font-size:11px;white-space:nowrap;background:#0d212bee}
+#evLegend span{margin-right:6px}
+#evLegend i,#evCard i,#egChecks i{display:inline-block;border-radius:50%;background:var(--t);height:9px;width:9px;flex:none}
+#evCard:not([hidden])+#evBottom{left:auto;right:18px;transform:none;align-items:flex-end;max-width:calc(100% - 310px)}
+#evTags{inset:0;pointer-events:none;z-index:5;overflow:hidden}
+#evTags button{position:absolute;top:0;left:0;pointer-events:auto;border:1px solid #a6e4e86b;line-height:1.26;font-size:12px;font-weight:600;box-shadow:0 2px 9px #0004;color:#e7faf5;background:#112e38e6;white-space:nowrap;padding:5px 9px;border-radius:6px;max-width:260px;overflow:hidden;text-overflow:ellipsis}
+#evTags .egPick{color:#ffe298;border-color:#ffe298b0}
+#evTags .egStair0{color:#9bf3df}#evTags .egStair1{color:#ffd895}#evTags .egStair2{color:#a8d8ff}
+#evStatus{cursor:pointer;font-size:13px;top:19%;left:18px;width:180px;padding:11px;text-align:left;color:#ffda9f}
+#modal .evDialog{display:grid;gap:14px;max-width:100%;font-size:14px}
+.evDialog p{margin:0;line-height:1.57}
+.evDialog label{display:flex;align-items:center;gap:8px;cursor:pointer}
+.evDialog input[type=checkbox]{accent-color:#29685e;height:16px;width:16px}
+.evDialog .egActions{flex-wrap:wrap;justify-content:start}
+#egChecks,.egQuick,#egSearch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#egChecks label{padding:7px;background:#e9f0ef;border-radius:8px}
+#egChecks label button{margin-left:auto;padding:4px 6px}
+#egSearch{grid-template-columns:1.05fr 1.1fr .9fr .78fr}
+#egSearch>*,.evDialog :is(input,select){min-width:0;border:1px solid #b7c9ca;border-radius:7px;padding:9px;background:white;color:#223e49}
+.evDialog button{padding:9px 13px;font-weight:620;font-size:13px;background:#dbe9e8;color:#25454d;border-radius:8px;text-align:left}
+.evDialog button:hover{background:#c9e5df}
+.evDialog .egActions button:first-child{background:#29655b;color:white}
+.evResults{display:grid;gap:4px;max-height:39vh;overflow:auto;overscroll-behavior:contain}
+.evResults button{display:grid;align-items:center;grid-template-columns:85px 1fr 18px;background:#edf3f3;line-height:1.35}
+.evResults button small{display:block;font-weight:450;padding-top:3px;font-size:12px}
+.evDialog time{color:#386860;font-size:12px;font-weight:650;font-variant-numeric:tabular-nums}
+.egQuick time{display:inline-block;margin-right:10px}
+.egQuick button{padding:11px 12px}
+@media(max-width:1110px){#evBottom #evLegend span{display:none}#evLegend:before{content:'Roles';font-size:11px}#evBottom #evLegend{gap:7px}#evPane{right:12px;top:12px}}
+@media(max-width:830px),(max-height:650px){
+ #evCard{left:10px;bottom:10px;padding:9px;width:218px}#evCard p{font-size:12px}
+ #evPane{width:min(328px,55%);padding:9px 10px}#evStats{padding:7px 1px}
+ #evPane .egModes button{font-size:11px}#evBottom{bottom:10px}#evStatus{width:135px;font-size:11px}
+ #operations{gap:7px}#operations button{font-size:11px}
+}
+@media(max-width:660px){
+ #world.evActive #clockBlock{padding:8px 9px;top:10px;left:9px}
+ #world.evActive #reading{font-size:18px}#world.evActive #reading span{font-size:13px}
+ #evPane{right:8px;top:60px;width:min(342px,calc(100% - 16px));max-height:calc(100% - 128px)}
+ #evPane.egMini{top:9px;right:9px;padding:5px 7px;max-width:52%}
+ #evPane .egTop #evMin{font-size:12px;gap:5px}#evPane .egTop #evBack{font-size:10px;padding:5px}
+ #evCard{max-height:43%;width:min(250px,calc(100% - 22px));bottom:52px}
+ #evPane:not(.egMini)~#evCard{display:none}
+ #evCard:not([hidden])+#evBottom,#evBottom{left:50%;right:auto;transform:translateX(-50%);align-items:center;max-width:calc(100% - 20px)}
+ #evCard:not([hidden])+#evBottom #evWellBar:not([hidden])+#evLegend{display:none}
+ #evStatus{left:8px;top:90px}
+ #egSearch,#egChecks{grid-template-columns:repeat(2,minmax(0,1fr))}#egChecks{grid-template-columns:1fr}.egQuick button{padding:8px}
+ #operations{gap:5px;flex-wrap:wrap}#operations button{font-size:10px}
+}
+@media(max-height:510px){
+ #evBottom #evLegend{display:none}#evPane{max-height:calc(100% - 40px)}#evCard{width:226px;bottom:9px}#evCard small{display:none}
+}
+@media(max-width:490px){#operations{max-width:145px;gap:4px;justify-content:space-between}}
+@media(max-width:366px){#world.evActive #clockBlock .zone{display:none}#evPane .egModes button{padding:5px 4px}#evPane .egModes{gap:2px}}
