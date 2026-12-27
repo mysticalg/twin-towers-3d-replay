@@ -52,5 +52,10 @@
 }
 @media(max-width:355px){#walkRack #walkMode{display:none} #walkRack #walkFlight{min-width:35px}}
 
+#world #signalLink{position:absolute;z-index:5;top:0;left:0;padding:6px 10px;min-height:31px;line-height:1.15;border:1px solid #91c6bf9c;border-radius:7px;box-shadow:0 1px 5px #1028314d;color:#aeefe0;background:#20363ef2;font-size:13px;font-weight:650;white-space:nowrap;cursor:pointer}
+#world #signalLink:hover,#world #signalLink:focus-visible{background:#37595d;color:white}
+#modal .signalKind{font-weight:700;color:#146b60}
+@media(max-width:669px){#world #signalLink{font-size:12px;padding:6px 8px}}
+
 #walkAir{width:100%;margin-top:8px}
 #walkAir[aria-pressed=true]{color:#a4e5d4;background:#315553}
