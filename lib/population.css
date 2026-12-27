@@ -156,3 +156,13 @@
 .windowStory .winToggles{padding:12px;background:#e7f4f1;border-radius:8px;display:grid;gap:7px}
 #world.evActive #evPane .popAccess button{white-space:nowrap;padding-inline:2px}
 @media(max-width:660px){#evPane #evConditions{font-size:10px;flex-wrap:wrap}}
+
+#evInsideLink{display:flex;align-items:center;gap:14px;position:absolute;z-index:10;left:50%;bottom:16px;transform:translateX(-50%);white-space:nowrap;border-radius:10px;padding:11px 15px;background:#172f38f2;color:#c9e4e3;box-shadow:0 3px 16px #0c202945;font:500 13px/1.25 system-ui;border:1px solid #8ac9be66}
+#evInsideLink b{color:#9cf2d7}
+#evInsideLink:hover,#evInsideLink:focus-visible{background:#254a54;border-color:#9cf2d7}
+#evInsideLink[hidden],#evPane #evOutNow[hidden]{display:none}
+#evPane .egMeta button#evOutNow{color:#a5f0d9}
+@media(max-width:670px){#evInsideLink{bottom:60px;gap:7px;font-size:11px;padding:9px 11px}}
+
+#evConditions .voidPane{background:#281e31;outline:1px solid #c69eb8b0}
+#evConditions{flex-wrap:wrap}
