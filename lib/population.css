@@ -177,3 +177,14 @@
 
 #evConditions .voidPane{background:#281e31;outline:1px solid #c69eb8b0}
 #evConditions{flex-wrap:wrap}
+
+.windowStory .nwStudy{padding:13px 16px 15px;background:#e3f1ef;border-left:3px solid #19756b;border-radius:9px}
+.windowStory .nwStudy h3{margin-top:0;color:#194a46}
+.windowStory .nwStudy small{display:block;line-height:1.44;margin-top:9px;color:#365758}
+.windowStory .nwStudy .egActions{gap:6px;flex-wrap:wrap;margin-top:7px}
+.windowStory .nwStudy .egActions button{padding:7px 10px}
+.windowStory .nwStudy #evArrivals{color:white;background:#186a62}
+@media(max-width:540px){
+ .windowStory .nwStudy{padding:10px}
+ .windowStory .nwStudy .egActions button{flex:1 1 auto;font-size:13px;white-space:normal}
+}
