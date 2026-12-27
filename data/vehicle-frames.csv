@@ -1,0 +1,33 @@
+﻿Key,Stop,Clip key,Source filename,Decoded frame (zero-based),Raster width,Raster height,Left,Top,Right,Bottom,Visual reading
+E55,1,R1148,CBS-Net Dub3 21.avi,1440,720,480,109,246,319,365,The white 55 on the cab and hose at the curb are visible against the base of the North Tower.
+E55,1,R5136,WCBS Dub2_22.avi,810,720,480,5,249,284,387,A second transfer of the same camera sequence. It does not give a second viewing angle.
+L6,1,R1148,CBS-Net Dub3 21.avi,1440,720,480,473,202,718,402,The side of the aerial reads 6 Truck and Chinatown. The camera looks south along the west face of WTC 1.
+L20,1,R1148,CBS-Net Dub3 21.avi,1296,720,480,398,4,677,455,The cab on the right shows a large 20. Engine 55 is ahead at the curb.
+L20,1,R1148,CBS-Net Dub3 21.avi,1068,720,480,213,23,631,359,The rear steering cab and the ladder trailer. The camera advances beside it toward the tractor marked 20.
+L20,1,R5136,WCBS Dub2_22.avi,0,720,480,394,10,718,448,"Same walk, transferred on the WCBS dub. No new vehicle is counted."
+SQ18,1,R1148,CBS-Net Dub3 21.avi,1248,720,480,0,116,198,449,Squad 18 is painted on the cab at the left edge.
+SQ18,1,R1148,CBS-Net Dub3 21.avi,1068,720,480,1,137,178,315,The rear compartment also reads Squad 18. The steering cab of the adjacent ladder is visible on the right.
+L5,1,R1148,CBS-Net Dub3 21.avi,120,720,480,342,110,539,285,An aerial cab marked 5 is visible to the right of the van. Vehicles are partly superimposed in this view.
+E1,1,R1148,CBS-Net Dub3 21.avi,288,720,480,368,146,709,300,The white 1 and the exposed pump controls establish the vehicle type.
+R1,1,R1148,CBS-Net Dub3 21.avi,708,720,480,405,157,717,274,The rescue body and side lettering are seen behind the police car. Comparison with the two response maps supports a provisional match.
+L3,1,R1148,CBS-Net Dub3 21.avi,396,720,480,206,172,396,305,Candidate only. The high rear ladder and location are consistent with the museum account. The rear lettering is indistinct.
+PD-W,1,R1148,CBS-Net Dub3 21.avi,708,720,480,344,201,715,405,"Blue and white side stripe, blue and red light bar and police door marking."
+ST-W,1,R1148,CBS-Net Dub3 21.avi,288,720,480,162,225,348,343,Dust-covered civilian-style sedan by the scaffolding.
+FD-W,1,R1148,CBS-Net Dub3 21.avi,120,720,480,83,168,241,309,The red fire vehicle with the rear open is in front of the two larger trucks.
+FD-R,1,R1148,CBS-Net Dub3 21.avi,924,720,480,354,235,712,430,"The sedan is visible beneath the walkway, between the police car and the squad."
+AM-W,1,R1147,CBS-Net Dub3 20.avi,264,720,480,358,211,670,394,An ambulance faces the camera to the right of a pumper. The enclosed north bridge is visible behind the vehicles.
+AM54,1,R1152,CBS-Net Dub3 25.avi,300,720,480,8,26,590,460,The medical box is on its side. The North Tower’s exterior columns appear at the upper left.
+AM54,1,R1152,CBS-Net Dub3 25.avi,150,720,480,17,35,660,457,The underside and axle establish the orientation. The rotation in 3D is approximate.
+VAN1,1,R1153,CBS-Net Dub3 26.avi,864,720,480,59,32,534,427,A van with red lights and a dust-covered windscreen. Part of the vehicle behind is visible at the right.
+ES2,1,R1134,CBS-Net Dub3 07.avi,384,720,480,0,6,200,304,The foreground lettering reads ESS 2. The boat carrier is a different truck behind it.
+ESB,1,R1134,CBS-Net Dub3 07.avi,432,720,480,30,10,668,360,An inflatable boat is stowed on the white NYPD truck. The two vehicles on the adjacent frames are separate.
+ESB,1,R1134,CBS-Net Dub3 07.avi,384,720,480,195,19,525,276,The roof-mounted boat is visible next to the foreground ESS 2 truck.
+ESC,1,R1134,CBS-Net Dub3 07.avi,144,720,480,357,157,712,291,The smaller police vehicle is stopped at the tape. The truck with the boat is farther back.
+W-TOW,1,R1132,CBS-Net Dub3 05.avi,450,720,480,238,40,718,474,"The towing boom, warning bar and recovery gear can be seen on the back."
+L24,1,R4956,WABC Dub1 52.avi,0,720,480,174,65,481,316,The rear-mount ladder faces the camera. The front bumper reads 24. The rest of the line continues along the median.
+L13,1,R4956,WABC Dub1 52.avi,195,720,480,111,21,719,384,The pan brings the cab number 13 into view. The 24 and 13 are separate vehicles.
+L21,1,R4911,WABC Dub1 07.avi,285,720,480,0,20,468,427,The side of the cab reads 21. The rolled hose and folded ladder are visible as the truck passes.
+L21,1,R4911,WABC Dub1 07.avi,90,720,480,174,96,364,298,Earlier in the shot the open truss crossing is visible behind the approaching truck.
+E74,1,R1133,CBS-Net Dub3 06.avi,600,720,480,388,52,718,477,The rear number 74 appears below a bed of folded hose. The pedestrian sign is farther along the median.
+E305,1,R5117,WCBS Dub2_03.avi,1980,720,480,0,91,404,478,The cab number 305 is visible on the left. The operator is looking toward the open truss bridge.
+MB-W,1,R5117,WCBS Dub2_03.avi,1560,720,480,0,173,420,478,City bus with a blue stripe on the left. A vehicle number is not clear.

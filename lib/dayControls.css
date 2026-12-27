@@ -67,7 +67,15 @@
 :is(#stBar,#irTest,#irPlate) button{font-size:12px;padding:6px 9px;min-height:32px}
 :is(#stBar,#irTest,#irPlate) button:hover{background:#496768}
 :is(#stBar,#irTest,#irPlate) button[aria-pressed=true]{background:#255751;color:#b1f5e3}
+#stBar{max-width:calc(100% - 12px);width:max-content;align-items:stretch;z-index:6}
+#stBar button{line-height:1.25}
 #stRead{color:#ffdf98}
+#wideST{margin-bottom:8px}
+@container(max-width:390px){
+ #stBar{max-width:calc(100% - 6px);padding:2px}
+ #stBar button{padding-inline:3px}
+ #stRead{max-width:76px}
+}
 :is(#stBar,#irTest,#irPlate) #stDone{font-size:19px;line-height:1}
 .sootWhich{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px}
 .optsST{display:flex;flex-direction:column;gap:5px;margin-bottom:12px;font-size:13px}

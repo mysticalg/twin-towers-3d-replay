@@ -1,0 +1,85 @@
+/* Vehicle register, shared by both the wide orbit and street close-ups. */
+#operations{flex-wrap:wrap;row-gap:4px}
+#operations #showTraffic{color:#ffc898}
+#vehicleCard,#vehicleTag,#vehicleMapFlag{
+ position:absolute;z-index:16;pointer-events:auto;
+ background:rgba(26,49,58,.96);color:#f4f7f7;
+ border:1px solid #ffffff36;box-shadow:0 5px 16px #0c1d2221;
+ border-radius:12px;text-align:left;font-family:inherit
+}
+#vehicleCard{top:70px;right:19px;width:294px;max-width:calc(100% - 26px);max-height:calc(100% - 88px);padding:14px;overflow:auto;overscroll-behavior:contain;font-size:12.5px;line-height:1.45;scrollbar-width:thin}
+#vehicleCard[hidden],#vehicleTag[hidden],#vehicleMapFlag[hidden],.vfDialog [hidden]{display:none!important}
+#vehicleCard .vfTop{display:flex;justify-content:space-between;align-items:center;color:#c1d9df;font-weight:600;gap:8px}
+.vfDot{display:inline-block;width:.73em;height:.73em;border-radius:3px;margin-right:.58em;box-shadow:0 0 0 1px #708a932e;vertical-align:1px}
+#vehicleCard .vfDot{border:1px solid #fff9}
+#vehicleCard h3{color:#fff;font-weight:650;line-height:1.21;font-size:19px;letter-spacing:-.4px;margin:5px 0 4px}
+#vehicleCard h4{color:#fff;font-weight:650;line-height:1.26;font-size:14px;letter-spacing:-.14px;margin:5px 0}
+#vehicleCard p{margin:6px 0 8px;color:#f0f4f5}
+#vehicleCard button,#vehicleCard a{font-size:inherit;font-weight:600;color:#afead8;cursor:pointer;padding:5px 7px;border-radius:6px;background:#ffffff10;font-family:inherit;line-height:1.4;text-decoration:none;display:inline-block;text-align:left}
+#vehicleCard button:hover,#vehicleCard a:hover,#vehicleCard button[aria-pressed=true]{background:#a1e4ca31;color:#fff}
+#vehicleCard #vfClose{height:23px;width:23px;flex-shrink:0;padding:0;text-align:center;font-size:16px;line-height:1}
+#vfState,.vfTime{color:#bfdae0;font-size:11.5px;line-height:1.5;font-variant-numeric:tabular-nums}
+#vfState{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+#vehicleCard .vfTools{display:flex;gap:5px;margin:10px 0 12px;border-bottom:1px solid #c5dadd38;padding-bottom:12px;flex-wrap:wrap}
+.vfTools button{flex:auto;text-align:center!important}
+.vfHead,.vfEvidence{font-size:11px;color:#b4d4dc;font-weight:600;letter-spacing:.22px}
+.vfHead{margin:13px 0 5px}
+.vfEvidence b{color:#f2c28d}
+.vfStops{display:grid;gap:3px}
+#vehicleCard .vfStops button{display:flex;gap:9px;align-items:baseline}
+.vfStops time{font-variant-numeric:tabular-nums;min-width:41px;color:#ffe2ae;font-size:11px}
+.vfLinks{display:flex;gap:4px;flex-wrap:wrap}
+#vehicleCard .vfLinks>*{font-size:11.5px}
+#vehicleCard .vfWhy{margin-top:11px;font-size:11.5px;background:none;padding:0;text-decoration:underline}
+#vehicleTag{top:0;left:0;max-width:235px;color:#ffe5bc;font-size:12px;font-weight:650;text-align:center;cursor:pointer;border-radius:7px;background:#172f38ef;border-color:#f2c28d99;padding:5px 9px;line-height:1.35;z-index:8;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#vehicleMapFlag{bottom:15px;left:50%;transform:translateX(-50%);padding:8px 13px;font-weight:650;color:#ffcf99;font-size:12px;cursor:pointer;z-index:19;white-space:nowrap}
+#modalBody .vfDialog{display:grid;grid-template-columns:minmax(0,1fr);gap:13px;min-width:0}
+.vfDialog .vfTabs,.vfResults,.vfSearch,#vfGuide{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.vfDialog .vfTabs button[aria-pressed=true]{background:#1c645b;color:#fff}
+#vfGuide{font-size:13px;color:#49636b;line-height:1.5;align-items:baseline}
+#vfGuide span{flex:1 1 320px}
+#vfGuide a{display:inline-block}
+#modalBody .vfSearch :is(input[type=search],select){border:1px solid #c1cfce;background:#fdfefd;border-radius:8px;color:#163d45;padding:9px;font:inherit;font-size:13px;min-width:0;max-width:100%}
+.vfSearch input[type=search]{flex:1 1 145px}
+.vfSearch label{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600}
+.vfSearch label input{accent-color:#217264}
+.vfResults{justify-content:space-between;border-top:1px solid #d4dfdf;padding-top:11px}
+#vfRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,316px),1fr));gap:8px}
+#modalBody button.vfRow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;padding:13px;text-align:left;line-height:1.26;background:#f8fbfa;border:1px solid #d3dfdc;color:#153943;border-radius:9px;align-content:start;font-size:13px;font-weight:500;max-width:100%;white-space:normal}
+#modalBody button.vfRow:hover,#modalBody button.vfRow:focus-visible{background:#e7f3ee;border-color:#3f8b79}
+.vfRow div,.vfRow span:not(.vfGo){grid-column:1/-1;overflow-wrap:anywhere}
+.vfRow div{font-size:15px}
+.vfRow small{color:#587179;font-size:11.5px;grid-column:1/-1}
+.vfRow time{font-size:11.5px;font-variant-numeric:tabular-nums}
+.vfGo{color:#177363;font-size:12px;font-weight:700}
+.vfImage{max-width:100%;max-height:54vh}
+@media(max-width:920px){#vehicleCard{width:250px;right:10px;top:65px;max-height:calc(100% - 79px)}}
+@media(max-width:700px){#vehicleCard{top:auto;bottom:7px;max-height:min(38%,276px);width:min(336px,calc(100% - 20px));right:10px;padding:10px 12px}#vehicleCard h3{font-size:16px}#vehicleCard .vfTools{margin:7px 0;padding-bottom:7px}#vehicleTag{font-size:11px}#vehicleMapFlag{top:7px;bottom:auto;left:7px;transform:none;font-size:10px}}
+@media(max-height:520px) and (min-width:701px){#vehicleCard{top:48px;max-height:calc(100% - 54px);font-size:11px;padding:8px 11px;width:220px}}
+@media(max-width:510px){#modalBody .vfSearch input[type=search]{flex-basis:100%}#modalBody .vfSearch select{flex:1 1 43%;font-size:12px}}
+#vehicleCard #vfFrame{background:#ffe0ab;color:#25414a;display:block;width:100%;margin:8px 0 2px;text-align:center;padding:8px}
+.vfProof{position:relative;max-width:min(100%,65vh);width:570px;justify-self:center}
+.vfProof img{display:block;border-radius:6px;width:100%}
+.vfRect{position:absolute;box-shadow:0 0 0 1px #10262f,0 0 0 2px #fcde953d;border:2px solid #feda82;border-radius:5px;pointer-events:none}
+.vfSwitch{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#modalBody .vfSwitch button[aria-pressed=true],#modalBody .vfSwitch #vfReturn{color:#fff;background:#195d56}
+#modalBody .vfDialog p{line-height:1.52;margin:0}
+#modalBody .vfDialog small{line-height:1.44;color:#536a70}
+#modalBody .vfDialog h4{margin:6px 0 10px;font-size:14px}
+.vfFollow{display:flex;gap:5px;align-items:center;justify-content:space-between}
+#vehicleCard .vfFollow button{padding:4px 6px}
+#vehicleCard .vfFollow button[aria-pressed=true]{color:#a7efd8;background:#35635f}
+@media(min-width:1080px){#operations{justify-content:space-between;gap:3px 6px;max-width:none}#operations button{font-size:11.5px;letter-spacing:-.16px}}
+@media(max-width:1079px) and (min-width:701px){#operations{gap:5px 11px;max-width:192px}}
+@media(max-width:700px){#vehicleMapFlag{top:auto;bottom:calc(min(38%,276px) + 13px);left:50%;transform:translateX(-50%);font-size:10px;padding:6px 9px}}
+@media(min-width:701px){#modal:has(.vfDialog){width:min(850px,calc(100% - 56px))}#modal .vfDialog #vfRows{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vfRelated{padding:10px 0;border-top:1px solid #d7e0df}
+.vfRelated small{display:block;color:#4c666c;margin-bottom:6px}
+#modalBody .vfRelated button{font-size:12px;padding:6px 10px;text-align:left;background:#e9f1ef;color:#155c52;border:1px solid #c4dbd5}
+#modalBody .vfRelated button:hover{background:#d7e9e6}
+.vfKey{margin-left:8px;font-size:10px;color:#6f8383;font-variant-numeric:tabular-nums;letter-spacing:.6px}
+#modalBody button.vfUnavailable{background:#f5f5ee;border-color:#e0ded1}
+#modalBody .vfUnavailable .vfGo{color:#775927}
+#vfCount{font-size:13.5px;line-height:1.4}
+@media(max-width:470px){.vfTabs{gap:4px!important}#modalBody .vfTabs button{font-size:11.5px;padding:6px}}
+#vehicleCard .vfEvidence{line-height:1.4}
