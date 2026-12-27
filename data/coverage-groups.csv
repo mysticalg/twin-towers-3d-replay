@@ -1,0 +1,6 @@
+tower,last_documented_floors,identified_n,mean_percent,median_percent,sd_percent,study_cutoff,source
+1,92 and higher,764,37.33,20,36.53,2021-09-11,"Adams et al. 2022 Table 2. DOI 10.1016/j.forsciint.2022.111440"
+2,77 and higher,390,34.01,15,35.6,2021-09-11,"Adams et al. 2022 Table 2. DOI 10.1016/j.forsciint.2022.111440"
+1,91 and below,86,76.19,95.5,32.4,2021-09-11,"Adams et al. 2022 Table 2. DOI 10.1016/j.forsciint.2022.111440"
+2,76 and below,30,81.10,87.5,18.9,2021-09-11,"Adams et al. 2022 Table 2. DOI 10.1016/j.forsciint.2022.111440"
+both,all tower groups including unknown floors,1322,40.87,25,37.9,2021-09-11,"Adams et al. 2022 Table 2. Overlapping group. DOI 10.1016/j.forsciint.2022.111440"

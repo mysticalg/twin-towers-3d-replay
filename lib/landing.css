@@ -64,3 +64,25 @@
 .lrActive #landKey span:nth-child(2){color:#ffd596}.lrActive #landKey span:nth-child(3){color:#c2d8f5}
 .lrActive #landKey b{color:#f4ead8}
 #landPane #lrClose{color:#a7eeda}
+#covStudy{border:1px solid #76afac58;border-radius:8px;padding:8px;background:#0d232b;margin:5px 0}
+#covSummary{color:#b4d0d4;font-size:12px;font-variant-numeric:tabular-nums}
+#covSummary>div{display:flex;justify-content:space-between;align-items:baseline}
+#covSummary b,#covSummary strong{font-size:13px;color:#e4f7f1}
+#covSummary strong{font-size:16px;font-weight:650;color:#9df1db}
+.covLine{display:block;height:4px;border-radius:3px;background:#354b52;margin:4px 0 6px;overflow:hidden}
+.covLine i{height:100%;display:block;background:#99edd2}
+.covSource i{background:#a6c7e9}
+#covReport{font-size:12px;color:#c5dedc;padding-top:6px}
+#landPane #covList{width:50%}
+#landPane #covRow button,#landPane #covStudy :is(select,button){font-size:12px;padding:6px}
+#landPane #covData{color:#ffd887}
+#landPane #landInfo:has(+ #covStudy:not([hidden])){margin:6px 1px 3px;padding-top:4px}
+#landKey .covStain:before,#landKey .covYes:before,#landKey .covPart:before,#landKey .covNo:before{display:inline-block;content:"";margin-right:5px;border-radius:50%;width:9px;height:9px;background:#87ecd7}
+#landKey .covStain:before{background:#b14b4e;box-shadow:0 0 0 1px #f0bab944}
+#landKey .covPart:before{background:#f6c56f}
+#landKey .covNo:before{background:#98acc1}
+.covScroll{max-width:100%;overflow:auto}
+.covTable{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}
+.covTable :is(th,td){padding:7px 6px;text-align:right;border-bottom:1px solid #829c9957;white-space:nowrap;font-size:13px}
+.covTable th:first-child{text-align:left}
+@media(max-height:848px){#landPane :is(button,select,input){padding:5px 6px}#landPane .lpRow{margin-top:4px}#landPane #covStudy{padding:6px}}
