@@ -44,3 +44,23 @@
  #landPane{top:auto;bottom:54px;width:min(310px,calc(100% - 16px));max-height:calc(100% - 106px)}
  #landKey{width:310px}
 }
+#landPane #landDemos button{color:#10373d;background:#a3e0d2}
+#landPane #landDemos button:hover{background:#cbf2e9}
+#landPane #landDemos #landMap{background:#334d55;color:#d6e8e7}
+#landReplayTag{position:absolute;z-index:5;bottom:8px;left:84px;background:#152e36ee;color:#ffdeac;font-size:12px;border-radius:8px;padding:7px 11px}
+#landReplayTag[hidden]{display:none}
+@media(max-width:650px){#landReplayTag{left:7px;bottom:44px}}
+#landPane #lrOpen{background:#36555a;color:#ffdcaa;padding-inline:5px}
+#landPane #landWhere{width:50%;padding-inline:4px}
+#world.lrActive #clockBlock{display:none}
+#lrSwitch{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+#lrSwitch div{flex-basis:100%;padding:7px 0 0;font-size:12px;color:#bacfd3}
+#lrSwitch button{flex:auto;padding:7px 6px}
+#lrArticle{margin-top:12px;padding:12px 0;border-block:1px solid #9ecccc44;font-size:13px;color:#d5e6e8;line-height:1.46}
+#lrArticle :is(h3,p){margin:6px 0 7px}
+#lrArticle h3{font-size:16px;color:#f6f2e9;line-height:1.21}
+#lrArticle small{font-size:12px;font-weight:650;letter-spacing:.1px}
+#lrArticle a{display:inline-block;color:#a4e9d9;font-size:12px;margin-right:9px}
+.lrActive #landKey span:nth-child(2){color:#ffd596}.lrActive #landKey span:nth-child(3){color:#c2d8f5}
+.lrActive #landKey b{color:#f4ead8}
+#landPane #lrClose{color:#a7eeda}
