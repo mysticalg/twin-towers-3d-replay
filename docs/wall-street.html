@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102328">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../assets/mark.svg">
+<title>Eight details in the dust · South Tower · G26D148</title>
+<style>
+:root{color-scheme:dark;--ink:#f2f1e8;--mint:#9ce3cd;--soft:#b1c4c7;--line:#365058;--bg:#0d1b21;--mat:#162a31;--gold:#ffd090}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+main,header,footer{max-width:1610px;margin:auto;padding-inline:clamp(14px,3.2vw,52px)}
+h1,h2,p{margin:0}
+a{color:var(--mint);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:white}
+header>div,.row,nav,.brand,.time,.segment,.tools,.key{display:flex;align-items:center}
+header>div,.row{justify-content:space-between;gap:14px}
+header>div{border-bottom:1px solid var(--line);padding:17px 0}
+.brand{font-size:16px;gap:11px;color:var(--ink);font-weight:650;text-decoration:none}
+.brand img{width:39px;height:39px}
+.brand small{font-weight:500;display:block;font-size:11px;color:var(--soft);letter-spacing:.135em;text-transform:uppercase}
+header nav{gap:26px;font-size:14px}
+header nav a{text-decoration:none}
+.eyebrow,.mono,.micro,.time{font:600 12px/1.42 "Cascadia Mono",Consolas,monospace;letter-spacing:.07em}
+.eyebrow,.micro{color:var(--mint);text-transform:uppercase}
+.titlebar{margin:23px 0 20px}
+h1{font:400 clamp(27px,3.05vw,48px)/1.11 Georgia,serif;letter-spacing:-.027em;margin-top:6px}
+button,select,.link{display:inline-flex;align-items:center;justify-content:center;border-radius:6px;border:1px solid transparent;background:transparent;color:var(--soft);font:600 14px/1.32 "Segoe UI",system-ui,sans-serif;cursor:pointer;text-decoration:none;min-height:36px;padding:7px 12px;white-space:nowrap}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button:hover,select:hover,.link:hover{background:#29434a;color:white}
+.segment{background:#112229;border:1px solid var(--line);border-radius:8px;padding:3px;gap:2px}
+.segment button[aria-pressed=true],.soft[aria-pressed=true]{color:#baffed;background:#274b4a}
+.segment button{padding-inline:16px}
+#layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(295px,25.7vw,397px);gap:clamp(17px,1.95vw,34px);align-items:start}
+.player{min-width:0}
+.media{position:relative;background:#050d12;overflow:hidden;aspect-ratio:16/9;border:1px solid var(--line);border-radius:9px}
+canvas{width:100%;height:100%;display:block;touch-action:manipulation}
+#busy{position:absolute;inset:0;display:grid;align-content:center;text-align:center;background:#06181e;pointer-events:none}
+[hidden]{display:none!important}
+#readout{display:flex;justify-content:space-between;color:var(--ink);padding-top:13px;gap:8px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+#readout b,#readout span{font-weight:600}
+.time{gap:14px;font-size:14px;color:var(--mint);letter-spacing:.03em}
+#fileFrame{color:var(--soft);font-weight:400}
+#n{font-size:13px;text-transform:uppercase;letter-spacing:.07em;align-self:center;color:var(--soft)}
+.scrub{height:34px;display:flex;position:relative;align-items:center;margin-inline:6px}
+.scrub:before{content:"";height:4px;border-radius:2px;width:100%;background:linear-gradient(to right,var(--mint) var(--pct),#425761 var(--pct))}
+#refTick{position:absolute;top:12px;height:10px;width:10px;transform:translateX(-50%) rotate(45deg);background:var(--gold);border:1px solid #192c2f;pointer-events:none}
+#scrub{position:absolute;left:-8px;top:1px;bottom:1px;width:calc(100% + 16px);cursor:pointer;appearance:none;height:32px;background:transparent;accent-color:var(--mint);margin:0}
+#scrub::-webkit-slider-thumb{appearance:none;border-radius:100%;width:16px;height:16px;background:var(--mint);box-shadow:0 0 0 3px #092129a8}
+#scrub::-moz-range-thumb{border:0;border-radius:50%;width:16px;height:16px;background:var(--mint)}
+#scrub::-moz-range-track{background:transparent}
+.controls,.tools{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.controls{padding:0 0 13px;border-bottom:1px solid var(--line)}
+.tools{justify-content:flex-start;gap:4px}
+.controls button,.controls select{min-height:36px;padding-inline:9px}
+.controls button[aria-pressed=true]{color:var(--mint);background:#243f41}
+.controls button.prim{min-width:83px}
+button.prim,.link{background:var(--mint);color:#102d2e;border:0}
+button.prim:hover,.link:hover{background:#c1f8e7;color:#102d2e}
+select{border-color:var(--line);background:var(--mat);padding-right:4px}
+i.sym{width:14px;height:14px;display:inline-block;margin-right:7px;position:relative}
+i.sym::before{content:"";position:absolute;left:3px;border-left:11px solid currentColor;border-bottom:7px solid transparent;border-top:7px solid transparent}
+.playing i.sym::before{left:1px;border:0;border-left:4px solid currentColor;border-right:4px solid currentColor;width:4px;height:14px}
+#jump{color:var(--gold)}
+.keys{padding:13px 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;color:var(--soft)}
+.key{gap:7px}
+.key i{width:10px;height:10px;border:1.75px solid var(--mint);border-radius:10px}
+.key i.part{border:2px dashed var(--gold)}
+.key i.project{border-radius:0;transform:rotate(45deg);border-color:#f2ae71}
+aside{padding:0;min-width:0}
+h2{font-size:19px;letter-spacing:-.02em;font-weight:600}
+#case{color:var(--soft);font-size:14px;line-height:1.52}
+#list{margin:12px 0 14px;border-block:1px solid var(--line)}
+#list button{display:grid;width:100%;grid-template-columns:27px minmax(0,1fr) 31% 8px;text-align:left;font-size:14px;font-weight:500;align-items:center;gap:11px;padding:7px;border-radius:4px;min-height:39px}
+#list button+button{border-top:1px solid #2a4046}
+#list button[data-pick=true]{background:#213b41;color:var(--ink)}
+#list button .serial{display:inline-grid;place-items:center;width:23px;height:23px;color:#a8b7ba;border:1px solid #49636b;border-radius:50%;font:600 13px/1 Consolas,monospace}
+#list button[data-on=true] .serial{background:var(--mint);border:0;color:#092423}
+#list button[data-on=true]{color:var(--ink)}
+#list button[data-part=true] .serial{background:var(--gold)}
+#list button[data-pick=true] .serial{outline:1px solid var(--mint);outline-offset:3px}
+#list .title{white-space:normal}
+.range,.r{display:block;height:4px;border-radius:3px}
+.range{background:#334a50;position:relative}
+.r{background:#648d88;position:absolute;min-width:2px}
+[data-on=true] .r{background:var(--mint)}
+[data-part=true] .r{background:var(--gold)}
+.range::after{content:"";display:block;position:absolute;top:-5px;height:14px;left:var(--pct);width:1.5px;background:#fff}
+#clear{min-height:28px;font-size:13px;color:var(--mint);padding:4px 6px}
+#detail{background:var(--mat);padding:16px 18px 17px;border-radius:8px;border:1px solid #2a454b}
+#detail h2{margin:4px 0 7px;font:400 23px/1.22 Georgia,serif}
+#detail p{font-size:14px;line-height:1.54;color:#c3d5d9}
+#detail .row{margin-top:13px;gap:8px;flex-wrap:wrap}
+#detail .row a,#detail .row button{font-size:13px}
+#detail .row button{color:var(--mint);padding:4px 0}
+#detail .row button:hover{color:white;background:none;text-decoration:underline}
+.note{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:24px 0;border-top:1px solid var(--line);padding:22px 0;font-size:14px}
+.note p{color:var(--soft);max-width:78ch;margin:6px 0}
+footer{margin-bottom:24px}
+footer>div{display:flex;flex-wrap:wrap;gap:17px 23px;border-top:1px solid var(--line);padding-top:16px}
+footer a{font-size:13px}
+@media(min-width:1450px){#list button{min-height:44px}}
+@media(max-width:1150px){main,header,footer{padding-inline:20px}#layout{grid-template-columns:minmax(0,1fr) 303px;gap:19px}.controls button,.controls select{font-size:13px}#list button{gap:7px}.media{aspect-ratio:1.53}.titlebar{margin-block:17px}}
+@media(max-width:899px){#layout{display:block}.media{aspect-ratio:16/10}aside{padding-top:14px}.keys{padding-bottom:0}#list button{grid-template-columns:27px minmax(0,1fr) 43% 8px}.titlebar{flex-wrap:wrap;margin:19px 0 13px}.titlebar .segment button{font-size:13px}.note{gap:18px}}
+@media(max-width:600px){main,header,footer{padding-inline:13px}header>div{padding:11px 0}header nav a:first-child{display:none}header nav{gap:5px}.brand{font-size:14px}.brand img{width:34px;height:34px}.brand small{font-size:9px}.media{aspect-ratio:1.31}.time{font-size:12px;gap:9px}.titlebar h1{font-size:30px}.titlebar .segment{width:100%}.titlebar .segment button{flex:1;padding:7px 9px}#n{font-size:11px}.note{grid-template-columns:1fr}.controls{gap:8px}.controls button{font-size:13px}#list button{grid-template-columns:25px minmax(0,1fr) 34% 8px}#readout{padding-top:8px}.keys{gap:6px 12px}#detail{padding:13px 15px}.key{font-size:11px}}
+</style>
+</head>
+<body>
+<header><div>
+<a class="brand" href="../index.html"><img src="../assets/mark.svg" alt=""><span>Twin Towers<small>11 September 2001</small></span></a>
+<nav><a href="#notes">How to read it</a><a id="replayTop" href="../index.html">Open 3D replay ↗</a></nav>
+</div></header>
+<main>
+<div class="row titlebar"><div><div class="eyebrow">South Tower &nbsp;·&nbsp; Wall Street &nbsp; / &nbsp; G26D148</div><h1 id="headline">Eight details in the dust</h1></div>
+<div class="segment" role="group" aria-label="Choose an interval"><button id="fork" aria-pressed="true">01 &nbsp; The fork</button><button id="stem" aria-pressed="false">02 &nbsp; Uprights</button></div></div>
+<div id="layout">
+<section class="player" aria-label="Footage and controls">
+<div class="media"><video id="clip" muted playsinline preload="auto" hidden src="../footage/U004.mp4"></video><canvas id="image" aria-label="Source video. Click a numbered label to inspect its motion."></canvas><div id="busy" role="status">Opening footage…</div></div>
+<div id="readout"><div class="time"><span id="stamp"></span><span id="fileFrame"></span></div><div id="n"></div></div>
+<div class="scrub"><i id="refTick" title="Reference frame"></i><input aria-label="Source frame" type="range" id="scrub" step="1"></div>
+<div class="controls">
+<div class="tools"><button id="run" class="prim" aria-label="Play"><i class="sym"></i><span>Play</span></button><button id="back" title="Previous frame (←)" aria-label="Previous frame">−1</button><button id="next" title="Next frame (→)" aria-label="Next frame">+1</button>
+<select id="speed" aria-label="Playback rate"><option value=".125">⅛×</option><option value=".25" selected>¼×</option><option value=".5">½×</option><option value="1">1×</option></select><button id="jump" title="Go to the reference frame (R)">◆ Reference</button></div>
+<div class="tools"><button id="full" aria-pressed="false">Full frame</button><button id="dots" aria-pressed="true">Labels</button><button id="trails" aria-pressed="true">Paths</button><button id="fit" aria-pressed="false" title="Show the projected 3D points">3D fit</button></div>
+</div>
+<div class="keys"><span class="key"><i></i>Visible detail</span><span class="key"><i class="part"></i>Partial view</span><span id="fitKey" class="key" hidden><i class="project"></i>3D projection</span><span class="key" id="help">← → Step a frame &nbsp; · &nbsp; Space Play or pause</span></div>
+</section>
+<aside aria-label="Tracked details"><div class="row"><h2 id="listTitle">Visible intervals</h2><button id="clear">Show all</button></div>
+<p id="case">Select a number to follow it through the dust.</p><div id="list"></div>
+<div id="detail"><div class="micro" id="range"></div><h2 id="heading"></h2><p id="description"></p><div class="row"><button id="solo">Play interval</button><a id="match" class="link" href="../index.html">Compare in 3D ↗</a></div></div>
+</aside>
+</div>
+<section id="notes" class="note">
+<div><h2>Reading the motion</h2><p id="explain"></p><p>The time at left is the file clock. Frame numbering starts at zero. The second clock uses a working start at frame 34,416, with about a second of sync uncertainty. Black bars crossing the view are part of the foreground window.</p></div>
+<div><h2>What the camera resolves</h2><p id="limits"></p><p>This silent extract comes from the supplied enhanced copy of NIST Release 27, 42A0272 / G26D148. The working image measures 1,440 × 1,080 pixels. Colour, brightness and apparent edge sharpness depend on the transfer.</p></div>
+</section>
+</main>
+<footer><div><a href="../data/south-eight.csv" download>Eight tracks · CSV</a><a href="../data/south-uprights.csv" download>Uprights · CSV</a><a href="../data/south-edge.csv" download>Paired camera picks · CSV</a><a href="south-span.html">Method and limits</a><a href="https://www.youtube.com/watch?v=4pfLFKvN8Dc&amp;t=1156s" target="_blank" rel="noreferrer">Recording at 19:16 ↗</a></div></footer>
+<script>window.CLIPS=[];window.RIGS=[]</script>
+<script src="../data/WALL_STREET.js?build=5abd3b6cbd"></script>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id),data=window.WALL_STREET,fps=data.fps,V=$('clip'),C=$('image'),ctx=C.getContext('2d');
+const q=new URLSearchParams(location.hash.slice(1)),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const form=(v,k=2)=>v.toString().padStart(k,'0');
+function clock(i){const n=Math.round(1000*i/fps);return form(Math.floor(n/60000))+':'+form(Math.floor(n/1000)%60)+'.'+form(n%1000,3)}
+const val=i=>35939+(i-data.zero)/fps;
+let late=false,rows=[],f=0,lo,hi,ref,choice=null,solo=false,going=false,dirty=false,hit=[],last='',cw=1,ch=1;
+const ui={dots:true,trails:true,full:false,fit:false};
+const stemText=[
+ ['Tall, bright opening','A narrow bright return borders a ragged dark strip. It holds almost still against the fixed roof corners before descending slightly in the last clear frames.'],
+ ['Thin upright','A finer line to the right of A stays visible below the higher end. Its last reading comes as the edge becomes indistinct.'],
+ ['Separate streak','This broken bright line falls outside the projected core width in this camera. Its depth and whether it lies on either tower remain uncertain.']
+];
+const lateRows=stemText.map(([name,detail],k)=>{
+ const r=data.stems.filter(a=>a[0]===k),first=r[0][1],last=r.at(-1)[1],source=Array(last-first+1).fill(null);
+ for(const [,i,x,y,c] of r)source[i-first]=[x,y,c,c<.62?1:0];
+ return {name,detail,id:['A','B','C'][k],first,last,source}
+});
+const at=(r,i=f)=>r.source[i-r.first]||null;
+function open(l,focus,start){
+ pause();late=l;last='';choice=null;solo=false;ui.fit=false;hit=[];
+ rows=late?lateRows:data.eight.points;
+ [lo,hi,ref]=late?[35105,35208,35112]:[34624,34724,data.eight.frame];
+ $('fork').setAttribute('aria-pressed',!late);$('stem').setAttribute('aria-pressed',late);
+ $('fit').hidden=late;$('fitKey').hidden=true;$('fit').setAttribute('aria-pressed','false');
+ $('headline').textContent=late?'Behind the rising cloud':'Eight details in the dust';
+ $('explain').textContent=late?'The camera pans down after the falling edge leaves the window. Two roof corners help separate camera motion from movement of the three upright details. Paths on the video are in the moving frame. The CSV also includes positions registered against the rooftops.':'The eight marks read from left to right at 19:16.489. Follow 3 and 4 as the top moves outward and then descends more steeply. The projected distance between them grows from about 62 to 79 pixels. A change in viewing angle can contribute to that widening.';
+ $('limits').textContent=late?'A and B line up with the projected width of the South Tower core. The camera alone cannot identify particular columns or establish how long they remained standing. C lies farther to the right. The rising dust eventually hides the view.':'Each number follows a visible contrast detail near an arrow. Some belong to the same section. The 3D diamonds show one fit to these same pixels with assumed depths. They cannot establish a rebound, a cause for the dust or where individual pieces landed.';
+ $('list').innerHTML=rows.map((r,k)=>'<button data-k="'+k+'" title="'+r.name+' · '+clock(r.first)+' – '+clock(r.last)+'"><span class="serial">'+r.id+'</span><span class="title">'+r.name+'</span><span class="range"><i class="r" style="left:'+100*(r.first-lo)/(hi-lo)+'%;width:'+100*(r.last-r.first+1)/(hi-lo+1)+'%"></i></span><span aria-hidden="true">›</span></button>').join('');
+ for(const b of $('list').children)b.onclick=()=>pick(+b.dataset.k);
+ $('scrub').min=lo;$('scrub').max=hi;
+ $('refTick').style.left=(ref-lo)/(hi-lo)*100+'%';
+ const row=rows.find(r=>String(r.id)===focus);
+ if(row)choice=row;
+ seek(start>=lo&&start<=hi?start:ref)
+}
+function pause(){
+ going=false;V.pause();$('run').classList.remove('playing');$('run').setAttribute('aria-label','Play');
+ $('run').querySelector('span').textContent='Play'
+}
+const bounds=()=>solo&&choice?[choice.first,choice.last]:[lo,hi];
+function pick(k){
+ if(!rows[k])return;
+ pause();solo=false;choice=choice===rows[k]?null:rows[k];last='';
+ if(choice&&!at(choice))seek(ref);else draw()
+}
+function seek(i){
+ f=clamp(Math.round(i),lo,hi);
+ const pos=(f-data.low+.21)/fps;
+ if(V.readyState>=1){
+  if(Math.abs(V.currentTime-pos)>.001)V.currentTime=pos;
+  if(!V.seeking&&V.readyState>=2)draw();else read()
+ }else read()
+}
+function step(d){pause();solo=false;seek(f+d)}
+function play(){
+ const [a,b]=bounds();if(f>=b||f<a)seek(a);
+ going=true;
+ $('run').classList.add('playing');$('run').setAttribute('aria-label','Pause');$('run').querySelector('span').textContent='Pause';
+ V.playbackRate=+$('speed').value;
+ V.play().catch(()=>{if(going){pause();$('case').textContent='The video could not start. Try a frame step, then play.'}})
+}
+function read(){
+ $('stamp').textContent=clock(f);
+ $('fileFrame').textContent='f '+f;
+ $('n').textContent='+'+((f-data.zero)/fps).toFixed(3)+' s  ·  '+rows.filter(r=>at(r)).length+' visible';
+ $('scrub').value=f;$('scrub').setAttribute('aria-valuetext','Frame '+f+' at '+clock(f));
+ document.documentElement.style.setProperty('--pct',(f-lo)*100/(hi-lo)+'%');
+ const visible=choice&&at(choice);
+ for(const el of $('list').children){
+  const r=rows[+el.dataset.k],p=at(r);
+  el.dataset.pick=String(r===choice);el.setAttribute('aria-pressed',String(r===choice));el.dataset.on=String(!!p);el.dataset.part=String(!!p?.[3])
+ }
+ const h=(late?'L':'F')+(choice?choice.id:'')+(visible?visible[3]?'p':'s':choice&&(f<choice.first)?'before':'after');
+ if(h!==last){
+  last=h;
+  $('case').textContent=choice?'Select the same row again to return to the wider view.':late?'Select a line to follow it as the camera moves.':'Select a number to follow it through the dust.';
+  if(choice){
+   $('range').textContent=(visible?visible[3]?'Partial view':'In view':f<choice.first?'Before the track':'Outside the track')+'   /   '+choice.source.filter(Boolean).length+' frames';
+   $('heading').textContent=choice.id+' · '+choice.name;
+   $('description').textContent=choice.detail;
+   $('solo').textContent='Loop '+choice.id+' · '+((choice.last-choice.first+1)/fps).toFixed(2)+' s'
+  }else{
+   $('range').textContent=late?'19:31 – 19:34   /   after the pan':'19:16.489   /   reference frame';
+   $('heading').textContent=late?'Where the framing shows':'Watch the two high ends';
+   $('description').textContent=late?'A and B appear within the projected width of the South Tower core. The separate streak C appears against the North Tower.':'The tall ends move right as the dust rolls back. The descent steepens and their projected gap widens. The narrow strip below them turns as it crosses the opening.';
+   $('solo').textContent=late?'Loop the uprights':'Loop all eight'
+  }
+ }
+ const r=choice?choice.first:late?lo:34642,s=choice?choice.last:late?hi:34704;
+ const url='../index.html#t='+val(f).toFixed(5)+'&view=match&clip=U004&rate=0.25&loop='+val(Math.min(r,f)).toFixed(5)+','+val(Math.max(s,f)+1).toFixed(5)+'&layers=quality~high,ribPoints~1';
+ $('match').href=url;$('replayTop').href=url;
+ if(!going){
+  const address='panel='+(late?'uprights':'fork')+'&f='+f+(choice?'&mark='+choice.id:'');
+  try{if(location.hash.slice(1)!==address)history.replaceState(null,'','#'+address)}catch(_){}
+ }
+}
+function crop(){
+ const ar=cw/ch;
+ if(ui.full)return [0,0,1440,1080];
+ let u=late?828:916,v=late?507:719,w=late?1124:1002;
+ if(!late){u+=clamp(f-ref,-34,39)*1.85;v+=clamp(f-ref,-23,43)*2.1}
+ if(late){
+  const a=data.corners.find(row=>row[0]===f);
+  if(a){u+=clamp((a[2]-222)*.5+(a[5]-1196)*.5,-120,177);v+=clamp((a[3]-742)*.5+(a[6]-830)*.5,-300,130)*.63}
+ }
+ if(choice){
+  let count=0;u=0;v=0;
+  const i=clamp(f,choice.first,choice.last);
+  for(let j=-2;j<=2;j++){
+   const p=at(choice,i+j);if(!p)continue;
+   const a=3-Math.abs(j);count+=a;u+=p[0]*a;v+=p[1]*a
+  }
+  if(!count){const p=at(choice,ref);u=p[0];v=p[1]}else{u/=count;v/=count}
+  w=late?615:482;v-=late?0:34
+ }
+ const h=w/ar;
+ return [clamp(u-w/2,0,1440-w),clamp(v-h/2,0,1080-h),w,h]
+}
+function draw(){
+ read();if(V.readyState<2||V.seeking)return;
+ $('busy').hidden=true;
+ const ratio=Math.min(2,window.devicePixelRatio||1);
+ cw=C.clientWidth;ch=C.clientHeight;
+ if(cw<1||ch<1)return;
+ if(C.width!==Math.round(cw*ratio)||C.height!==Math.round(ch*ratio)){C.width=Math.round(cw*ratio);C.height=Math.round(ch*ratio)}
+ ctx.setTransform(ratio,0,0,ratio,0,0);ctx.fillStyle='#04090c';ctx.fillRect(0,0,cw,ch);
+ const [x,y,w,h]=crop(),s=Math.min(cw/w,ch/h),tx=(cw-w*s)/2,ty=(ch-h*s)/2;
+ const pos=(p,i=0)=>[tx+(p[i]-x)*s,ty+(p[i+1]-y)*s];
+ ctx.drawImage(V,x,y,w,h,tx,ty,w*s,h*s);hit=[];
+ ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
+ const active=choice?[choice]:rows;
+ const vw=cw<545,scale=vw?.78:1;
+ function stroke(path,c,l){
+  ctx.strokeStyle='#01141eaf';ctx.lineWidth=l+2.2;ctx.stroke(path);
+  ctx.strokeStyle=c;ctx.lineWidth=l;ctx.stroke(path)
+ }
+ for(const r of active){
+  const m=at(r);if(!m)continue;
+  const [u,v]=pos(m),tone=m[3]?'#ffcc7e':'#96ffe0';
+  if(ui.trails){
+   const path=new Path2D();let start=true;
+   for(let i=r.first;i<=f;i++){
+    const q=at(r,i);if(!q){start=true;continue}
+    const [a,b]=pos(q);
+    if(start)path.moveTo(a,b);else path.lineTo(a,b);
+    start=false
+   }
+   ctx.globalAlpha=choice?.92:.77;stroke(path,tone,1.65);ctx.globalAlpha=1
+  }
+  if(ui.fit&&!late){
+   const [a,b]=pos(m,4),d=4.2;
+   const path=new Path2D();path.moveTo(a-d,b);path.lineTo(a,b-d);path.lineTo(a+d,b);path.lineTo(a,b+d);path.closePath();stroke(path,'#ffad67',1.45)
+  }
+ }
+ if(ui.dots){
+  const candidates=active.filter(r=>at(r)).map(r=>({r,m:at(r),p:pos(at(r))})).sort((a,b)=>a.p[0]-b.p[0]);
+  const edge=17*scale,min=35*scale;
+  const spots=candidates.map(({p})=>p[0]);
+  for(let i=0;i<spots.length;i++)spots[i]=Math.max(i?spots[i-1]+min:edge,spots[i]);
+  for(let i=spots.length-1;i>=0;i--)spots[i]=Math.min(i===spots.length-1?cw-edge:spots[i+1]-min,spots[i]);
+  for(let j=0;j<candidates.length;j++){
+   const {r,m,p:[u,v]}=candidates[j],tone=m[3]?'#ffcc7e':'#96ffe0';
+   if(u<-6||v<-6||u>cw+6||v>ch+6)continue;
+   const rim=(choice?12:8)*scale,num=13.5*scale;
+   const path=new Path2D();path.arc(u,v,rim,0,Math.PI*2);
+   if(m[3])ctx.setLineDash([3,2.5]);stroke(path,tone,1.65);ctx.setLineDash([]);
+   const x=choice?clamp(u+50*scale,edge,cw-edge):spots[j];
+   const y=clamp(v+(v<64*scale?1:-1)*(choice?58:late?52:49+(j%2)*16)*scale,edge,ch-edge);
+   const d=Math.hypot(x-u,y-v),t=Math.min(1,rim/d);
+   const line=new Path2D();line.moveTo(u+(x-u)*t,v+(y-v)*t);line.lineTo(x,y);stroke(line,tone,1.28);
+   ctx.beginPath();ctx.arc(x,y,num,0,Math.PI*2);ctx.fillStyle='#09222bf5';ctx.fill();ctx.strokeStyle=tone;ctx.lineWidth=1.6;ctx.stroke();
+   ctx.font='bold '+Math.round(14*scale)+'px Consolas, monospace';ctx.fillStyle=tone;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(String(r.id),x,y+.8);
+   hit.push({r,u,v,x,y})
+  }
+ }
+ ctx.restore()
+}
+function update(mediaTime){
+ if(!going||V.seeking||V.readyState<2)return;
+ let n=Math.floor((mediaTime+.0002)*fps)+data.low;
+ const [a,b]=bounds();
+ if(n>b){seek(a);return}
+ if(n<a)return;
+ if(n!==f){f=n;draw()}
+}
+function nextVideo(now,meta){
+ update(meta?meta.mediaTime:V.currentTime);
+ if(V.requestVideoFrameCallback)V.requestVideoFrameCallback(nextVideo);else requestAnimationFrame(nextVideo)
+}
+V.addEventListener('loadedmetadata',()=>seek(f));V.addEventListener('seeked',draw);V.addEventListener('loadeddata',draw);
+V.addEventListener('error',()=>{$('busy').hidden=false;$('busy').textContent='The U004 video could not be read. Keep the footage folder beside docs.'});
+function toggle(){if(going){pause();draw()}else play()}
+$('run').onclick=toggle;
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('jump').onclick=()=>{pause();solo=false;choice=null;seek(ref)};
+$('scrub').oninput=e=>{pause();solo=false;seek(+e.target.value)};
+$('speed').onchange=e=>{V.playbackRate=+e.target.value};
+$('solo').onclick=()=>{pause();solo=true;seek(bounds()[0]);play()};
+$('clear').onclick=()=>{choice=null;solo=false;draw()};
+$('fork').onclick=()=>open(false);$('stem').onclick=()=>open(true);
+for(const k in ui)$(k).onclick=()=>{
+ ui[k]=!ui[k];$(k).setAttribute('aria-pressed',ui[k]);$('fitKey').hidden=!ui.fit;draw()
+};
+function under(e){
+ const rect=C.getBoundingClientRect(),x=e.clientX-rect.x,y=e.clientY-rect.y;
+ return hit.find(p=>Math.hypot(p.x-x,p.y-y)<21||Math.hypot(p.u-x,p.v-y)<14)
+}
+C.onpointermove=e=>C.style.cursor=under(e)?'pointer':'default';
+C.onclick=e=>{const p=under(e);if(p)pick(rows.indexOf(p.r));else toggle()};
+window.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('select,input'))return;
+ if(e.key===' '&&!e.target.matches('button'))toggle();
+ else if(e.key==='ArrowRight')step(1);
+ else if(e.key==='ArrowLeft')step(-1);
+ else if(e.key.toLowerCase()==='r')$('jump').click();
+ else if(e.key==='Escape')$('clear').click();
+ else if(!late&&/^[1-8]$/.test(e.key))pick(+e.key-1);
+ else if(late&&/^[abc]$/i.test(e.key))pick(e.key.toUpperCase().charCodeAt(0)-65);
+ else return;
+ e.preventDefault()
+});
+open(q.get('panel')==='uprights',q.get('mark'),+q.get('f'));
+new ResizeObserver(draw).observe(C);
+if(V.requestVideoFrameCallback)V.requestVideoFrameCallback(nextVideo);else requestAnimationFrame(nextVideo)
+})();
+
+</script>
+</body>
+</html>

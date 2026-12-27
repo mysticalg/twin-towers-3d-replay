@@ -1,0 +1,92 @@
+/* The same header item leads to all cutaways and route controls. */
+#studio #populationNav i{color:inherit}
+#evPane #evWatch{width:100%;padding:8px 10px;margin:3px 0 8px;background:#a2e6d1;color:#113839;gap:7px}
+#evPane #evWatch time{margin-left:auto;font-family:var(--mono);font-weight:600}
+#evPane #evWatch:is(:hover,:focus-visible){color:#0a2b34;background:#bcf7e5}
+#evPane .populationLinks{margin-top:6px}
+#evPane .egControls{display:grid;grid-template-columns:1.36fr 1.06fr 1fr}
+#evPane .egControls button{padding-inline:4px}
+#evStatus{line-height:1.47}
+#evStatus:hover{color:white;border-color:#c4eee8}
+#evPane:not(.egMini)~#evStatus{z-index:7}
+#evStatus[hidden],#evPane .egControls [hidden]{display:none}
+#world.evActive #spanTools{display:none!important}
+@media(min-width:1151px) and (max-width:1420px){
+ #studio header nav{gap:0}
+ #studio header nav button{padding-inline:8px;font-size:13px}
+}
+@media(min-width:961px) and (max-width:1150px){
+ #studio header nav button{padding-inline:8px;gap:5px;font-size:12.8px}
+ #studio header{gap:5px}
+ #studio header nav :is(i,button>svg){display:none}
+}
+@media(min-width:687px) and (max-width:960px){
+ #studio header nav :is(i,button>svg){display:none}
+ #studio header nav button{padding-inline:6px;font-size:12px}
+ #studio header nav{gap:0}
+ #studio header{gap:6px}
+}
+@media(min-width:687px) and (max-width:890px){
+ #studio header #brand span{display:none}
+ #studio header nav button{padding-inline:6px;font-size:12px}
+ #studio header #tools #help{display:none}
+}
+@media(max-width:780px) and (min-width:687px){
+ #studio header #tools #full{display:none}
+ #studio header nav button{padding-inline:5px;font-size:11.6px}
+}
+@media(max-width:686px){
+ #studio header nav{display:flex;gap:0;min-width:0}
+ #studio header nav button{flex:1 1 auto;padding-inline:1px;font-size:10.4px}
+ #studio header nav button[data-mode=recovery] span{font-size:0}
+ #studio header nav button[data-mode=recovery] span:after{content:"Map";font-size:10.4px}
+ #studio header nav button[data-mode=evidence] span{font-size:0}
+ #studio header nav button[data-mode=evidence] span:after{content:"Evidence";font-size:10.4px}
+}
+@media(max-width:660px){
+ #evPane.egMini .egTop #evStreet,#evPane.egMini .egTop #evBack{display:none}
+ #evPane.egMini .egTop #evMin{width:100%;justify-content:space-between;padding:2px}
+ #evPane.egMini #egSmallView{font-size:11px;padding:5px}
+ #evPane:not(.egMini)~#evStatus{display:none}
+ #evPane:not(.egMini){max-height:calc(100% - 134px)}
+ #evPane .egControls button{font-size:11px}
+}
+@media(max-width:496px){
+ #studio header #brand{display:none}
+ #studio header nav button[data-mode=failures] span:after{content:"Floors";font-size:10px}
+ #studio header nav button,#studio header nav button[data-mode=evidence] span:after,#studio header nav button[data-mode=recovery] span:after{font-size:10px}
+ #studio header nav button[data-mode=structure] span{font-size:0}
+ #studio header nav button[data-mode=structure] span:after{content:"Frame";font-size:10px}
+ #studio header #tools button#method{padding-inline:2px;width:23px}
+ #studio header{gap:2px;padding-inline:4px}
+}
+@media(max-width:359px){
+ #studio header nav button,#studio header nav button[data-mode] span:after{font-size:9px}
+ #studio header nav button[data-mode=evidence] span:after{content:"Points"}
+ #studio header #tools button#method{width:20px}
+}
+#world.evActive #viewBtns{top:auto;bottom:19px;right:17px;transform:none}
+#world.evActive:has(#evPane:not(.egMini)) #viewBtns{display:none}
+#world.evActive #evPane .egControls button{overflow:hidden;text-overflow:ellipsis;min-width:0}
+#world.evActive #evFilter{white-space:normal;font-size:11.5px}
+#walkMenu .stOpts{flex-wrap:wrap}
+@media(max-width:660px){
+ #world.evActive #evPane.egMini .egTop #evMin{min-height:26px}
+ #world.evActive #evWatch{min-height:36px}
+}
+
+#evPane .egControls.popAccess{margin-top:6px;grid-template-columns:1fr 1fr}
+#evPane .popAccess button{width:100%;color:#beeede;border:1px solid #86b8b433;background:#23434b}
+#evPane #evAccessInfo{display:flex;flex-direction:column;align-items:start;gap:3px;width:100%;margin:-3px 0 5px;text-align:left;font-size:11.3px;line-height:1.3;padding:6px 8px;color:#dfebe8;background:#0d242da8}
+#evPane #evAccessInfo[hidden]{display:none}
+#evAccessInfo b{color:#ffdeaa;font-size:12px}
+#evAccessInfo>span{display:flex;gap:2px 12px;flex-wrap:wrap}
+.egAreaKey:before{content:"";display:inline-block;width:8px;height:8px;background:#fac57c;border-radius:50%;margin-right:6px}
+.egAreaKey.grey:before{background:#969fa7}
+.upperAccess h3{font-size:17px;margin-bottom:3px}
+.upperAccess p{margin-top:6px}
+#world.evActive #evStats{padding:8px 2px}
+#world.evActive #evRoleNote{line-height:1.42;display:block}
+#world.evActive #evPane .egControls button{min-height:28px}
+#world.evActive #evPane .egControls{margin-bottom:4px}
+#world.evActive #evPane .egMeta button{padding-top:5px}

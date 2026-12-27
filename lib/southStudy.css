@@ -1,0 +1,42 @@
+/* Local controls for the few seconds around the South Tower descent. */
+#spanTools{
+ position:absolute;bottom:15px;left:50%;transform:translateX(-50%);
+ display:flex;align-items:stretch;max-width:calc(100% - 24px);border:1px solid #d3eae445;
+ border-radius:9px;padding:4px;gap:2px;color:#edf7f5;background:#10262fee;
+ box-shadow:0 4px 16px #0d1c2430;font-size:12px;font-weight:600;line-height:1.3;white-space:nowrap
+}
+#spanTools[hidden],#world.spanOn #orbitHint,#world.spanOn #locationTag{display:none}
+#spanTools :is(button,a){display:flex;align-items:center;justify-content:center;gap:6px;color:inherit;
+ font:inherit;text-decoration:none;min-height:31px;padding:5px 10px;border-radius:5px}
+#spanTools :is(button,a):hover,#spanTools button[aria-expanded=true]{background:#fff2}
+#spanTools .active{background:#48958369;color:#b9f5e6}
+#spanTools :is(a,#spanMenu){color:#9be5d3}
+#spanTools #spanMenu::after{content:"";width:5px;height:5px;border-top:1.5px solid currentColor;border-left:1.5px solid currentColor;transform:rotate(45deg);margin:3px 2px 0}
+#spanTools a{margin-left:4px;border-left:1px solid #8da9a957;border-radius:0 5px 5px 0}
+#world.compact #spanTools{font-size:11px;bottom:11px}
+#world.compact #spanTools :is(button,a){padding:4px 7px;gap:3px}
+#world.compact.spanOn #brand3,#world.thin.spanOn #compass{display:none}
+#world.mixing #spanTools{bottom:59px}
+#world.thin.mixing #spanTools{bottom:41px}
+#world.thin #spanTools{bottom:7px;max-width:calc(100% - 10px)}
+#world.thin #spanTools a{display:none}
+#world.thin #spanTools :is(button,a){font-size:10.8px;padding:4px 6px}
+@media(max-width:520px),(max-height:425px){
+ #world.mixing #spanTools{bottom:43px}
+ #spanTools button{min-height:28px}
+ #world.spanOn #compass,#world.spanOn #brand3,#world #spanTools a{display:none}
+}
+@media(max-height:400px){
+ #world #spanTools{left:8px;transform:none;bottom:6px;font-size:11px}
+ #world.mixing #spanTools{left:50%;transform:translateX(-50%);bottom:42px}
+}
+#clipMarks.hasRibs{pointer-events:auto}
+/* Keep the blend button reachable next to the source comparison. */
+#world.spanOn:has(#imageMix:not([hidden])) #brand3{display:none}
+#world.spanOn:not(.mixing) #imageMix{bottom:13px;left:auto;right:12px;transform:none}
+#world.spanOn.thin:not(.mixing) #imageMix{bottom:10px;right:5px}
+#world.thin.spanOn.mixing #spanTools{display:none}
+#world.spanOn #imageMix button{min-height:24px}
+@media(max-width:355px){
+ #world.thin.spanOn:not(.mixing) #spanTools{left:5px;transform:none}
+}
