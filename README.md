@@ -2,13 +2,13 @@
 
 [Open the replay](https://mysticalg.github.io/twin-towers-3d-replay/) · [Field guide](https://mysticalg.github.io/twin-towers-3d-replay/docs/guide.html) · [Floor and core studies](https://mysticalg.github.io/twin-towers-3d-replay/docs/interiors.html) · [Floor film](https://mysticalg.github.io/twin-towers-3d-replay/docs/Floor-motion.mp4)
 
-An interactive study of the World Trade Center in Lower Manhattan on September 11, 2001. The replay opens paused at 08:41:30 EDT, five minutes before the first impact. The model, comparison clips and diagrams depict the attacks and building collapses.
+An interactive study of the World Trade Center in Lower Manhattan on September 11, 2001. The replay opens paused at 08:41:30 EDT, five minutes before the first impact, and runs through 18:00 EDT. The model, comparison clips and diagrams depict the attacks and building collapses.
 
 [![Opening view of the 3D replay](docs/replay.jpg)](https://mysticalg.github.io/twin-towers-3d-replay/)
 
 ## Using the study
 
-Press **Space** to start or pause. Choose a chapter to jump through the day. Drag the scene to orbit, scroll to zoom, and use Shift-drag to move the centre. Click a label for the measurements and limits behind it. **Footage** opens a comparison clip. **Methods** links to the guide and source tables. The link button copies the current view.
+Press **Space** to start or pause. Choose a chapter to jump through the day. Drag the scene to orbit, scroll to zoom, and use Shift-drag to move the centre. Click a label for the measurements and limits behind it. **Day studies** opens the plume, WTC 7 window charts, Infraspection recordings and soot catalogue. Press **5** for the afternoon or **6** to start shortly before the east penthouse moves. **Footage** opens a comparison clip. **Methods** links to the guide and source tables. The link button copies the current view.
 
 | Starting point | What to inspect |
 | --- | --- |
@@ -16,13 +16,20 @@ Press **Space** to start or pause. Choose a chapter to jump through the day. Dra
 | [South section](https://mysticalg.github.io/twin-towers-3d-replay/#t=35579&view=sSection&layers=altSouth~1,deckAt~13.43&rate=60) | Floors 79–83, their level references, and the cut depth |
 | [Riesman comparison](https://mysticalg.github.io/twin-towers-3d-replay/#t=35941.4024&clip=U003&view=match&rate=0.25&loop=35939.45,35945.8) | Northeast corner at the start of the South Tower collapse |
 | [Pollard comparison](https://mysticalg.github.io/twin-towers-3d-replay/#t=35946.2072&clip=U001&view=match&rate=0.25&loop=35942.2,35947.8) | Cloud edges in the street view |
+| [Infraspection 5](https://mysticalg.github.io/twin-towers-3d-replay/#t=33352.23457&view=irContext&clip=R3154&rate=.25) | Frame 53, when the displayed reading changes. Use the comma and period keys to step through the recording. |
+| [Infraspection 6](https://mysticalg.github.io/twin-towers-3d-replay/#t=33419.53887&view=irLow&clip=R3155&rate=.25) | Lower patch, nearby edges and moving points |
+| [WPIX comparison](https://mysticalg.github.io/twin-towers-3d-replay/#t=34724&view=match&clip=R6387&layers=sootIndex~14,strip~5&rate=.5) | North Tower floor 94, cover 226. Switch on the air layer to compare the view through smoke. |
+| [WTC 7 collapse](https://mysticalg.github.io/twin-towers-3d-replay/#t=62438&view=director&rate=.5) | Penthouse motion, north roofline and dust |
+| [Site plume](https://mysticalg.github.io/twin-towers-3d-replay/#study=site) | Follow the site dust and rising plume through 18:00 |
 | [North study](https://mysticalg.github.io/twin-towers-3d-replay/north/) | Earlier detailed study of the collapse and exposed remnants |
 
 ## Reading the evidence
 
 A point in an image, a published observation, a numerical scenario and an animated estimate are different kinds of evidence. A bright pixel alone cannot identify a source of light. A plume outline cannot establish its contents or cause. Descent in an image cannot identify an object or its landing location. Camera transfers may contain repeated or blended frames.
 
-The [recording table](data/source-map.csv) lists credits, frame numbers, offsets, timing uncertainty and the SHA-256 hashes of the distributed comparison clips. All comparison excerpts are silent. The web encodes preserve frame order and dimensions. Pixel measurements were made before distribution encoding. Read the [image points](data/observations.csv) alongside [camera fits](data/camera-poses.csv) and [reported observations](data/published-observations.csv).
+The [infrared study](https://mysticalg.github.io/twin-towers-3d-replay/docs/infrared.html) separates the printed readouts from the patch position and tests how a possible reflected path changes with surface angle. The lower mark alone cannot identify a fire. The [soot study](https://mysticalg.github.io/twin-towers-3d-replay/docs/soot.html) lists 51 façade observations with report links. The [WTC 7 study](https://mysticalg.github.io/twin-towers-3d-replay/docs/afternoon.html) links 20 window charts, the roofline plot and site plume controls. Continuation of the plume between timed views and through 18:00 is estimated.
+
+The [recording table](data/source-map.csv) lists credits, frame numbers, offsets, timing uncertainty and the SHA-256 hashes of the distributed comparison clips. All 25 comparison excerpts are silent. The frame checks cover 53,052 decoded pictures. The web encodes preserve frame order and dimensions. Pixel measurements were made before distribution encoding. Read the [image points](data/observations.csv) alongside [camera fits](data/camera-poses.csv) and [reported observations](data/published-observations.csv).
 
 The [interior guide](https://mysticalg.github.io/twin-towers-3d-replay/docs/interiors.html) links to the underlying report pages. Animated floor displacement interpolates between simulation stages. Contact after onset, flames and obscured surfaces are visual estimates. The reconstruction cannot establish the order of hidden structural failures.
 

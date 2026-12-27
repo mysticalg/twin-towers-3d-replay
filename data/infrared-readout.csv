@@ -1,0 +1,8 @@
+﻿clip,frame_start,frame_end,representative,display,estimated_EDT,mode,printed,description
+R3154,0,25,11,09:18:40,09:15:50.833,AUTO-H,21.3 °C,apparent display only
+R3154,27,52,52,09:18:42,09:15:52.201,AUTO-H,19.7 °C,apparent display only
+R3154,53,78,53,09:18:42,09:15:52.235,AUTO-H,101 °C,apparent display only
+R3154,80,106,94,09:18:43,09:15:53.603,AUTO-H,79.2 °C,apparent display only
+R3154,152,160,156,09:18:45,09:15:55.671,DELTA,0.0 °C,difference mode
+R3154,183,183,183,09:18:46,09:15:56.572,GRAPH,Mixed fields,"transition, no value"
+R3154,198,207,201,09:18:47,09:15:57.173,ISO,OVER,over-range indication
