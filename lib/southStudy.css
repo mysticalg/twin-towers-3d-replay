@@ -40,3 +40,12 @@
 @media(max-width:355px){
  #world.thin.spanOn:not(.mixing) #spanTools{left:5px;transform:none}
 }
+
+/* Keep the lower centre clear for the fork and avoid the Blend control. */
+#studio.comparing #world.spanOn #compass,
+#studio.comparing #world.spanOn #spanTools a{display:none}
+#studio.comparing #world.spanOn:not(.mixing) #spanTools{left:9px;bottom:8px;transform:none;font-size:11px}
+@media(max-width:680px){
+ #studio.comparing #world.spanOn:not(.mixing) #spanTools{flex-direction:column;left:4px;bottom:6px;gap:0;padding:2px;opacity:.94}
+ #studio.comparing #world.spanOn:not(.mixing) #spanTools button{min-height:26px;padding:4px 5px;width:100%}
+}
