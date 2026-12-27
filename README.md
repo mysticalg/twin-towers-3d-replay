@@ -12,6 +12,7 @@ Press **Space** to start or pause. Choose a chapter to jump through the day. Dra
 
 | Starting point | What to inspect |
 | --- | --- |
+| [Named accounts](https://mysticalg.github.io/twin-towers-3d-replay/#account=all) | Follow public accounts and open the [source guide](docs/accounts.html). Times between event references and paths between reported locations are estimates. |
 | [Population](https://mysticalg.github.io/twin-towers-3d-replay/#panel=population&t=34994.48&rate=3) | Play the evacuation cutaway. Select a person or filter the routes by role, floor or stair. |
 | [South Tower · Wall Street](https://mysticalg.github.io/twin-towers-3d-replay/docs/wall-street.html) | Step through the eight moving features, later upright lines and independent [upper section](https://mysticalg.github.io/twin-towers-3d-replay/#t=35948.22&view=sSplit&rate=0.25&loop=35944.86,35952.46&layers=ribPoints~1,thinBank~1,quality~high). |
 | [North smoke at 10:10](https://mysticalg.github.io/twin-towers-3d-replay/#view=nSmoke&t=36600) | Choose **Hide air** to inspect the wall. **Estimates on** removes the broader staining to reveal the dated records. [South Tower](https://mysticalg.github.io/twin-towers-3d-replay/#view=sSmoke&t=34724) has the same controls. |

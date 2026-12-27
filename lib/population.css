@@ -90,3 +90,55 @@
 #world.evActive #evPane .egControls button{min-height:28px}
 #world.evActive #evPane .egControls{margin-bottom:4px}
 #world.evActive #evPane .egMeta button{padding-top:5px}
+
+#evPane #evNames:before,.storyGlyph{content:'';width:9px;height:9px;background:var(--ink,#8fe1cd);display:inline-block;transform:rotate(45deg);margin-inline:3px 9px;flex:none}
+#evTags button.storyTag{color:var(--ink);border-color:var(--ink);background:#10272cf2;padding:6px 9px;font-size:12px;display:flex;align-items:center}
+#evTags button.storyTag[hidden]{display:none}
+#evTags button.storyTag:before{content:"";background:var(--ink);width:7px;height:7px;transform:rotate(45deg);display:block;margin-right:7px}
+#evCard.accountCard{width:min(304px,40%);max-height:calc(100% - 104px);overflow-y:auto}
+#evCard .storyTitle{margin:4px 0 0 0;background:transparent;color:white;padding:4px 0;font-size:16px;justify-content:start;font-weight:650}
+#evCard .storyNow{font-size:13px;line-height:1.28;color:white;font-weight:650;margin:9px 0 4px}
+#evCard #evEstimate{font-size:12px;color:#ffdb93}
+#evCard.accountCard p{font-size:12.5px;color:#e5f0f2}
+#evCard.accountCard .fdRefs{margin-top:6px}
+#evCard.accountCard .fdRefs a{font-size:12px}
+#evCard.accountCard .egActions{margin-top:6px}
+#evCard.accountCard .egActions button{padding:6px;flex-grow:1}
+#evCard.accountCard button:disabled{opacity:.4}
+.personBook #nameQuery{width:100%;padding:10px 12px;border:1px solid #adc6c8;border-radius:7px;font:inherit}
+.personBook .egActions{gap:8px;align-items:center;margin:9px 0 12px;flex-wrap:wrap}
+.personBook .egActions label{margin-right:auto}
+.whoResults{max-height:47vh;overflow:auto;padding-right:3px}
+.whoResults h4{font-size:12px;color:#54737a;margin:8px 0 4px}
+.whoResults>div{display:flex;gap:6px;margin:4px 0;align-items:stretch}
+.whoResults button{display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid #d2e0de;border-radius:7px;background:#f5f9f8;text-align:left;flex:1;color:#183a42;justify-content:start}
+.whoResults button small{display:block;color:#567076;margin-top:3px;font-size:12px;font-weight:460;white-space:normal}
+.whoResults button.whoJump{flex:0 0 75px;justify-content:center;color:#146957;background:#e1f4ef;padding:6px}
+.whoResults button:hover,.whoResults button:focus-visible{background:#d0eee8}
+.whoResults .fdImg,.whoResults .fdInit{width:31px;height:37px;display:grid;place-items:center;color:#285b60;background:#d7e8e7;border-radius:6px;font-size:12px}
+.whoResults .storyGlyph{border:1px solid #24475040;width:12px;height:12px}
+@media(max-width:700px){
+ #evCard.accountCard{width:min(302px,84%);bottom:8px;max-height:34%;padding:9px}
+ #evCard .storyTitle{font-size:14px}
+ #evCard.accountCard~#evBottom{display:none}
+ #evCard.accountCard[hidden]~#evBottom{display:flex}
+ .whoResults button{gap:7px;padding:8px;font-size:13px}
+ .whoResults button.whoJump{flex-basis:58px;font-size:12px}
+ .whoResults button small{font-size:11px}
+ .personBook .egActions label{width:100%}
+}
+
+#evPane #evNames:before{background:#88e5ce}
+#evCard.accountCard .storyTitle{display:flex;width:100%;min-width:0;text-align:left}
+#evCard.accountCard .storyTitle+small{display:block}
+#evCard.accountCard:not([hidden])+#evBottom{max-width:calc(100% - 346px)}
+@media(max-width:700px){
+ #evCard.accountCard{max-height:37%;scrollbar-width:thin}
+ #evCard.accountCard .storyTitle+small{display:none}
+ #evCard.accountCard .storyTitle{padding:0;margin-top:2px}
+ #evCard.accountCard .storyNow{font-size:12px;margin:5px 0 2px}
+ #evCard.accountCard .egActions button{padding:4px}
+ #evCard.accountCard p{font-size:12px}
+ #evCard.accountCard .fdRefs{margin:3px 0}
+ #evCard.accountCard .egActions{margin-top:4px}
+}
