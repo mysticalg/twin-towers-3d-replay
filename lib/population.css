@@ -188,3 +188,11 @@
  .windowStory .nwStudy{padding:10px}
  .windowStory .nwStudy .egActions button{flex:1 1 auto;font-size:13px;white-space:normal}
 }
+
+#evCard #evOutfit{color:#b1e4dc;font-size:12px;line-height:1.35;margin:4px 0 6px}#evCard #evOutfit[hidden]{display:none}
+
+#evCard .evDressLine{display:flex;align-items:center;gap:7px;justify-content:space-between}
+#evCard #evNear{margin-top:3px;font-size:12px;white-space:nowrap;padding:6px 10px;color:#d8e8e4;background:#36515a;border-radius:6px;border:0}
+#evCard #evNear:hover{background:#486968}
+#evCard #evNear[aria-pressed=true]{background:#b4e7d6;color:#173e40}
+#evCard #evNear[hidden]{display:none}
