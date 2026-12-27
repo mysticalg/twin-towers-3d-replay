@@ -119,3 +119,6 @@
  #egGroundBar:not(.egIsolated) #egGroundMap{grid-column:1/-1}
 }
 #egGroundBar[hidden]{display:none!important}
+#evCard #evNextAction{width:100%;margin:7px 0 3px;font-size:12px;color:#b6f9ea;background:#296356;font-variant-numeric:tabular-nums}
+#evCard #evNextAction:hover,#evCard #evNextAction:focus-visible{background:#347766}
+#evCard #evNextAction[hidden]{display:none}
