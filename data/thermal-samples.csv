@@ -1,0 +1,9 @@
+survey_date,USGS_id,latitude_wgs84,longitude_wgs84,estimated_K,estimated_C,estimated_F,hot_fraction_percent,equivalent_area_m2,position_uncertainty_m,plan_x_m,plan_y_m,reference
+2001-09-16,A,40.713105556,-74.011508333,1000,726.85,1340.33,15,0.56,6,65.46,166.12,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
+2001-09-16,B,40.713094444,-74.012091667,830,556.85,1034.33,2,0.08,6,22.95,141.14,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
+2001-09-16,C,40.711913889,-74.013577778,900,626.85,1160.33,20,0.8,6,-23.32,-34.4,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
+2001-09-16,D,40.711663889,-74.013038889,790,516.85,962.33,20,0.8,6,29.96,-36.61,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
+2001-09-16,E,40.711272222,-74.013930556,710,436.85,818.33,10,0.4,6,-14.85,-111.18,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
+2001-09-16,F,40.710761111,-74.012972222,700,426.85,800.33,10,0.4,6,83.49,-121.56,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
+2001-09-16,G,40.711094444,-74.012602778,1020,746.85,1376.33,1,0.04,6,92.85,-74.05,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
+2001-09-16,H,40.710722222,-74.012086111,820,546.85,1016.33,2,0.08,6,151.08,-89.03,https://pubs.usgs.gov/of/2001/ofr-01-0429/thermal.r09.html
