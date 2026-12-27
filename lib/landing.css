@@ -1,0 +1,46 @@
+#world.landActive :is(#viewers,#operations,#peopleBadge,#locationTag,#dayNote,#spanTools,#personPin,#brand3,#floorReveal,#peopleLive,#sourceBound,#orbitHint,#compass,#observationLabels){display:none!important}
+#world.landActive #clockBlock{min-width:0;padding:9px 13px}
+#world.landActive #space{cursor:crosshair}
+#world.landActive #space:active{cursor:grabbing}
+#landCanvas{pointer-events:none;position:absolute;inset:0;height:100%;width:100%;z-index:3}
+#landPane,#landKey{position:absolute;z-index:9;color:#eaf4f2;background:#122b33f7;border:1px solid #a1cdc643;box-shadow:0 6px 20px #00181c22;border-radius:12px;line-height:1.3;font-size:13px}
+#landPane{right:15px;top:15px;width:min(320px,45%);padding:12px;max-height:calc(100% - 65px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#landKey{left:50%;bottom:10px;transform:translateX(-50%);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 13px;align-items:center;border-radius:8px;font-size:12px;width:max-content;max-width:calc(100% - 22px);padding:6px 13px;pointer-events:none}
+#landKey b{color:#fbd597;font-weight:600}
+#landKey i{display:inline-block;width:8px;height:8px;background:#89efda;border-radius:50%;margin-right:5px}
+#landKey span:nth-child(2) i{background:#afd8ff}
+#landKey span:nth-child(3) i{background:#f9f6e7}
+#landPane :is(.lpRow,.lpHead,.lpFoot,form){display:flex;gap:5px;align-items:stretch}
+#landPane .lpRow,#landPane .lpFoot{margin-top:6px}
+#landPane :is(button,select,input),#evPane #evLand,#evCard #evToLand{color:#e2f3f3;border-radius:6px;font:inherit;font-weight:560;background:#2a4952;padding:7px 8px;border:1px solid transparent;min-width:0}
+#landPane :is(select,input){border-color:#64928e61;background:#19383f}
+#landPane :is(input,form){width:1px;flex:1}
+#landPane :is(select,.lpRow>button){flex:auto}
+#landPane input::placeholder{color:#a5c1c1}
+#landPane button:hover,#evPane #evLand:hover,#evCard #evToLand:hover{background:#43646d}
+#landPane :is(button[aria-pressed=true],#landEnd:enabled){background:#9ee6d1;color:#13383c}
+#landPane button:disabled{opacity:.46}
+#landPane .lpRow :is(#landPrev,#landNext){flex:0 0 36px;font-size:20px;line-height:18px;padding-inline:12px}
+#landPane .lpHead #landMin{color:#c1f5e4;font-size:15px;text-align:left;flex:1;background:transparent;padding-inline:0}
+#landPane .lpHead #landClose{font-size:18px;line-height:1}
+#landPane .lpFoot{justify-content:space-between}
+#landPane .lpFoot button{padding:5px 0 2px;color:#91decd;background:transparent;font-size:12px}
+#landPane .lpFoot button:hover{text-decoration:underline}
+#landInfo,#landTotal{margin:9px 0 7px;border-top:1px solid #57747c8f;padding:9px 2px 0;font-variant-numeric:tabular-nums}
+#landInfo b,#landInfo strong{color:#ffd18a}
+#landInfo p{margin:2px 0 4px;color:#d2e1e5;line-height:1.35;font-size:13px}
+#landTotal{font-size:12px;color:#abdbd4;line-height:1.45}
+#landPane[hidden],#landCanvas[hidden],#landPane [hidden],#landKey[hidden]{display:none}
+#evPane #evLand,#evCard #evToLand{width:100%;margin-top:5px;color:#f9dbab;font-size:13px;padding-block:6px;background:#375157}
+@media(max-width:769px),(max-height:535px){
+ #landPane{right:8px;top:8px;padding:8px;width:min(312px,52%);font-size:12px}
+ #landPane :is(button,select,input){padding:6px}
+ #world.landActive #reading{font-size:18px}
+ #landKey{font-size:11px;gap:3px 8px;bottom:6px}
+}
+@media(max-width:649px){
+ #world.landActive #clockBlock{top:6px;left:6px;padding:4px 7px}
+ #world.landActive #clockBlock>*:not(:first-child){display:none}
+ #landPane{top:auto;bottom:54px;width:min(310px,calc(100% - 16px));max-height:calc(100% - 106px)}
+ #landKey{width:310px}
+}
