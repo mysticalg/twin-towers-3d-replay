@@ -3,12 +3,12 @@
 #dayNote{pointer-events:auto;color:#abeedc;border:1px solid #9bf5dd52;background:#0a272d75;padding:3px 7px;margin:7px 0 0;letter-spacing:0;font-size:11.5px}
 #dayNote:hover{color:white;background:#24615ee8}
 #world.thin #dayNote{display:none}
-#stPin,#irHit,#studyMark,#patchMark{position:absolute;left:0;top:0;font-size:12px;line-height:1.3;background:#0e2530ed;color:white;padding:5px 9px;border-radius:5px;box-shadow:0 1px 6px #05222a35;border:1px solid #e0fff860;letter-spacing:.005em}
+#stPin,#irHit,#studyMark,#patchMark,#ventMark,#bandMark{position:absolute;left:0;top:0;font-size:12px;line-height:1.3;background:#0e2530ed;color:white;padding:5px 9px;border-radius:5px;box-shadow:0 1px 6px #05222a35;border:1px solid #e0fff860;letter-spacing:.005em}
 #stPin:before,#irHit:before,#studyMark:before{position:absolute;left:var(--pointerX);top:var(--pointerY);transform:translate(-50%,-50%);content:"";width:10px;height:10px;border:2px solid #ffdc8f;border-radius:100%;box-shadow:0 0 0 2px #12303bc9,inset 0 0 0 1px #12303b7a}
-#patchMark b{color:#ffcf82}
-#stPin:hover,#irHit:hover,#patchMark:hover,#studyMark:hover{background:#082931;color:#a0efda}
-#world.thin #patchMark span{display:none}
-#world.thin #patchMark,#world.thin #studyMark,#world.thin #stPin,#world.thin #irHit{font-size:10px;padding:4px 6px}
+#ventMark b,#patchMark b{color:#ffcf82}
+#bandMark:hover,#ventMark:hover,#stPin:hover,#irHit:hover,#patchMark:hover,#studyMark:hover{background:#082931;color:#a0efda}
+#world.thin #ventMark span,#world.thin #patchMark span{display:none}
+#world.thin #ventMark,#world.thin #patchMark,#world.thin #studyMark,#world.thin #stPin,#world.thin #irHit{font-size:10px;padding:4px 6px}
 .dayTabs,.studyActions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:15px}
 .dayTabs{background:#e2ece8;border-radius:9px;padding:4px;grid-template-columns:1.25fr 1fr 1fr .8fr;gap:3px;margin-bottom:19px}
 .dayTabs button{font-size:13.5px;color:#335451;padding:7px 4px;font-weight:610}
@@ -63,12 +63,12 @@
 @media(max-width:410px){#clipPosition{font-size:10px}#stops button{font-size:10px}}
 @media(max-width:355px){#clipPosition{font-size:9px}#stops button{font-size:9px}.dayTabs button{font-size:11px}}
 #world.inSoot :is(#orbitHint,#locationTag,#brand3,#decks,#deckPoint){display:none}
-:is(#stBar,#irTest){display:flex;position:absolute;bottom:13px;left:50%;transform:translateX(-50%);gap:3px;padding:4px;border-radius:8px;background:#102832f7;box-shadow:0 2px 9px #132b3840;color:#fff;border:1px solid #dbfff441}
-:is(#stBar,#irTest) button{font-size:12px;padding:6px 9px;min-height:32px}
-:is(#stBar,#irTest) button:hover{background:#496768}
-:is(#stBar,#irTest) button[aria-pressed=true]{background:#255751;color:#b1f5e3}
+:is(#stBar,#irTest,#irPlate){display:flex;position:absolute;bottom:13px;left:50%;transform:translateX(-50%);gap:3px;padding:4px;border-radius:8px;background:#102832f7;box-shadow:0 2px 9px #132b3840;color:#fff;border:1px solid #dbfff441}
+:is(#stBar,#irTest,#irPlate) button{font-size:12px;padding:6px 9px;min-height:32px}
+:is(#stBar,#irTest,#irPlate) button:hover{background:#496768}
+:is(#stBar,#irTest,#irPlate) button[aria-pressed=true]{background:#255751;color:#b1f5e3}
 #stRead{color:#ffdf98}
-:is(#stBar,#irTest) #stDone{font-size:19px;line-height:1}
+:is(#stBar,#irTest,#irPlate) #stDone{font-size:19px;line-height:1}
 .sootWhich{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px}
 .optsST{display:flex;flex-direction:column;gap:5px;margin-bottom:12px;font-size:13px}
 .optsST label{display:flex;align-items:center;gap:5px}
@@ -76,11 +76,11 @@
 #detailST .quiet{margin-bottom:9px}
 @container(max-width:536px){
  #world.inSoot #compass{display:none}
- :is(#stBar,#irTest){bottom:8px;gap:1px}
- :is(#stBar,#irTest) button{padding:4px 7px;font-size:11px}
+ :is(#stBar,#irTest,#irPlate){bottom:8px;gap:1px}
+ :is(#stBar,#irTest,#irPlate) button{padding:4px 7px;font-size:11px}
 }
 @container(max-width:380px){
- :is(#stBar,#irTest) button{padding:4px 5px;font-size:10.5px}
+ :is(#stBar,#irTest,#irPlate) button{padding:4px 5px;font-size:10.5px}
 }
 #world.inRays :is(#orbitHint,#locationTag,#brand3,#decks,#deckPoint,#compass){display:none}
 #irHit.miss:before{border-color:#ff9673}
@@ -90,3 +90,30 @@
 @container(max-width:370px){
  #irTest button{font-size:10px;padding:4px}
 }
+#irPlate{z-index:5;white-space:nowrap}
+#irPlate #irGrade{color:#ffdb8b}
+#irPlate button{padding:6px 7px}
+#world.inTherm :is(#orbitHint,#locationTag,#brand3,#decks,#deckPoint,#compass){display:none}
+#world.inTherm #imageMix{bottom:63px;z-index:4}
+#bandMark{font-size:10.5px;color:#ffe6a9}
+#ventMark{border-color:#89edd5a0}
+#irLevelsHeading,#southIrHeading{scroll-margin-top:12px}
+@container(max-width:500px){
+ #irPlate{gap:0;max-width:99%;padding:2px}
+ #irPlate button{font-size:10.5px;padding:4px 5px;min-height:28px}
+ #world.inTherm #imageMix{bottom:47px}
+ #irGrade{max-width:102px;overflow:hidden;text-overflow:ellipsis}
+}
+@container(max-width:378px){
+ #irPlate button{font-size:10px;padding:3px}
+ #irPlate #irGrade{max-width:55px}
+ #irPlate{white-space:nowrap}
+}
+@container(max-width:289px){
+ #irPlate #irGrade{display:none}
+}
+.irSample{position:absolute;left:0;top:0;color:#befae7;background:#0a2634e3;border-radius:5px;border:1px solid #96dbcb9e;font:600 12px var(--mono);padding:4px 6px}
+.irSampleCore{color:#ffc866;border-color:#ffce74}
+.irSample:hover{background:#061f2e;color:white}
+#irGrade:after{content:'  ›'}
+@container(max-width:412px){.irSample{font-size:11px;padding:4px}.irSampleCore{border-color:#ffcd62}}
