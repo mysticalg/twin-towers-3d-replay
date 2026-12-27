@@ -51,3 +51,6 @@
  #walkTip {display:none}
 }
 @media(max-width:355px){#walkRack #walkMode{display:none} #walkRack #walkFlight{min-width:35px}}
+
+#walkAir{width:100%;margin-top:8px}
+#walkAir[aria-pressed=true]{color:#a4e5d4;background:#315553}
