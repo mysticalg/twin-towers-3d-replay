@@ -1,0 +1,98 @@
+/* Crew study and exterior evidence cards */
+#modal .evDialog.fdBase{grid-template-columns:minmax(0,1fr)}
+#modal .fdBase>*{min-width:0}
+#modal .nauIntro span{white-space:normal;min-width:0}
+#modal .fdIntro button span,#modal .fdIntro button{white-space:normal;min-width:0;overflow-wrap:anywhere}
+#modal .fdBase .fdTimeline>div{min-width:0}
+#modal .fdBase .fdTimeline button{white-space:normal}
+#streetCard:has(#fdMoment){scrollbar-width:thin}
+#modal:has(.nau){width:min(836px,96vw)}
+#modal .nau{gap:12px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.nau :is(.nauTabs,.nauStep,.nauShort,.nauMember){display:flex;align-items:center;gap:7px}
+#modal .nauTabs button{font-size:13px;padding:9px 13px;text-align:center}
+#modal .nauTabs button:last-child{margin-left:auto}
+#modal .nauTabs button[aria-pressed=true],#modal .nau .nauShow{background:#17655b;color:white}
+.nauTabs{flex-wrap:wrap}
+.nau #nauBody{display:grid;gap:11px;grid-template-columns:minmax(0,1fr)}
+.nauMember>div{flex:1;min-width:0}
+.nauMember small{margin:4px 0 0 5px}
+#nauSelect,#nauScope{width:100%;max-width:100%;font-weight:660;font-size:15px}
+#nauSelect{font-size:16px}
+.nauGrid{display:grid;grid-template-columns:1.16fr 1fr;gap:13px}
+.nauGeo{min-width:0}
+.nauMap{position:relative;width:100%;overflow:hidden;aspect-ratio:380/282;border-radius:9px;background:#244747}
+.nauMap svg{display:block;width:100%;height:100%}
+#modal .nauMap .nauPin{position:absolute;width:21px;height:21px;transform:translate(-50%,-50%);background:#a3e5d4;color:#153c39;font-size:11px;padding:0;border:1.7px solid #15363f;border-radius:50%;text-align:center;display:grid;place-items:center;box-shadow:0 2px 7px #112c3380}
+#modal .nauMap .nauPin.chosen{background:#ffcd7c;outline:2px solid #ffcf805c;z-index:2}
+#modal .nauMap .nauPin:is(:hover,:focus-visible){background:white;outline:2px solid #85ece8;z-index:3}
+.nauGeo small{margin:7px 2px 0;font-size:11px}
+#nauStops{overflow:auto;min-height:162px;height:0;align-self:stretch;min-height:100%;overscroll-behavior:contain;scrollbar-width:thin;display:flex;flex-direction:column;gap:4px}
+#modal #nauStops button{display:flex;align-items:center;gap:10px;font-size:13px;text-align:left;font-weight:640;background:#ebf1f0;padding:7px 9px;line-height:1.3}
+#nauStops b{border-radius:50%;min-width:24px;text-align:center;background:#d3e6e2;line-height:24px}
+#modal #nauStops button:hover{background:#d1e6df}
+#modal #nauStops button[aria-pressed=true]{background:#163940;color:#fff}
+#nauStops button[aria-pressed=true] small{color:#ade6d8}
+#nauStops button[aria-pressed=true] b{background:#ffcd7c;color:#1b3538}
+.nauStep .nauShow{margin-left:auto}
+.nauStep b{font-size:13px;font-variant-numeric:tabular-nums}
+.nauPosition{padding:12px 14px 13px;background:#e5efee;border-radius:10px}
+.nauPosition .nauStep{margin-bottom:10px}
+.nauPosition strong{font-size:17px}
+.nauPosition p{margin:4px 0 7px}
+.nauPosition .fdRefs a{font-size:13px}
+.nauShort{flex-wrap:wrap}
+#modal .nauShort button,.nauShort small{font-size:11.5px}
+.nauCompare,.nauClips{max-height:52vh;display:flex;flex-direction:column;gap:6px;overflow:auto;overscroll-behavior:contain}
+.nauCompare>div,.nauClips>div{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:6px;background:#edf2f1;border-radius:8px;align-items:center}
+#modal .nauCompare button:first-child{display:flex;align-items:center;text-align:left;gap:9px;background:transparent;padding:3px}
+#modal .nauCompare button:first-child:hover{background:#d5e6e2}
+.nauCompare .fdInit,.nauCompare .fdImg{width:32px;height:39px;font-size:12px}
+.nauClips>div{grid-template-columns:auto 1fr;align-items:start;padding:12px}
+.nauClips p{line-height:1.36;font-size:13px;margin:3px 0 7px}
+.nauClips .nauPlay{font-variant-numeric:tabular-nums;white-space:nowrap;padding:6px 9px;background:#1c474a;border-radius:6px;color:#b5f1de;font-weight:620;text-decoration:none}
+.nauClips .nauPlay:hover{background:#2d655e}
+#modal .nauIntro{display:flex;align-items:center;gap:10px;color:#fff;background:#21665d;justify-content:space-between;padding:10px 15px}
+#modal .nauIntro:hover{background:#194c4a}
+#modal .nauIntro small{color:#d7f8ef;margin-top:3px}
+.nauIntro b{font-size:15px}
+.nauIntro strong{flex:none}
+#walkTag.streetMark{max-width:230px;line-height:1.25;white-space:normal;text-align:center;background:#162f37eb;border:1px solid #efd49e99}
+#streetCard:has(#fdMoment){width:min(310px,calc(100% - 22px));line-height:1.4}
+#streetCard:has(#fdMoment) .fdPlace{font-size:15px;margin-top:9px;color:#ffda97;font-weight:640}
+#streetCard:has(#fdMoment) .fdSmall{background:#2b4650}
+#streetCard #fdMoment{font-size:11.5px;color:#c0d8dc}
+#streetCard .fdRefs a{color:#addece}
+#streetCard button:disabled{opacity:.45}
+#streetCard .egActions,#evCard .egActions{flex-wrap:wrap;justify-content:flex-start;gap:5px}
+#streetCard .egActions button{padding:6px 8px}
+#streetCard .egTop{display:flex;justify-content:space-between;align-items:center}
+#streetCard #fdDismiss{line-height:1;font-size:16px}
+#operations #showNaudet{color:#ffe1a4}
+#streetCard .fdNaudet,#evCard .fdNaudet{background:#356760;color:#b7f8e9}
+@media(max-width:660px){
+ #modal .nauTabs{gap:5px}
+ #modal .nauTabs button{font-size:11.5px;padding:7px;flex:1}
+ #modal .nauTabs button:last-child{display:none}
+ #nauSelect,#nauScope{font-size:14px;padding:7px}
+ .nauMember .fdInit,.nauMember .fdImg{width:33px;height:42px}
+ #modal .nauMember button,#modal .nauStep button,#modal .nauCompare button{font-size:12px;padding:7px}
+ .nauMember small,.nauCompare small,#nauStops small{font-size:11px}
+ .nauStep{flex-wrap:wrap}
+ .nauPosition{padding:10px}
+ .nauCompare>div{gap:5px;grid-template-columns:1.13fr 1fr}
+ .nauGrid{grid-template-columns:1fr}
+ #nauStops{min-height:118px;height:16vh}
+ #modal #nauStops button{padding:5px 8px;font-size:12px}
+ .nauGeo{display:flex;flex-direction:column;align-items:center}
+ .nauMap{height:min(23vh,221px);width:auto;max-width:100%}
+ .nauGeo small{display:none}
+ #modal .nauMap .nauPin{font-size:10px;width:17px;height:17px}
+ #modal .nau .nauClips>div{display:flex;flex-direction:column;gap:7px}
+ #modal .nauClips{max-height:48vh}
+ #modal .nauIntro{padding:9px}
+ #modal .nauIntro strong{font-size:12px}
+ #walkTag.streetMark{max-width:194px;font-size:11px}
+ #streetCard:has(#fdMoment){max-height:40%;bottom:45px}
+}
+@media(max-height:520px){#streetCard:has(#fdMoment){max-height:calc(100% - 75px);width:242px;bottom:8px}}
+@media(max-width:600px){#operations{max-width:min(142px,calc(100vw - 202px));gap:4px 6px}#operations button{font-size:10.5px}}

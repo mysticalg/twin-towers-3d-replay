@@ -92,3 +92,7 @@
 }
 @media(max-width:490px){#operations{max-width:145px;gap:4px;justify-content:space-between}}
 @media(max-width:366px){#world.evActive #clockBlock .zone{display:none}#evPane .egModes button{padding:5px 4px}#evPane .egModes{gap:2px}}
+#evTiming{display:block;font-size:11.5px;line-height:1.35;color:#abe4d6;margin:3px 0 5px}
+#evTiming[hidden]{display:none}
+#evStatus{max-width:calc(100% - 28px);white-space:normal;text-align:center}
+@media(max-width:660px){#evTiming{font-size:10px}}

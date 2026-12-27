@@ -1,5 +1,6 @@
 ﻿tower,time_EDT,source_minutes_bin_end,estimated_fraction_survivors_out,estimated_survivors,estimated_initial_population,reference
 1,08:46:30,0,0.0,7470,8960,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
+1,08:46:42,illustrative response lag,0.0,7470,8960,"Scenario only, no measured first-exit second"
 1,08:51:30,5,0.065,7470,8960,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
 1,08:56:30,10,0.085,7470,8960,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
 1,09:01:30,15,0.13,7470,8960,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
@@ -22,6 +23,7 @@
 1,10:26:30,100,0.985,7470,8960,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
 1,10:28:22,105,1.0,7470,8960,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
 2,08:46:30,0,0.0,7940,8600,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
+2,08:46:42,illustrative response lag,0.0,7940,8600,"Scenario only, no measured first-exit second"
 2,08:51:30,5,0.04,7940,8600,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
 2,08:56:30,10,0.165,7940,8600,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
 2,09:01:30,15,0.34,7940,8600,"NCSTAR 1-7, Table 4-1 and Fig. 10-2"
