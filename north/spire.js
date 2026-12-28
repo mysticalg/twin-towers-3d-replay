@@ -184,7 +184,7 @@ const Spire=(()=>{
   const index=(i,h)=>{
    const heights=i<5?levels:outerLevels;
    const base=i<5?i*levels.length:5*levels.length+(i-5)*heights.length;
-   let k=0;while(k+2<heights.length&&h<heights[k+1])++k;
+   let k=0;while(k+2<heights.length&&h<=heights[k+1])++k;
    return base+k+Math.max(0,Math.min(.9999,(heights[k]-h)/(heights[k]-heights[k+1])));
   };
   // A joint stores two samples on the centrelines, a weight, and a 3D offset.
@@ -309,7 +309,15 @@ const Spire=(()=>{
    const col=[main,short,upright,inside,side,side,steel,inside,steel][j];
    if(j===5||j===6){
     post(h=>p(j,h),axes[j],high,j===5?edge:dark,j===5?9:8,186);
-    post(h=>p(j,h),axes[j],186,col,5);
+    // The lower end of the hinge must sample the standing rail. Sampling
+    // 186 again welds the stump to the flying leaf and stretches one
+    // floor cut into a long false diagonal. Use the independent 185.9
+    // knot plus its cap, so both cuts still meet in the intact frame.
+    const outline=profiles[axes[j]];
+    outline.breakAt=outline.length;
+    const bottom=h=>h===186?p(j,185.9,0,0,.1):p(j,h);
+    outline.push([186,bottom(186)]);
+    post(bottom,axes[j],186,col,5);
    }else post(h=>p(j,h),axes[j],high,col,j===0?6:Math.min(j,5));
   }
   post(inner,502,CoreLayout.z[59]+.34,steel,7);
@@ -565,7 +573,9 @@ const Spire=(()=>{
     const h=Math.min(35.94,k*pitch);
     head.push([185.56+h,arm(h,u)])
    }
-   profiles[id].unshift(...head)
+   head.push([185.56,arm(0,u)]);
+   profiles[id].unshift(...head);
+   profiles[id].breakAt=head.length
   }
   // Torn outer lips at the abbreviated left break, within the same bays.
   for(const [m,h,f,l] of [[7,186.15,8,.34],[8,184.57,7,.21],[7,178.28,8,.47],[5,181.3,6,.4],[8,166.78,7,.63]]){
@@ -641,6 +651,11 @@ const Spire=(()=>{
  function stations(d,column,t){
   const a=state(d,t);
   return profile(d,column).map(node=>point(a,t,node))
+ }
+ // Keep the two exposed edges independent in selection overlays, too.
+ function strands(d,column,t){
+  const pts=stations(d,column,t),cut=profile(d,column).breakAt;
+  return cut?[pts.slice(0,cut),pts.slice(cut)]:[pts]
  }
  function tip(d,column,t,axes=state(d,t)){
   return point(axes,t,profile(d,column)[0])
@@ -886,5 +901,5 @@ const Spire=(()=>{
   };
  }
 
- return {decode,mount,dust,tops,members,profile,state,stations,tip,study};
+ return {decode,mount,dust,tops,members,profile,state,stations,strands,tip,study};
 })();

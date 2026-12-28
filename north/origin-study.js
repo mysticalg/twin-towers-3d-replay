@@ -229,7 +229,7 @@ const OriginStudy=(()=>{
   if(!a||!visible(a))return;
   const pos=marker(a,t),col=ink(a);
   if(a.post){
-   path(Spire.stations(d.spire,a.column,t),col+'d2',2.1)
+   for(const run of Spire.strands(d.spire,a.column,t))path(run,col+'d2',2.1)
   }else if(a.tr&&prefs.guides){
    const [,x,y]=CoreLayout.at(a.column);
    ctx.setLineDash([4,4]);

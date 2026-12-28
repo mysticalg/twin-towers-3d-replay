@@ -145,5 +145,35 @@ for(const [name,column,z,count]of [['A',905,221.7,55],['B',908,207.4,40]]){
 const report=comparison.join('\n')+'\n';
 if(process.argv.includes('--export'))fs.writeFileSync(path.join(root,'data/core-south-check.csv'),report);
 else assert.equal(read('data/core-south-check.csv').replace(/\r\n/g,'\n'),report);
+// A detached rail must never link a free end to the standing stump.
+// Evaluate the actual instancing data, not just the projected tip picks.
+{
+ const d=U.beams,ms=Spire.members(d.levels),ramp=(x,l,h)=>{let f=Math.max(0,Math.min(1,(x-l)/(h-l)));return f*f*(3-2*f)};
+ function memberAt(data,i,a,t){
+  const pos=(j,k)=>{const q=Math.floor(j)*3+k;return a[q]+(a[q+3]-a[q])*(j%1)};
+  return [0,1].map(side=>{
+   const j=i+side*6,h=data[i+18+side],r=1-ramp(t,291-.56*Math.max(0,h-186),382)*ramp(h,74,185);
+   return [0,1,2].map(c=>{const p=pos(data[j],c);return p+(pos(data[j+1],c)-p)*data[j+2]+data[j+3+c]+(c===2?0:data[i+21+side*2+c]*r)})
+  })
+ }
+ for(const sec of [0,22,24.7,25.3,26,27,28,29.704,31,32.45,33,36,40]){
+  const t=sec*30,a=Spire.state(d,t);
+  for(let i=0;i<ms.length;i+=25){
+   const len=dist(...memberAt(ms,i,a,t));
+   assert(len<17,`overspanned spire member ${i/25} at ${sec}s, ${len} m`);
+  }
+  for(const column of [506,606,507,607]){
+   const runs=Spire.strands(d,column,t);
+   assert.equal(runs.length,2);
+   for(const run of runs)for(let i=1;i<run.length;i++){
+    assert(dist(run[i-1],run[i])<10,`highlight across break on ${column} at ${sec}s`)
+   }
+   const gap=dist(runs[0].at(-1),runs[1][0]);
+   if(!sec)assert(gap<.01);
+   if(sec===29.704&&(column===506||column===606))assert(gap>95);
+  }
+ }
+ console.log(ms.length/25,'North spire members checked, including both edges of the break at +29.704 s')
+}
 console.log('PASS · continuity, lengths, weld, impact gaps, projected positions and seeking');
 function abs(x){return Math.abs(x)}
