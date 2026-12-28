@@ -90,6 +90,57 @@ for(const w of [1,2]){
    }
   }
  }
+ // Ground Zero constrains final appearance, not release times. Check the
+ // kinematics independently from the source tracks at the high ends.
+ const plan=set.getModel(typical,true),feet=plan.parts.filter(p=>p.atFoot);
+ assert.equal(new Set(feet.map(p=>p.id)).size,47);
+ const still=plan.axes.filter(a=>a.stump>0);
+ assert.equal(still.length,w===1?14:0);
+ const postTops=[];
+ for(const q of plan.axes){
+  const run=q.spans.filter(p=>p.atFoot);
+  assert.equal(run[0].lo,0);
+  assert(abs(run.at(-1).hi-A.foundation.cut)<1e-6);
+  assert(abs(run.reduce((s,p)=>s+p.span,0)-A.foundation.cut)<1e-5);
+  assert(abs(run.filter(p=>p.kept).reduce((s,p)=>s+p.span,0)-q.stump)<1e-5);
+  const upper=run.filter(p=>!p.kept);
+  assert(upper.every(p=>Number.isFinite(p.release)&&p.release===upper[0].release));
+  for(const p of run){
+   const times=p.kept?[-1,11,13,25,40]:[0,...[-1e-6,0,1e-6,.11,.33,.55,.85,1].map(k=>p.release+k*p.hinge.duration),40];
+   let previous;
+   for(const t of times){
+    const st=A.state(p,t),a=A.node(p,st,p.lo),b=A.node(p,st,p.hi);
+    assert(abs(dist(a,b)-p.span)<1e-5,'base length '+q.id+' at '+t);
+    assert(Math.min(a[2],b[2])>-.0001,'member below lobby datum '+q.id);
+    if(t<=0)assert(dist(a,[q.x,q.y,p.lo])<1e-5&&dist(b,[q.x,q.y,p.hi])<1e-5);
+    if(previous&&abs(t-p.release)<.00001)assert(dist(previous,b)<.0002,'jump at release');
+    if(p.kept&&t===40&&abs(p.hi-q.stump)<.0001)postTops.push(b[2]);
+    previous=b;
+   }
+  }
+ }
+ if(w===1){
+  assert.equal(postTops.length,14);assert(Math.max(...postTops)>23&&Math.min(...postTops)<8);
+  const at=t=>plan.axes.filter(a=>a.spans.find(p=>p.atFoot&&!p.kept).release>t);
+  assert(at(27).length>at(31.65).length);
+  assert(at(31.65).length>=3&&at(32.85).length===0);
+ }
+ const atGrade={scenario:typical,feet:true,below:true,ties:true,braces:true};
+ const late=set.draw(40,atGrade);
+ assert(feet.every(p=>late.states[p.j]),'low members disappeared');
+ assert.equal(!!late.last,w===2);
+ if(w===2){
+  const {x,y}=plan.index[1001],[a,b]=late.last;
+  assert(dist(a,[x,y,-21.336])<.0001&&abs(dist(a,b)-10.9728)<.00001);
+  assert(b[2]<0);
+  assert(!set.draw(34,{...atGrade,solo:true,column:905}).last);
+  assert(set.draw(34,{...atGrade,solo:true,column:1001}).last);
+  assert(!set.draw(34,{...atGrade,below:false}).last)
+ }
+ const baseHash=t=>{set.draw(t,atGrade);return Buffer.from(set.mesh.instanceMatrix.array.slice(0,16*set.mesh.count).buffer)};
+ const stateT=w===1?31.53:24.128,initial=baseHash(stateT);
+ baseHash(40);baseHash(0);assert.deepEqual(baseHash(stateT),initial);
+ console.log('Low frame',w,feet.length,'runs,',postTops.length,'estimated posts, below-grade record',!!late.last);
  const hash=t=>{set.draw(t);return Buffer.from(set.mesh.instanceMatrix.array.slice(0,16*set.mesh.count).buffer)};
  const before=hash(8.49);hash(23.71);hash(-.1);assert.deepEqual(hash(8.49),before)
 }

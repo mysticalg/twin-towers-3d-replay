@@ -42,7 +42,7 @@ aside{grid-column:2;grid-row:1/3;min-height:0;padding:1.14rem 1.28rem 1rem;backg
 .choose{display:flex;gap:.33rem}
 .choose button{font-size:.94rem;padding:.57rem .31rem;flex:auto}
 #modes{margin:.7rem auto 1.32rem;border-bottom:1px solid #42616a;gap:.24rem}
-#modes button{border-radius:0;font-size:.93rem;background:none;color:#b8cfd5;padding:.56rem .17rem;border-bottom:3px solid transparent;margin-bottom:-1px}
+#modes button{border-radius:0;font-size:.88rem;background:none;color:#b8cfd5;padding:.56rem .17rem;border-bottom:3px solid transparent;margin-bottom:-1px}
 #modes button[aria-pressed=true]{color:var(--aqua);border-color:var(--aqua)}
 #recordLabel,.planHead small{font-size:.84rem;color:var(--muted)}
 #record{width:100%;margin-top:.35rem;text-overflow:ellipsis;border:1px solid #44606a}
@@ -58,6 +58,7 @@ aside{grid-column:2;grid-row:1/3;min-height:0;padding:1.14rem 1.28rem 1rem;backg
 #tours{display:flex;flex-wrap:wrap;gap:.46rem;margin-bottom:1rem}
 #tours button{flex:auto;padding:.51rem;font-size:.9rem}
 #switches{display:grid;grid-template-columns:1fr 1fr;gap:.6rem .35rem;font-size:.9rem;border-top:1px solid var(--line);padding-top:.99rem}
+#switches label[hidden]{display:none}
 #switches label{display:flex;align-items:center;gap:.45rem;cursor:pointer;color:#d0dfe2}
 #switches input{margin:0;height:16px;width:16px;cursor:pointer}
 #sources{display:grid;gap:.4rem;font-size:.91rem;font-weight:550;margin-top:1.1rem}
