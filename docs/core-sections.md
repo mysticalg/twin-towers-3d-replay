@@ -51,6 +51,16 @@ The [image check](../data/core-south-check.csv) uses the same [image marks](../d
 
 The labels stop at the last supported frame. One view cannot establish the true depth, a precise break time or an absolute error in metres.
 
+## Floor beams, braces and the outward arm
+
+Use **Floor beams** for horizontal framing and **Diagonal braces** for the lobby, plant levels and hat truss. Both start before movement and follow the same columns through the remnant stage. The previous view used sparse framing and then replaced it with a different mesh partway through the replay.
+
+The [NIST framing description](https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-2a.pdf#page=35) and [hat truss model](https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-2a.pdf#page=74) guide the layout. Connections between neighbouring lines represent the floor grid. The lobby and mechanical braces are examples of how the bays were braced. The roof uses the project’s digitised truss members, rotated with the core for WTC 2. None of these links establishes the precise connection failure sequence.
+
+A connected beam retains its length as its seats turn. If the columns move beyond its reach, the model releases a seat or divides the beam into shorter lengths whose total equals the original. The post groups turn together below the fitted North Tower tips. Use **Follow piece** to see a sample on a possible path. A piece’s assigned location and length come from the stock record. Its flight, individual bends and final location cannot be recovered from that record.
+
+[Three camera checks](../data/core-arm-check.csv) give predicted image positions for five instants per recording. These pixels locate the model in the source images. They are projections, not independent measurements. At +12.40 s dust obscures the proposed junction. The first fitted upper outline of the outward arm is at +13.17 s. By +14 s the outward motion can be seen. There is no individual member identification, measured joint bend or local temperature for the circled section.
+
 ## Comparing a dust outlet with the core
 
 Choose **Dust puffs**. Turn the camera from the elevation to an oblique view and read the plan. The eight principal [North Tower traces](../north/data/jet-interiors.csv) and [South Tower S04](../data/four-puff-views.csv) use exterior positions. The coloured axis represents a selected line in the initial aircraft damage scenario. It can be changed on the plan. For S04 the side offset of line 903 is under 0.1 m in the straight-on projection, while the two positions are about 39 m apart in depth. That line is distinct from the recovered weld on 801.

@@ -3,7 +3,7 @@ Reads only checked-in site data and the transcribed figure entries below.
 Usage from the replay repository: python tools/build_core_members.py
 """
 from pathlib import Path
-import json, csv
+import json, csv, math
 
 root=Path(__file__).resolve().parents[1]
 data=root/'data'
@@ -30,7 +30,21 @@ def rows(file):
  with (data/file).open(encoding='utf-8-sig',newline='')as f:return list(csv.DictReader(f))
 axes={(int(r['tower']),int(r['column_id'])):(float(r['east_from_centre_m']),float(r['north_from_centre_m'])) for r in rows('core-register.csv')}
 levels={(w,int(r['floor'])):float(r[f'wtc{w}_m'])for r in rows('structural-levels.csv')if r['floor'].isnumeric()for w in [1,2]}
-stock=json.loads((root/'north/data/core-stock.json').read_text(encoding='utf-8-sig'))['columns']
+frame=json.loads((root/'north/data/core-stock.json').read_text(encoding='utf-8-sig'))
+stock=frame['columns']
+# Restrict the roof study to diagonals inside the core. Keep the local
+# offset of each end from the nearest seat. Omit outriggers to the walls.
+def seat(v):
+ x,y,z=[a/1000 for a in frame['joints'][v]]
+ gap,j=min((math.hypot(x-u,y-v),k) for (w,k),(u,v) in axes.items() if w==1)
+ u,v=axes[1,j]
+ return gap,[j,round(x-u,4),round(y-v,4),z]
+hat=[]
+for i,j,b,d,_ in frame['hat']:
+ da,a=seat(i);db,c=seat(j)
+ if a[0]!=c[0] and abs(a[3]-c[3])>.5 and max(da,db)<1.2:
+  hat.append([a,c,b,d])
+assert len(hat)==99
 assert len(axes)==94 and len(stock)==47
 samples=[]
 for row in rows('identified-steel.csv'):
@@ -59,7 +73,7 @@ with (data/'core-reassembly.csv').open('w',encoding='utf8',newline='')as f:
  writer=csv.DictWriter(f,fieldnames=list(samples[0]),lineterminator='\n')
  writer.writeheader()
  writer.writerows(samples)
-geometry=dict(offset=round(offset,4),stock=stock,samples=samples)
+geometry=dict(offset=round(offset,4),stock=stock,samples=samples,hat=hat)
 (data/'CORE_SECTIONS.js').write_text('// Built by tools/build_core_members.py. Splice levels and movement are approximate.\nwindow.CORE_SECTIONS='+json.dumps(geometry,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8',newline='\n')
 print(len(axes),'tower axes,',len(samples),'sample assignments,',len({(x["tower"],x["column"])for x in samples}),'distinct column lines.')
 

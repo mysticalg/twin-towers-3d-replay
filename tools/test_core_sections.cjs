@@ -56,7 +56,28 @@ for(const w of [1,2]){
    }
   }
  }
+ const typical=w===1?'A':'C';
+ const frame=set.draw(0,{scenario:typical});
+ assert(frame.beams>8700&&frame.bracing>220,'missing original framing');
+ const diagonals=set.draw(0,{scenario:typical,ties:false});
+ const horizontals=set.draw(0,{scenario:typical,braces:false});
+ assert.equal(diagonals.beams,0);assert.equal(diagonals.bracing,frame.bracing);
+ assert.equal(horizontals.bracing,0);assert.equal(horizontals.beams,frame.beams);
+ for(const t of [195.999/30,196.001/30]){
+  const q=set.draw(t,{scenario:typical}),s=set.draw(t-.0002,{scenario:typical});
+  assert(Math.abs(q.beams-s.beams)<20&&Math.abs(q.bracing-s.bracing)<6,'frame replacement @ '+t)
+ }
  for(const r of A.samples.filter(b=>b.tower===w)){
+  const p=frame.plan.parts.find(p=>A.sampleOn(p.sample,r.sample));
+  assert(p,'assigned stock missing '+r.sample);
+  const sweep=Number.isFinite(p.release)?[-1,p.release,p.release+.92,p.release+p.touch-.55]:[-1,6.53,12.398,22,29.704,32.6];
+  for(const t of sweep){
+   const s=set.draw(t,{selected:r.sample,solo:true,scenario:typical});
+   assert(s.focus?.every(Number.isFinite)&&s.legs?.length,'lost sample '+r.sample+' @ '+t);
+   assert.equal(s.visible,1);
+   assert(Math.abs(s.legs.reduce((n,e)=>n+dist(e.a,e.b),0)-p.span)<.002,'deformed length '+r.sample);
+   if(r.joint)assert(s.weld?.every(Number.isFinite))
+  }
   for(const fit of [0,.22,.57,.79,1]){
    const a=set.draw(0,{selected:r.sample,fit,column:r.column});
    assert(a.focus&&a.legs?.length,'Missing '+r.sample);

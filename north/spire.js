@@ -177,7 +177,8 @@ const Spire=(()=>{
  const cache=new WeakMap();
  function members(levels){
   if(cache.has(levels))return cache.get(levels).data;
-  const data=[],profiles={};
+  const data=[],profiles={},uprights=[];
+  let onAxis=false;
   let seed=35874831;
   const random=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};
   const rnd=(a,b)=>a+random()*(b-a);
@@ -215,6 +216,7 @@ const Spire=(()=>{
    // Keep the reference height with the moving material, including
    // after a member bends over or drops below the initial tip.
    data.push(...a,...b,w,d,tw,...c,height(a[0]),height(b[0]),part,...(a.rest||[0,0]),...(b.rest||[0,0]));
+   if(onAxis)uprights.push(...data.slice(-25));
   }
   function line(verts,w,d,col,tw=0){
    const id=idAt(verts[0][0]);
@@ -251,6 +253,7 @@ const Spire=(()=>{
   // tier independently. The nominal plate stock comes from the model,
   // while exposed edges, splits, local folds and displacements are fitted.
   function post(at,id,top,col,part,base=0){
+   onAxis=true;
    const cuts=[top,...CoreLayout.z.slice(1).filter(z=>z<top-.1&&z>base+.1).reverse(),base];
    const outline=profiles[id]??=[];
    for(const h of cuts)if(outline.at(-1)?.[0]!==h)outline.push([h,at(h)]);
@@ -276,6 +279,7 @@ const Spire=(()=>{
      for(const sign of [-1,1])rod(offset(a,sign*w*.5),offset(u,sign*w*.5),.053,d*.76,dark,.03);
     }
    }
+   onAxis=false;
   }
   // A girder sits below its original floor. The visible portion of
   // the frame shortens slightly between the lower junction and the
@@ -561,9 +565,11 @@ const Spire=(()=>{
   const arm=(h,u)=>p(7,195+h/.785,0,0,0,8,u);
   for(let k=0;k<10;k++){
    const a=k*pitch,b=Math.min(35.94,a+pitch);
+   onAxis=true;
    rod(arm(a,0),arm(b,0),.47,.5,steel,-10,8);
    rod(arm(a,.075),arm(b,.075),.24,.41,weather,-10,5);
    if(k<6)rod(arm(a,1),arm(b,1),.4,.48,dark,-10,8);
+   onAxis=false;
    if(k<6||k===8)rod(arm(a,0),arm(a+.11,k<6?1:.34),.31,.32,dark,-10,8);
    if(k===2||k===4)rod(arm(a,.07),arm(b,1),.24,.16,steel,-10,8);
   }
@@ -582,7 +588,7 @@ const Spire=(()=>{
    const at=(z,r,x=0)=>p(m,z,x,0,0,f,r);
    line([at(h,0),at(h-.27,l),at(h-1.01,l+.03,-.21),at(h-2.36,l-.01,.1)],.22,.26,weather);
   }
-  const result={data:new Float32Array(data),profiles};
+  const result={data:new Float32Array(data),uprights:new Float32Array(uprights),profiles};
   cache.set(levels,result);
   return result.data
  }
@@ -632,6 +638,42 @@ const Spire=(()=>{
   if(persistent)descend(d,t,a,left.length);
   return a
  }
+ // Below the tip observations, fit a common horizontal rotation and
+ // translation to the north group at each height. Preserving bay width
+ // avoids reading parallax in the individual contours as elastic strain.
+ // Never change the five measured tips or the separate swinging leaves.
+ function braceTiers(d,t,a){
+  a.grouped=true;
+  const n=d.levels.length*3;
+  const ref=axes.slice(0,5).map(id=>CoreLayout.at(id));
+  for(let i=0;i<d.levels.length;i++){
+   const h=d.levels[i];if(h>=216||h<74)continue;
+   const count=h<195?5:4;
+   const weight=(1-ramp(h,195,216))*(1-ramp(t,870,975));
+   if(weight<=0)continue;
+   let sx=0,sy=0,x=0,y=0,z=0;
+   for(let j=0;j<count;j++){
+    const k=3*i+j*n;
+    sx+=ref[j][1];sy+=ref[j][2];
+    x+=a[k];y+=a[k+1];z+=a[k+2]
+   }
+   sx/=count;sy/=count;x/=count;y/=count;z/=count;
+   let dot=0,cross=0;
+   for(let j=0;j<count;j++){
+    const k=3*i+j*n,u=ref[j][1]-sx,v=ref[j][2]-sy;
+    dot+=u*(a[k]-x)+v*(a[k+1]-y);
+    cross+=u*(a[k+1]-y)-v*(a[k]-x)
+   }
+   const angle=Math.atan2(cross,dot),c=Math.cos(angle),s=Math.sin(angle);
+   for(let j=0;j<count;j++){
+    const k=3*i+j*n,u=ref[j][1]-sx,v=ref[j][2]-sy;
+    a[k]+=weight*(x+c*u-s*v-a[k]);
+    a[k+1]+=weight*(y+s*u+c*v-a[k+1]);
+    a[k+2]+=weight*(z-a[k+2])
+   }
+  }
+  return a
+ }
  function profile(d,column){
   if(!cache.has(d.levels))members(d.levels);
   return cache.get(d.levels).profiles[column]
@@ -642,19 +684,22 @@ const Spire=(()=>{
    const u=axes[a*3+k],v=axes[a*3+k+3];
    return u+(v-u)*s
   }
-  const f=1-ramp(t,291-.56*Math.max(0,height-186),382)*ramp(height,74,185);
+  const f=1-ramp(t,291-.56*Math.max(0,height-186),382)*ramp(height,74,185)*(axes.grouped?ramp(height,195,216):1);
   return [0,1,2].map(k=>{
    const a=at(j[0],k),b=at(j[1],k);
    return a+(b-a)*j[2]+j[k+3]+(j.rest?.[k]||0)*f
   })
  }
- function stations(d,column,t){
-  const a=state(d,t);
+ function verticals(d){
+  if(!cache.has(d.levels))members(d.levels);
+  return cache.get(d.levels).uprights
+ }
+ function stations(d,column,t,a=state(d,t)){
   return profile(d,column).map(node=>point(a,t,node))
  }
  // Keep the two exposed edges independent in selection overlays, too.
- function strands(d,column,t){
-  const pts=stations(d,column,t),cut=profile(d,column).breakAt;
+ function strands(d,column,t,raw){
+  const pts=stations(d,column,t,raw),cut=profile(d,column).breakAt;
   return cut?[pts.slice(0,cut),pts.slice(cut)]:[pts]
  }
  function tip(d,column,t,axes=state(d,t)){
@@ -901,5 +946,5 @@ const Spire=(()=>{
   };
  }
 
- return {decode,mount,dust,tops,members,profile,state,stations,strands,tip,study};
+ return {decode,mount,dust,tops,members,profile,state,verticals,braceTiers,stations,strands,tip,study};
 })();
