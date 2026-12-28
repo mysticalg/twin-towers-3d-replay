@@ -388,3 +388,71 @@
  #world.compact.mapMode{--walk-y:152px}
  #world.walking:not(.simSelected) #walkToggle{top:56px}
 }
+/* Perimeter steel · replay and reverse trace. */
+#world.tracingSteel :is(#mapViews,#viewKey,#dayNote,#peopleBadge,#operations,#dayPanel,#peopleLive,#deckBend,#spanTools,#compass,#orbitHint,#whereNow,#delta,#gzAccess,#personLayerHint,#qualityMark,#stairPanel,#northUp,#streetCard,#streetBadge,#peopleReview){display:none!important}
+#viewKey #viewTrace{display:flex;gap:6px;justify-content:center;font-size:13px;color:#a3f5d7;background:#244f52;width:100%;min-height:32px;margin-top:4px}
+#steelCard{position:absolute;z-index:12;bottom:18px;left:20px;border:1px solid #add7de47;border-radius:13px;padding:12px 13px;color:#eaf3f3;background:linear-gradient(141deg,#142f37fa,#0d252cf7);width:min(316px,calc(100% - 24px));box-shadow:0 4px 18px #08191d50;font-size:13px;line-height:1.28;user-select:none;overflow:auto;overscroll-behavior:contain;max-height:calc(100% - 103px);scrollbar-width:thin;scrollbar-color:#496569 transparent;font-variant-numeric:tabular-nums}
+#steelCard :is(button,select){min-height:32px;padding:6px;color:#e6f4f2;display:flex;align-items:center;justify-content:center;gap:5px;font-weight:630;line-height:1.14;border:0;border-radius:7px;background:#304c56;font-size:13px}
+#steelCard i{display:inline-flex;align-items:center}
+#steelCard svg,#viewTrace svg{width:17px;height:17px}
+.stPin{position:absolute;z-index:8;background:#162c34ed!important;color:#ffe1a0!important;font-size:12px;font-weight:650;border:1px solid #edbd6a96;border-radius:5px;min-height:24px;padding:4px 7px;white-space:nowrap;box-shadow:0 1px 4px #15272f44}
+.stPin.stEnd{border-color:#9ce3d490;color:#bafde8!important}
+.stPin:hover{background:#254852!important}
+#steelCard .stHeading{display:flex;gap:8px;align-items:center}
+#steelCard h3{font-size:17px;line-height:1.1;margin:0;flex:1;letter-spacing:-.3px}
+#steelCard .stHeading>i svg{width:22px;height:22px;color:#a7efd8}
+#steelCard .stHeading span{color:#ffd28d;font-size:12px;font-weight:650}
+#steelCard #stFold{padding:0;min-height:28px;height:28px;width:26px;font-size:18px;background:transparent}
+#world #steelCard.stSmall{padding:6px 10px}
+#world #steelCard.stSmall :is(.stTools,.stTimes,#stFrom,#stProof,.stHeading h3,.stHeading>i,.stHeading>span){display:none}
+#world #steelCard.stSmall .stHeading{float:right;margin-left:4px;gap:2px}
+#world #steelCard.stSmall #stFold{color:#b0f2e7;font-size:12px;width:37px}
+#world #steelCard.stSmall #stPiece{width:calc(100% - 71px);font-size:12px;min-height:29px;height:29px;margin:0 0 3px}
+#world #steelCard.stSmall .stPlay{margin:2px 0 0}
+#world #steelCard.stSmall .stStatus{clear:both}
+#world #steelCard.stSmall #stScrub{margin:0;height:16px}
+#steelCard #stExit{width:31px;height:31px;padding:0;margin-right:-5px}
+#steelCard #stExit svg{width:21px;height:21px}
+#steelCard select{display:block;width:100%;margin-top:8px;border:1px solid #63848d7a;min-height:37px;font-size:14px;color:#f3faf8;background-color:#23434d;padding:6px;cursor:pointer;text-overflow:ellipsis}
+#steelCard optgroup,#steelCard option{background:#173740;color:#e9f5f5}
+#steelCard #stFrom{color:#beccd1;margin:7px 1px 11px;font-size:12px}
+#steelCard .stStatus{display:flex;align-items:baseline;justify-content:space-between;gap:4px}
+#steelCard #stPhase{color:#a1eed8;font-size:14px}
+#steelCard #stRate{font-size:12px;white-space:pre}
+#steelCard #stScrub{appearance:none;cursor:pointer;display:block;background:linear-gradient(to right,#a5eed6 0 var(--r,0%),#55747b var(--r,0%) 100%) center/100% 4px no-repeat;width:100%;min-width:0;height:22px;margin:3px 0 0;padding:0;touch-action:none}
+#steelCard #stScrub::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:50%;background:#a5eed6}
+#steelCard #stScrub::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#a5eed6}
+#steelCard :is(.stTimes,.stPlay,.stTools){display:flex;justify-content:space-between;gap:6px}
+#steelCard .stTimes button,#steelCard #stExit{background:none}
+#steelCard .stTimes button{font-size:12px;min-height:26px;color:#d1e1e5;padding:3px 1px}
+#steelCard .stPlay{margin:8px 0 6px}
+#steelCard .stPlay button,#steelCard .stTools button{flex:1}
+#steelCard .stPlay button{min-height:36px}
+#steelCard .stTools{gap:4px}
+#steelCard .stTools button{font-size:12px;color:#d4e3e6;padding-inline:3px;gap:3px}
+#steelCard .stTools button:first-child{flex:1.28}
+#steelCard .stTools button:last-child{flex:.86}
+#steelCard .stTools svg{width:15px;height:15px}
+#steelCard #stReplay{background:#a2ead3;color:#153b3b}
+#steelCard [aria-pressed=true]{color:#b1f4db!important;background:#265952;box-shadow:inset 0 0 0 1px #69bca5}
+#steelCard details{margin-top:9px;border-top:1px solid #abcdd530;padding-top:7px;font-size:12px;color:#cbdcde;user-select:text}
+#steelCard summary{cursor:pointer;font-weight:640;color:#bfd6da}
+#steelCard p{margin:8px 0;line-height:1.46}
+#steelCard a{color:#9cebce}
+#world #steelCard button:hover,#world #viewTrace:hover{background-color:#40616b;color:white}
+#steelCard :focus-visible{outline:2px solid #ffcf70;outline-offset:1px}
+#world.compact #steelCard{left:10px;bottom:9px;padding:8px 11px;max-height:calc(100% - 80px)}
+@media (max-width:720px),(max-height:680px){
+ #world #steelCard{left:8px;bottom:6px;max-height:calc(100% - 70px);width:min(290px,calc(100% - 16px));padding:7px 10px}
+ #world.tracingSteel #clockBlock{padding:5px 9px}
+ #world #steelCard select{margin-top:4px;height:33px;min-height:33px;font-size:13px}
+ #world #steelCard #stFrom{margin:6px 0}
+ #world #steelCard .stPlay{margin:4px 0}
+ #world #steelCard .stPlay button{min-height:32px}
+ #world #steelCard details{margin-top:6px;padding-top:6px}
+ #world #steelCard #stScrub{height:17px;margin-top:2px}
+}
+@media (max-height:550px) and (orientation:landscape){
+ #world #steelCard{max-height:calc(100% - 10px);left:5px}
+ #world.tracingSteel #clockBlock{display:none}
+}
