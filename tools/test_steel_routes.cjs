@@ -129,4 +129,27 @@ for(const a of Object.values(roof))assert(a.array.every(Number.isFinite));
 draw(U.C1+20,{city:false});assert(!g.scene.children.some(n=>n.visible));
 const scoped=M.optics({id:'WG',dust:false},options);
 assert(scoped.debris&&scoped.city&&!scoped.trails&&!scoped.clouds&&options.clouds);
+// Check the explainer's five launch cases against the actual motion model.
+const article=read('docs/steel-routes.html');
+const cases=article.slice(article.indexOf('const heights='),article.indexOf('function showEnergy()'));
+const energyFor=vm.runInNewContext(cases+';motion');
+const wg=M.byID.WG;
+for(const floor of [70,78,86,94,102]){
+ const h=U.S.z[1][floor];
+ const v=energyFor(floor);
+ const e={...wg,origin:[wg.origin[0],wg.origin[1],h]};
+ let a=0,b=16;
+ for(let i=0;i<54;i++){
+  const mid=(a+b)*.5;
+  if(M.flight(e,mid)[2]>e.point[2])a=mid;else b=mid
+ }
+ const l=-e.tau*Math.expm1(-a/e.tau);
+ e.v=[0,1].map(i=>(e.point[i]-e.origin[i]-M.wind[i]*(a-l))/l).concat(e.vz);
+ assert(dist(M.flight(e,a),e.point)<1e-7);
+ assert(dist(v,[Math.hypot(...e.v.slice(0,2)),Math.hypot(...e.v),Math.hypot(...M.velocity(e,a))])<1e-8);
+ if(floor===86){
+  assert(dist(e.v,wg.v)<1e-7);
+  assert.deepEqual(Array.from(v,x=>(x*x*5/2000).toFixed(2)),['2.34','2.46','9.83'])
+ }
+}
 console.log(M.defs.length+' site pieces, '+M.defs.length*121+' flight samples, all plan cameras, '+post.length/16+' members, segmented vault, deterministic scrubbing and emissions verified.');

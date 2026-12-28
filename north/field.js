@@ -1957,7 +1957,7 @@ function westFold(n){
 }
 function vents(n){
  if(!shape.windows||n<98||n>314)return;
- westJet(n,shape.windows.westJet);
+ if(!shape.onlyOutlets||shape.onlyOutlets.includes('westJet'))westJet(n,shape.windows.westJet);
  if(!shape.showWindows)return;
  if(!probing)westFold(n);
  cornerWave(n,shape.windows.wave);
@@ -2066,6 +2066,7 @@ function jets(n){
  vents(n);
  if(!flow)return;
  if(n>=250){
+  if(shape.onlyOutlets&&!shape.onlyOutlets.includes('northJet'))return;
   const tr=flow.northJet;
   if(!tr||n<=tr.first-2||n>=tr.last+16)return;
   const i=clamp(n-tr.first,0,tr.last-tr.first),tail=Math.max(0,n-tr.last);
@@ -2099,6 +2100,7 @@ function jets(n){
  }
  if(n<88||n>210)return;
  function track(key,wall,outer,base,seed,linger){
+  if(shape.onlyOutlets&&!shape.onlyOutlets.includes(key))return;
   const {points,first,last,rays,half}=flow[key],dt=n-last;
   if(n<first-5||dt>linger)return;
   const at=clamp(n,first,last),end=points[at-first],prev=points[Math.max(0,at-first-7)];
@@ -2657,24 +2659,26 @@ function updateCloud(frame,mode=0,sections=null,original=false){
  railTrails(frame);
  earlyBanks(frame);
  recedingCrests(frame);
- if(typeof EastWake!=='undefined'&&frame>379&&frame<635){
-  const saved=freeTip;
-  freeTip=true;
-  EastWake.wake(frame,puff,diffuse);
-  EastWake.curl(frame,puff,diffuse);
-  EastWake.upright(frame,puff,diffuse);
-  EastWake.arm(frame,shape.armPath,puff);
-  freeTip=saved;
+ if(shape.showTrails!==false){
+  if(typeof EastWake!=='undefined'&&frame>379&&frame<635){
+   const saved=freeTip;
+   freeTip=true;
+   EastWake.wake(frame,puff,diffuse);
+   EastWake.curl(frame,puff,diffuse);
+   EastWake.upright(frame,puff,diffuse);
+   EastWake.arm(frame,shape.armPath,puff);
+   freeTip=saved;
+  }
+  tipWakes(frame);
+  westOverhang(frame);
+  southTrails(frame);
+  turningWake(frame);
+  stripWake(frame);
+  nearTrails(frame);
+  if(slot)gridWake(frame,slot);
+  drape(frame);
+  frameTrails(frame,sections);
  }
- tipWakes(frame);
- westOverhang(frame);
- southTrails(frame);
- turningWake(frame);
- stripWake(frame);
- nearTrails(frame);
- if(slot)gridWake(frame,slot);
- drape(frame);
- frameTrails(frame,sections);
  if(mode!==1)jets(frame);
  return volume
 }

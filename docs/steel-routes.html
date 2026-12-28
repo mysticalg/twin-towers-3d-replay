@@ -31,9 +31,20 @@ button[aria-pressed=true]{background:#a2e8d8;color:#153d40}#plot .route{stroke:#
 #plot .active text{fill:#ffd28a}#plot .grid{stroke:#467078;stroke-dasharray:4 5;opacity:.72}
 #try{min-height:3em;display:block;color:#ffda97;font-size:.95rem}li{margin:.6em 0}code{color:#cde7e8;font-size:.9em;overflow-wrap:anywhere}
 @media(max-width:780px){.intro,.comparison{grid-template-columns:1fr;gap:0}.intro figure{max-width:30rem}.comparison figure{max-width:450px}.photo img{width:1669.69%}td,th{font-size:clamp(11px,3.38vw,14px)}p{font-size:16px}dl{grid-template-columns:1fr 1fr}.links{font-size:.92em}}
+#energy{margin:1.85em 0 1em;padding:1.45em clamp(.95em,3vw,2em);background:#17343e;border-radius:9px}
+#energy h3{font-size:1.32em;margin:0 0 .6em}#energy details{margin-top:.9em}#energy summary{color:#a2e8d8;font-weight:600;cursor:pointer}
+.balance{display:flex;align-items:center;gap:.7em;flex-wrap:wrap;font-variant-numeric:tabular-nums;margin-bottom:.3em}
+.balance strong{color:#ffd28a;min-width:5.7em}#mass{flex:1 1 13rem;min-width:7em;max-width:100%;height:32px;accent-color:#94e1d3;cursor:pointer}
+#estimate{display:block;margin:1.2em 0;font-variant-numeric:tabular-nums}
+#estimate>strong{color:#ffd28a;font-size:1.13em}
+.kinetic{display:grid;grid-template-columns:1fr auto;gap:.3em;font-size:.95em;margin-top:.85em}
+.meter{grid-column:1/-1;background:#0b242e;border-radius:5px;overflow:hidden}
+.meter i{display:block;height:9px;background:#9be7d8;border-radius:5px}
+.kinetic:last-child i{background:#ffd28a}
+@media(max-width:480px){#mass{order:3;flex-basis:100%}.kinetic{font-size:.86rem}.balance{gap:.45em}.balance button{margin-left:auto}}
 </style>
 <main>
-<nav aria-label="Sections"><a href="../index.html#steel=WG&amp;rate=0.5">← Open 3D trace</a><a href="#paths">Possible origins</a><a href="#west">West of the site</a><a href="#liberty">Liberty Street</a><a href="#site">On site</a><a href="#piles">Rubble</a><a href="#method">Method</a></nav>
+<nav aria-label="Sections"><a href="../index.html#steel=WG&amp;rate=0.5">← Open 3D trace</a><a href="#paths">Possible origins</a><a href="#energy">Energy</a><a href="#west">West of the site</a><a href="#liberty">Liberty Street</a><a href="#site">On site</a><a href="#piles">Rubble</a><a href="#method">Method</a></nav>
 <h1>Where did the steel come from?</h1>
 <div class="intro"><div>
 <p>Start at a piece of outer wall on the Winter Garden roof. Select <strong>Trace back</strong> to follow one possible route to the North Tower. Use <strong>Replay</strong> to watch it fall.</p>
@@ -64,6 +75,18 @@ button[aria-pressed=true]{background:#a2e8d8;color:#153d40}#plot .route{stroke:#
 <p><small>¹ Horizontal speed at release. ² Total speed just before contact. All values are calculated for a hypothetical panel.</small></p>
 <output id="try" aria-live="polite">Floor 86 is the example used in the replay.</output>
 </div></div>
+<section id="energy" aria-labelledby="kinetics">
+<h3 id="kinetics">How much energy would the panel carry?</h3>
+<p>Try a mass for the panel and choose a release floor above. The photograph gives no weight for this piece. These estimates hold the path and air resistance model fixed.</p>
+<div class="balance"><label for="mass">Assumed mass</label> <strong id="massText">5 tonnes</strong>
+<input id="mass" type="range" min="0.5" max="25" step="0.5" value="5" aria-describedby="massHint">
+<button id="defaultFlight" type="button">Reset</button></div>
+<small id="massHint">One metric tonne is 1,000 kg. The slider limits are examples.</small>
+<output for="mass" id="estimate" aria-live="polite"></output>
+<small>Each bar shows kinetic energy in megajoules (MJ). The upper two use the same scale. The lower one includes the speed gained on the way down. These numbers describe the panel’s motion. They cannot identify what set it moving.</small>
+<details><summary>How the estimate works</summary>
+<p>We use ½ × mass × speed². The first bar counts sideways motion alone. The second includes the assumed downward speed of 6.8 m/s. The third uses the full speed just before the frame reaches the roof. Gravity adds energy and air resistance takes some away. The calculation leaves out rotation, bending, collisions on the way and energy absorbed by the roof.</p></details>
+</section>
 <script>
 const ctrl=document.querySelectorAll('tr[data-f]');
 for(const row of ctrl)row.querySelector('button').onclick=()=>{
@@ -77,7 +100,38 @@ for(const row of ctrl)row.querySelector('button').onclick=()=>{
  const cells=row.cells,base=document.querySelector('tr[data-f="86"]').cells;
  const diff=+cells[3].textContent-base[3].textContent;
  document.getElementById('try').textContent=f==='86'?'Floor 86 is the example used in the replay.':'At floor '+f+', the panel would need about '+Math.abs(diff).toFixed(1)+' m/s '+(diff>0?'more':'less')+' horizontal speed than in the replay.'
+ showEnergy()
 };
+const mass=document.getElementById('mass');
+const heights={70:259.7531,78:290.8427,86:320.7131,94:349.9739,102:379.2347};
+function motion(f){
+ const tau=12.6, drop=heights[f]-36.08, terminal=-9.81*tau;
+ const travel=t=>-tau*Math.expm1(-t/tau);
+ let lo=0,hi=20;
+ for(let step=0;step<54;step++){
+  const t=(lo+hi)/2,l=travel(t);
+  if(drop-6.8*l+terminal*(t-l)>0)lo=t;else hi=t
+ }
+ const t=(lo+hi)/2,l=travel(t),k=Math.exp(-t/tau);
+ const vx=(-174.4438-1.67*(t-l))/l,vy=(5.29+2.48*(t-l))/l;
+ const at=(v,flow)=>flow+(v-flow)*k;
+ return [Math.hypot(vx,vy),Math.hypot(vx,vy,6.8),Math.hypot(at(vx,1.67),at(vy,-2.48),at(-6.8,terminal))]
+}
+function showEnergy(){
+ const f=document.querySelector('tr[data-f].active').dataset.f;
+ const w=+mass.value, label=w+(w===1?' tonne':' tonnes');
+ mass.setAttribute('aria-valuetext',label);
+ document.getElementById('massText').textContent=label;
+ const speed=motion(f),names=['Sideways at release','Total at release','Total at the roof'];
+ const entries=speed.map((v,i)=>{
+  const energy=w*v*v/2000;
+  return '<div class="kinetic"><span>'+names[i]+' · '+v.toFixed(1)+' m/s</span><strong>'+energy.toFixed(2)+' MJ</strong><span class="meter"><i style="width:'+(100*energy/56).toFixed(3)+'%"></i></span></div>'
+ });
+ document.getElementById('estimate').innerHTML='<strong>Floor '+f+' · '+label+'</strong>'+entries.join('')
+}
+mass.oninput=showEnergy;
+document.getElementById('defaultFlight').onclick=()=>{mass.value='5';document.querySelector('tr[data-f="86"] button').click()};
+showEnergy();
 </script>
 <h2 id="west">Across West Street</h2>
 <p>The Winter Garden and 3 World Financial Center stood across West Street from the North Tower. The roof opening, debris on the approach and steel caught high on the corner constrain different parts of the reconstruction. The routes below take place on the same clock.</p>
