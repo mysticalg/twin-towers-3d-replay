@@ -77,3 +77,6 @@
 #world.gzStudy #gzPanel header::before{display:none}
 #world.gzStudy.compact #gzStamp{max-width:calc(100% - 185px)}
 .gzScale{display:flex;align-items:center;gap:6px;font-size:10px;margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}.gzScale i{flex:1;height:6px;border-radius:3px;background:linear-gradient(90deg,#570091,#0028ff,#00cfff,#14f310,#fdf700,#ff1900)}
+#gzPanel .gzSix{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:10px}
+#gzPanel .gzSix :is(button,a){min-width:0;min-height:33px;padding:6px 4px}
+#gzPanel .gzSix+p.gzSmall{font-size:12px;color:#ebdeb9}
