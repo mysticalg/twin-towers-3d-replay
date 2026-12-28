@@ -293,9 +293,6 @@ main{flex:1;display:flex;min-width:0;min-height:0;isolation:isolate;position:rel
 #clipImage video{object-fit:fill}
 #sourceHead select{min-width:0}
 #sourceBound{box-sizing:border-box}
-#dustState{position:absolute;left:8px;bottom:6px;max-width:calc(100% - 16px);background:#102630e3;border-left:2px solid #83e4ca;color:#d6f9ef;border-radius:3px;padding:5px 8px;font-size:11px;font-weight:560;line-height:1.25}
-#dustMatch{white-space:nowrap}
-#dustMatch:disabled{cursor:help;color:#b4c4c8}
 #brand3{pointer-events:none}
 /* A full-size layer for the observation hit targets. The empty area stays draggable. */
 #observationLabels{position:absolute;inset:0;pointer-events:none;isolation:isolate}
