@@ -78,7 +78,7 @@
 #landPane #covData{color:#ffd887}
 #landPane #landInfo:has(+ #covStudy:not([hidden])){margin:6px 1px 3px;padding-top:4px}
 #landKey .covStain:before,#landKey .covYes:before,#landKey .covPart:before,#landKey .covNo:before{display:inline-block;content:"";margin-right:5px;border-radius:50%;width:9px;height:9px;background:#87ecd7}
-#landKey .covStain:before{background:#b14b4e;box-shadow:0 0 0 1px #f0bab944}
+#landKey .covStain:before{background:#442e21;box-shadow:0 0 0 1px #ebcead99}
 #landKey .covPart:before{background:#f6c56f}
 #landKey .covNo:before{background:#98acc1}
 .covScroll{max-width:100%;overflow:auto}
