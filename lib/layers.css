@@ -330,3 +330,61 @@
  #world.walking.simSelected #walkPace{bottom:8px;right:8px}
  #world.walking.simSelected #walkRack{bottom:5px;left:44%}
 }
+/* The walk switch belongs to the view controls. Give it a label even
+   when the camera menu is icon-only and the zoom keys are tucked away. */
+#world{
+ --walk-right:20px;
+ --walk-y:max(138px,calc(50% - 101px))
+}
+#world.compact{--walk-right:10px;--walk-y:max(112px,calc(50% - 101px))}
+#world.mapMode{--walk-y:max(231px,calc(50% - 101px))}
+#world.compact.mapMode{--walk-y:max(194px,calc(50% - 101px))}
+#walkToggle{
+ position:absolute;top:var(--walk-y);right:var(--walk-right);z-index:8;
+ height:37px;min-width:154px;padding:0 9px;gap:7px;justify-content:flex-start;
+ border-radius:8px;border:1px solid #b2e3d886;color:#f3fffc;
+ background:linear-gradient(115deg,#10343cf7,#10272df0);
+ box-shadow:0 2px 9px #06181e30;font-size:13px;font-weight:630;touch-action:manipulation
+}
+#walkToggle svg{width:20px;height:20px;fill:none;stroke:#a4f1d7;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+#walkToggle i{justify-content:flex-start;width:25px;height:15px;padding:2px;box-sizing:border-box;background:#57727b;border-radius:12px;margin-left:auto}
+#walkToggle i:before{content:'';display:block;width:11px;height:11px;border-radius:50%;background:white}
+#walkToggle:hover{background:#204951;border-color:#a1eacf}
+#walkToggle[aria-pressed=true]{color:#072730;background:#9debd3;border-color:#c4ffee}
+#walkToggle[aria-pressed=true] svg{stroke:currentColor}
+#walkToggle[aria-pressed=true] i{background:#116459}
+#walkToggle[aria-pressed=true] i:before{transform:translateX(10px)}
+#walkToggle:focus-visible{outline:3px solid #ffd378;outline-offset:2px}
+#world:not(.evActive,.gzStudy,.landActive,.failureView) #walkToggle + #viewBtns{
+ top:calc(var(--walk-y) + 44px);bottom:auto;right:var(--walk-right);transform:none
+}
+#world:is(.evActive,.gzStudy,.landActive,.failureView) #walkToggle,
+#studio:is(.studying,.comparing) #walkToggle,#world:has(#viewers[hidden]) #walkToggle{display:none}
+#world:has(#walkMenu:not([hidden])){--walk-right:282px}
+#world:has(#vehicleCard:not([hidden])){--walk-right:328px}
+#world.shortRail{--walk-y:max(112px,calc(50% - 65px))}
+#world.shortRail.mapMode{--walk-y:max(182px,calc(50% - 57px))}
+#world.shortRail.mapMode #viewBtns{display:none}
+#world.compact #walkToggle{height:35px;min-width:142px;gap:5px;font-size:12px;padding:0 8px}
+@media(max-width:780px){
+ #world:has(:is(#walkMenu,#vehicleCard):not([hidden])) #walkToggle{right:10px;top:var(--rail-panel,60px)}
+ #world:has(#mapViews:not([hidden])) :is(#walkMenu,#vehicleCard){top:calc(var(--rail-panel,60px) + 43px);bottom:auto;max-height:calc(100% - var(--rail-panel,60px) - 52px)}
+ #world.simSelected:has(#walkMenu:not([hidden])) #walkToggle{top:var(--walk-y)}
+}
+@media(max-height:655px){
+ #world:not(.compact){--walk-right:12px}
+ #world.mapMode{--walk-y:max(192px,calc(50% - 76px))}
+}
+@media(max-width:540px){
+ #world{--walk-y:max(114px,42%)}
+ #world.compact.mapMode{--walk-y:max(192px,42%)}
+ #world.compact.simSelected{--walk-y:max(157px,calc(50% - 38px))}
+ #world.shortRail.simSelected{--walk-y:113px}
+ #world.shortRail:not(.simSelected).mapMode{--walk-y:190px}
+ #world.walking #walkToggle{top:56px}
+ #world.walking.simSelected #walkToggle{display:none}
+}
+@media(max-height:485px){
+ #world.compact.mapMode{--walk-y:152px}
+ #world.walking:not(.simSelected) #walkToggle{top:56px}
+}
