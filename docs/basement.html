@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Below the plaza · Twin Towers</title>
+<style>
+:root{color-scheme:dark;--text:#edf6f4;--muted:#b2cccf;--mint:#8ce6d0;--amber:#ffc17c;--hair:#35515c}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 30px 52px;max-width:1080px;background:#11242c;color:var(--text);font:17px/1.55 system-ui,sans-serif}
+nav,header,.pair,footer,.controls,.key,.ct{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav,footer{padding:18px 0;border-bottom:1px solid var(--hair);font-size:.91rem}
+nav strong{letter-spacing:.09em;font-size:.8rem}
+a{color:var(--mint);text-underline-offset:.23em}
+header{padding:35px 0 25px}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;letter-spacing:-.035em}
+h2{margin:32px 0 8px;font-size:1.25rem}
+p{max-width:78ch;margin:8px 0 14px;color:var(--muted)}
+.panel{border:1px solid var(--hair);border-radius:16px;overflow:hidden;background:#192f39}
+.controls{padding:16px 20px;border-bottom:1px solid var(--hair)}
+.ct{gap:6px}
+button,select,.go{font:inherit;font-size:.95rem;cursor:pointer;color:inherit;padding:.65em .92em;border:1px solid var(--hair);border-radius:8px;background:#25424d}
+.go,button[aria-pressed=true]{background:var(--mint);color:#143832;font-weight:650;text-decoration:none}
+a:hover,button:hover,select:hover{filter:brightness(1.15)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.plot{flex:1 1 54%;min-width:300px;position:relative}
+svg{display:block;width:100%;background:#10262f}
+.k{cursor:pointer}
+.k .spot{fill:#9bdae2}
+.k.wall .spot{fill:#749fac}
+.k.gap .spot{fill:var(--amber)}
+.k .pin{fill:transparent;stroke:none}
+.k .marker{fill:none;stroke:transparent;stroke-width:.32}
+.k:hover .marker,.k.active .marker{stroke:white}
+.k.active .spot{fill:white}
+.k.active .marker{stroke:#6deecb;stroke-width:.45}
+.k .leg{fill:#8ce6d0}
+svg text{fill:#aec9d1;text-anchor:middle;font:1.72px ui-monospace,monospace}
+aside{flex:1 1 245px;padding:20px 28px 22px 12px}
+aside h2{font-size:1.5rem;line-height:1.24;margin:10px 0}
+aside p{font-size:.96rem;min-height:5.2em}
+aside small{color:var(--amber);letter-spacing:.075em}
+#stats{font-size:1rem;color:var(--text);border-bottom:1px solid var(--hair);padding-bottom:18px;margin-bottom:23px;font-variant-numeric:tabular-nums}
+#coords{font:14px/1.6 ui-monospace,monospace;color:var(--muted);margin:0 0 24px}
+.key{font-size:.86rem;justify-content:flex-start;padding:16px 20px;border-top:1px solid var(--hair)}
+.key b{color:#9bdae2}.key b:nth-of-type(2){color:var(--amber)}.key b:last-of-type{color:var(--mint)}
+.key span{display:inline-flex;align-items:center;gap:7px}.key i{font-style:normal;font-size:1.3rem}
+ul{padding-left:1.15em;color:var(--muted)}li{margin:10px 0}li strong{color:var(--text)}
+@media(max-width:710px){body{padding:0 12px 32px;font-size:16px}.plot,aside{flex:1 1 100%}aside{padding:8px 18px 26px}aside p{min-height:0}.controls{padding:12px}.key{gap:8px 18px}#stats{padding-bottom:10px;margin-bottom:12px}.pair{gap:5px}nav strong{display:none}header{gap:8px;padding-top:22px}}
+</style>
+</head>
+<body>
+<nav><a href="../core.html?w=2&amp;mode=base&amp;below=1&amp;section=basement&amp;dt=7.840">← 3D basement</a><strong>TWIN TOWERS &nbsp; / &nbsp; STRUCTURE</strong><a href="core-base.html">Ground Zero study</a></nav>
+<header><h1>Below the plaza</h1><a href="../data/basement.csv" download>Download the column list ↓</a></header>
+<p>Each tower had 47 core lines and 84 perimeter lines at the base. Follow any line below grade to see whether it continued to the foundation or transferred its load to other posts.</p>
+<section class="panel">
+<div class="controls"><div class="ct"><button id="one">North Tower</button><button id="two">South Tower</button></div>
+<label>Column &nbsp;<select id="line" aria-label="Column"></select></label></div>
+<div class="pair">
+<div class="plot"><svg id="map" viewBox="-39 -39 78 78" role="img" aria-label="Plan of column axes. Select a point or use the column list. The top is the north wall of the site grid."></svg></div>
+<aside aria-live="polite"><div id="stats">Loading the column list…</div><small id="type"></small><h2 id="id"></h2><p id="info"></p><div id="coords"></div><a id="jump" class="go" href="../core.html?mode=base">Inspect in 3D ↗</a></aside>
+</div>
+<div class="key"><span><i style="color:#9bdae2">●</i> Direct column</span><span><i style="color:#ffc17c">◆</i> Transfer</span><span><i style="color:#8ce6d0">▪</i> Paired support</span><span>◎ Selected line</span></div>
+</section>
+<h2>Why the South Tower has fewer posts at the bottom</h2>
+<p>Four core lines split onto paired supports over the rail alignment. That gives 43 direct loads plus eight support posts. Around the perimeter, 11 lines end above seven openings. The model shows 73 perimeter posts reaching the foundation, compared with 84 at the North Tower.</p>
+<p>The plan uses the site grid. Elevations follow the drawing datum in feet. The model uses EL 310 as zero and EL 242 as the common lower reference. Select a transferred line to see the bearing and its supports. In 3D, turn off isolation to see how they relate to the rest of the frame.</p>
+<h2>What the drawings establish</h2>
+<ul>
+<li><a href="https://archive.org/download/WTCI000722L/Drawing%20Book%202/book2%20additional/Book%202/WTCI-000012-L.PDF#page=64">Book 2, sheets SA-125 through SB-128</a> · PDF pages 64–71 show the eight exterior wall elevations. The SB series shows the breaks in the South Tower walls.</li>
+<li><a href="https://archive.org/download/WTCI000013L/WTCI-000013-L.PDF#page=132">Book 3, transfer trusses</a> · PDF pages 132, 134, 135 and 137 show PT507, PT707, PT806 and PT1007. Page 138 distinguishes temporary work at 607 and 907. The plan shows the permanent load paths.</li>
+<li><a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=101366#page=74">NIST column numbering</a> and <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-2a.pdf#page=35">exterior framing</a> give the link to the upper structure. The <a href="https://renewnyc.com/attachments/content/pdfs/eis/04-12-2004/vol1/05%20Historic%20Resources.pdf#page=21">LMDC historic resources assessment</a> describes the wall bases at the site.</li>
+</ul>
+<h2>How to read this layer</h2>
+<p>The 3D layer keeps the original basement layout visible as a reference throughout the replay. The two tower footprints are included. Adjacent garage, concourse and station columns are outside this study. Post widths, bracing, the common lower elevation and some header heights are simplified. Positions use the replay’s core grid and the drawings’ support offsets.</p>
+<p>A line on this map alone cannot tell us which steel remained standing after collapse. The <a href="core-base.html">Ground Zero study</a> treats recovery photographs and identified steel separately.</p>
+<footer><a href="../core.html?w=1&amp;mode=base&amp;below=1&amp;section=basement">Explore WTC 1</a><a href="../core.html?w=2&amp;mode=base&amp;below=1&amp;section=basement">Explore WTC 2</a></footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),all=[null,new Map(),new Map()];
+let w=2,current;
+function inspect(n){
+ n=+n;
+ const line=all[w].get(n);
+ if(!line)return;
+ const {x,y,top,wall,legs}=line;
+ current=n;
+ el('line').value=String(n);
+ el('map').querySelector('.active')?.classList.remove('active');
+ el('p'+n).classList.add('active');
+ el('type').textContent='WTC '+w+'   /   '+(wall?wall.toUpperCase()+' WALL':'CORE');
+ el('id').textContent=(legs.length?'PT':'Column ')+n;
+ const last=w===2&&n===1001;
+ el('info').textContent=legs.length
+  ?'Line '+n+' bears on a truss at EL '+top+'. Two posts, '+legs[0].name+' and '+legs[1].name+', carry the load down to the foundation.'
+  :top?'This line ends at the opening. The adjacent posts carry the load. The model puts the bearing at EL '+top+'.'
+  :last?'This line includes the identified lower section 1001B, known as the Last Column. In 3D, gold marks the recovered length.'
+  :'This line continues through the basement to the foundation. The reference span runs from EL 310 down to EL 242.';
+ el('coords').textContent=Math.abs(x).toFixed(2)+' m '+(x<0?'W':'E')+'  ·  '+Math.abs(y).toFixed(2)+' m '+(y<0?'S':'N')+' of centre';
+ el('jump').href='../core.html?w='+w+'&mode=base&section=basement&below=1&dt='+(w===1?'10.355':'7.840')+'&column='+n+'&solo=1';
+ el('jump').textContent='Inspect '+n+' in 3D ↗';
+ history.replaceState(null,'','#'+w+'-'+n);
+}
+function tower(t,n){
+ w=t;const data=all[w];
+ el('one').setAttribute('aria-pressed',w===1);el('two').setAttribute('aria-pressed',w===2);
+ let buf='<defs><pattern id="grid" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" stroke="#30505b" fill="none" stroke-width=".12"/></pattern></defs><rect width="78" height="78" x="-39" y="-39" fill="url(#grid)"/>';
+ buf+='<rect x="-31.83" y="-31.83" width="63.66" height="63.66" rx="2" fill="none" stroke="#3b6876" stroke-width=".35"/>';
+ let a=0,b=0;
+ for(const [i,p] of [...data].sort((a,b)=>Number(!!a[1].top)-Number(!!b[1].top))){
+  const {x,y,top,legs,wall}=p;
+  if(wall)b+=Number(!top);else a+=legs.length||1;
+  if(legs.length){
+   for(const q of legs)buf+='<line stroke="#e7b179" stroke-width=".2" x1="'+x+'" y1="'+(-y)+'" x2="'+q.x+'" y2="'+(-q.y)+'"/>';
+  }
+  buf+='<g id="p'+i+'" data-line="'+i+'" class="k '+(top?'gap':wall?'wall':'')+'" transform="translate('+x+' '+(-y)+')"><title>'+i+(top?' · transfer':'')+'</title>';
+  for(const q of legs)buf+='<rect class="leg" x="'+(q.x-x-.42)+'" y="'+(y-q.y-.42)+'" width=".84" height=".84"/>';
+  buf+='<circle class="marker" r="1.42"/>'+(top?'<path class="spot" d="M0 -1L1 0 0 1 -1 0Z"/>':'<circle class="spot" r="'+(wall?.58:.67)+'"/>')+'<circle class="pin" r="1.18"/></g>';
+ }
+ for(const [i,title]of ['NORTH','EAST','SOUTH','WEST'].entries())buf+='<text transform="rotate('+i*90+')" y="-35">'+title+'  ·  '+((i+(w===1?0:1))%4+1)+'00</text>';
+ el('map').innerHTML=buf;
+ el('line').replaceChildren();
+ for(const side of ['','North','East','South','West']){
+  const group=document.createElement('optgroup');group.label=side?side+' wall':'Core';
+  for(const [i,p]of data)if(p.wall===side)group.append(new Option(i+(p.top?' · transfer':''),i));
+  el('line').append(group)
+ }
+ el('stats').textContent=(a+b)+' foundation posts · '+a+' core, '+b+' perimeter';
+ inspect(data.has(n)?n:w===2?507:501)
+}
+el('map').onclick=e=>{const g=e.target.closest('[data-line]');if(g)inspect(g.dataset.line)};
+el('line').onchange=e=>inspect(e.target.value);
+el('one').onclick=()=>tower(1,current);
+el('two').onclick=()=>tower(2,current);
+fetch('../data/basement.csv').then(r=>{if(!r.ok)throw Error();return r.text()}).then(csv=>{
+ for(const row of csv.trim().split(/\r?\n/).slice(1)){
+  const [t,i,,wall,,name,z,,x,y,role]=row.split(',');
+  const data=all[+t],line=data.get(+i)||{wall,legs:[]};
+  if(role==='support')line.legs.push({name,x:+x,y:+y});
+  else {line.x=+x;line.y=+y;if(role==='bearing')line.top=+z}
+  data.set(+i,line)
+ }
+ if(all[1].size!==131||all[2].size!==131)throw Error('Column list incomplete');
+ const [t,i]=location.hash.slice(1).split('-').map(Number);
+ tower(t===1?1:2,i)
+}).catch(()=>{el('stats').textContent='The plan could not load. Open the 3D basement or download the column list above.'});
+</script>
+</body>
+</html>

@@ -6,7 +6,7 @@
 <title>Core sections · Twin Towers</title>
 <meta name="description" content="Fit twelve recovered steel samples to the two 47-column plans. Replay one possible separation sequence alongside the recorded upright positions.">
 <link rel="icon" href="assets/mark.svg">
-<link rel="stylesheet" href="lib/coreRoom.css?v=fb75efc809">
+<link rel="stylesheet" href="lib/coreRoom.css?v=60ebddb91c">
 </head>
 <body>
 <header>
@@ -38,6 +38,9 @@
   </div>
   <div id="modes" class="choose" role="group" aria-label="Inspection">
    <button id="fit">Refit steel</button><button id="breakup">Collapse</button><button id="base">Base</button><button id="puffs">Dust puffs</button>
+  </div>
+  <div class="choose" id="baseViews" role="group" aria-label="Base view" hidden>
+   <button id="nearGrade">Lower frame</button><button id="basement">Basement</button><button id="siteFrame">Site debris</button>
   </div>
   <div class="detail">
    <label for="record" id="recordLabel"></label>
@@ -81,7 +84,8 @@
  <h3>Motion through the dust</h3>
  <p>The roof motion and visible remnants constrain the replay. The intervals between them show one possible sequence of joints opening, connected sections turning and beams pulling apart. The time of an individual break is unknown. The North Tower remnant follows five tracked upper outlines. Two South Tower features fall within the projected core area. They cannot establish a particular column number.</p>
  <p>Floor beams connect column lines at each floor. The diagonal bracing shown at the lobby and mechanical levels is representative. The roof diagonals use the project’s hat truss layout. The first fitted outline of the North Tower arm is at +13.17 s. Individual connections and possible heat effects there remain uncertain.</p>
- <p>The Base view keeps the lower steel visible as upper sections move away. At WTC 1 the low cluster is a visual estimate. The photographs cannot identify individual members or the first joint to open. Site debris uses the same estimated profile as Replay. For WTC 2 the 36 ft Last Column is shown at an approximate foundation depth. Dotted lines trace column axes below grade. The 2004 survey records cut bases after cleanup.</p>
+ <p>The Base view keeps the lower steel visible as upper sections move away. At WTC 1 the low cluster is a visual estimate. The photographs cannot identify individual members or the first joint to open. Site debris uses the same estimated profile as Replay. For WTC 2 the 36 ft Last Column is shown at an approximate foundation depth. The basement shows the original design throughout playback. Peach steel carries loads around openings. Select a line on the plan or a column in the view to follow it. The 2004 survey records cut bases after cleanup.</p>
+ <p>The lower frame uses elevations on drawings SA-125 through SB-128 and Book 3. Profile sizes and foundations are simplified. The basement view shows tower supports within the two footprints. The surrounding complex has its own grid.</p>
  <p>Dust outlets are plotted on the outer wall. Turning the view reveals the distance between the façade and the core. The alignment is a comparison of positions. It does not establish an internal route or the cause of a puff. The impact cases describe damage at impact, well before collapse.</p>
  <div class="refs">
   <a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=909045#page=67">NIST steel inventory · Figures 3–12 and 3–13 ↗</a>
@@ -89,6 +93,7 @@
   <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-2a.pdf#page=35">NIST structural models · framing and splices ↗</a>
   <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-2a.pdf#page=74">Hat truss · NIST ↗</a>
   <a href="docs/core-base.html">Ground Zero photographs and plan ↗</a>
+  <a href="docs/basement.html">Basement plan and drawing register ↗</a>
   <a href="data/core-arm-check.csv">Three North Tower camera checks ↗</a>
   <a href="data/core-reassembly.csv" download>Download the 12 assignments ↓</a>
   <a href="data/core-register.csv" download>Download both column plans ↓</a>
@@ -115,9 +120,10 @@
 <script src="lib/southSpan.js?v=735d54f68b"></script>
 <script src="lib/southSteel.js?v=d0f5a79e2b"></script>
 <script src="lib/southBreak.js?v=340a2bf001"></script>
-<script src="lib/coreSections.js?v=19a4dfe5d7"></script>
+<script src="lib/coreBasement.js?v=123b95a89e"></script>
+<script src="lib/coreSections.js?v=3c55335bed"></script>
 <script src="data/CORE_OUTLETS.js?v=2a3340832c"></script>
-<script src="lib/coreLens.js?v=5f3f6b3959"></script>
-<script src="lib/coreRoom.js?v=c908335d1a"></script>
+<script src="lib/coreLens.js?v=d0f4952e74"></script>
+<script src="lib/coreRoom.js?v=01942f844f"></script>
 </body>
 </html>

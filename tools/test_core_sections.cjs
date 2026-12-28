@@ -2,7 +2,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
 globalThis.window=globalThis;
-for(const f of ["lib/three.min.js","data/SITE.js","data/NORTH.js","data/SOUTH.js","data/UPRIGHT.js","data/INSIDE.js","data/CORE_SECTIONS.js","north/core-layout.js","north/objects.js","north/spire.js","north/origins.js","north/falling.js","data/NORTH_RELEASES.js","lib/clock.js","lib/fabric.js","lib/northUprights.js","lib/southSpan.js","lib/southSteel.js","lib/southBreak.js","lib/coreSections.js"]){
+for(const f of ["lib/three.min.js","data/SITE.js","data/NORTH.js","data/SOUTH.js","data/UPRIGHT.js","data/INSIDE.js","data/CORE_SECTIONS.js","north/core-layout.js","north/objects.js","north/spire.js","north/origins.js","north/falling.js","data/NORTH_RELEASES.js","lib/clock.js","lib/fabric.js","lib/northUprights.js","lib/southSpan.js","lib/southSteel.js","lib/southBreak.js","lib/coreBasement.js","lib/coreSections.js"]){
  vm.runInThisContext(fs.readFileSync(path.join(root,f),'utf8'),{filename:f})
 }
 const U=SiteStudy,A=U.coreSections,T=U.T,dist=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]));

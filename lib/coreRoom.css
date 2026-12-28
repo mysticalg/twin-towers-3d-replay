@@ -41,6 +41,11 @@ main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) clamp(324px,26vw,41
 aside{grid-column:2;grid-row:1/3;min-height:0;padding:1.14rem 1.28rem 1rem;background:#162e38;border-left:1px solid var(--line);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#4b636c transparent}
 .choose{display:flex;gap:.33rem}
 .choose button{font-size:.94rem;padding:.57rem .31rem;flex:auto}
+#baseViews{gap:.32rem;margin:-.58rem 0 1.1rem}
+#baseViews[hidden]{display:none}
+#baseViews button{padding:.6rem .25rem;font-size:.9rem}
+#baseViews button[aria-pressed=true]{color:#d3fff2;background:#365e60;box-shadow:inset 0 -2px #88ddc7}
+#map g[role=button]:focus-visible .dot{stroke:white;stroke-width:1.5}
 #modes{margin:.7rem auto 1.32rem;border-bottom:1px solid #42616a;gap:.24rem}
 #modes button{border-radius:0;font-size:.88rem;background:none;color:#b8cfd5;padding:.56rem .17rem;border-bottom:3px solid transparent;margin-bottom:-1px}
 #modes button[aria-pressed=true]{color:var(--aqua);border-color:var(--aqua)}
