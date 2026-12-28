@@ -74,6 +74,17 @@ for(const w of [1,2]){
 }
 // Check every supported sample against the detailed North study. Pixels
 // between these samples are interpolated and are deliberately omitted here.
+// At the observed start of each puff, the outlet must still sit on a wall.
+vm.runInThisContext(fs.readFileSync(path.join(root,'data/CORE_OUTLETS.js'),'utf8'));
+assert.equal(CORE_OUTLETS.length,9);
+for(const p of CORE_OUTLETS){
+ const t=p.keys[0][0];
+ assert(U.facadeFront(p.w,t)>p.pos[2]+1,p.key+' appears after the wall');
+}
+for(const [tick,height]of [[252,211.72],[262,203.37],[276,211.72],[281,203.37]]){
+ assert(U.facadeFront(1,tick/30)>height+6)
+}
+assert(U.facadeFront(1,14)<-8);
 const read=f=>fs.readFileSync(path.join(root,f),'utf8').replace(/^\uFEFF/,'');
 const falling=new Map(read('north/data/falling-sections.csv').trim().split(/\r?\n/).slice(1).map(l=>{
  const [id,k,,x,y,z]=l.split(',');return [id+'/'+k,[+x,+y,+z]]

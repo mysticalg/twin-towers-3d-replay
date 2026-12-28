@@ -55,6 +55,8 @@ The labels stop at the last supported frame. One view cannot establish the true 
 
 Choose **Dust puffs**. Turn the camera from the elevation to an oblique view and read the plan. The eight principal [North Tower traces](../north/data/jet-interiors.csv) and [South Tower S04](../data/four-puff-views.csv) use exterior positions. The coloured axis represents a selected line in the initial aircraft damage scenario. It can be changed on the plan. For S04 the side offset of line 903 is under 0.1 m in the straight-on projection, while the two positions are about 39 m apart in depth. That line is distinct from the recovered weld on 801.
 
+At +8.43, +8.87 and +9.27 s the CBS West Side Highway, NY1 West Street and BBC Motion Gallery views still show the lower façade behind dust at these heights. The wall now follows the middle height curve used in the detailed North study. The lower dust edge continues independently. Once the lower wall is obscured, its disappearance is interpolated. Each principal outlet starts at its registered wall position, even if the first resolved cloud centre is several metres away.
+
 The impact scenarios describe an earlier condition. Outlet positions do not determine the simulated break times. Alignment in one image cannot identify an internal route or a cause. [NIST's tower investigation, questions 31 and 32](https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-towers-investigation) discusses the late core remnants and the release of air and debris.
 
 ## Reproducing the checks
