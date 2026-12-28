@@ -1,0 +1,13 @@
+tower,recording,source_start_s,source_end_s,source_frame,clock_basis,feature,interpretation,limit
+site,America Rebuilds II - Return to Ground Zero,192.025,192.025,,source seconds,Recovery scene,Framing and bent lengths on the pile,No readable column identification
+site,America Rebuilds II - Return to Ground Zero,412.012,415.015,,source seconds,Recovery scene,Exposed twisted framing and adjacent steel,No traceable shop mark in the selected frames
+site,America Rebuilds II - Return to Ground Zero,489.022,502.002,,source seconds,Recovery scene,Check long paired lengths and repeating openings,Perimeter panels and branching trees excluded from the core register
+1,ABC Dub3 45 spire,14,19,,source seconds,Remnant silhouette,Thin projections resolve apart from the larger mass,No depth from a single view
+1,ABC Dub3 46 spire 2,3.57,8.408,,source seconds,Late silhouette,Side prong remains distinct from the main shaft,Camera changes and dust limit the visible extent
+1,Onno de Jong,22.922967,22.922967,687,model +22.133 s,Upper and lower,Compare the two separate sloping features,This angle contributed to both fits
+1,NIST 14 Tim Main & Mike Ballou,23.556933,23.556933,706,model +22.133 s,Upper and side prong,Second view of the separate late shapes,This angle contributed to the upper section fit
+1,E.C. Norbro,23.5903,23.5903,707,model +22.133 s,Upper and lower,Predicted image positions in a third angle,Dust limits identification
+2,G26D148 U004,1156.489,1156.489,34660,model +8.141 s,High ends of the fork,Two moving ends with trailing material,No continuous identification through the later camera pan
+2,G26D148 U004,1171.3702,1173.172,35106-35160,model +23.023 to +24.825 s,A,Line inside projected core,Depth and column identity unknown
+2,G26D148 U004,1171.3702,1172.6715,35106-35145,model +23.023 to +24.324 s,B,Line near edge of projected core,Later motion obscured
+1,G26D148 U004,1171.3702,1173.93943,35106-35183,model +23.023 to +25.592 s,C,North wall reference outside South core,No attribution to a specific object

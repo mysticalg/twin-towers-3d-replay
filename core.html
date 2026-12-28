@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Core sections · Twin Towers</title>
+<meta name="description" content="Fit twelve recovered steel samples to the two 47-column plans. Replay one possible separation sequence alongside the recorded upright positions.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="lib/coreRoom.css?v=90744ff46b">
+</head>
+<body>
+<header>
+ <a href="index.html" id="brand"><img src="assets/mark.svg" alt=""><span>Twin Towers<small>11 September 2001</small></span></a>
+ <div class="divider"></div><h1>Core sections</h1>
+ <nav><a href="index.html#panel=structure" id="back">← Structure</a>
+ <button type="button" id="guide">Sources &amp; method</button></nav>
+</header>
+<main>
+ <div id="scene">
+  <canvas id="view" aria-label="Three-dimensional steel inspection. Drag to rotate. Use the wheel to zoom."></canvas>
+  <svg id="leaders" aria-hidden="true"></svg>
+  <div id="labels"></div>
+  <div class="info"><strong id="topline"></strong><span id="caption"></span></div>
+  <div id="look" role="group" aria-label="View">
+   <button id="home" title="Frame the selection" aria-label="Frame the selection">⌖</button>
+   <button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button>
+   <button id="plan">Plan</button><button id="front">Face</button>
+  </div>
+  <div class="legend">
+   <span id="gold"><i></i>Recovered steel</span><span id="aqua"><i></i>Column line</span>
+   <span id="extra"></span>
+  </div>
+  <div id="failure" hidden></div>
+ </div>
+ <aside>
+  <div class="choose" role="group" aria-label="Tower">
+   <button id="north">North · WTC 1</button><button id="south">South · WTC 2</button>
+  </div>
+  <div id="modes" class="choose" role="group" aria-label="Inspection">
+   <button id="fit">Refit steel</button><button id="breakup">Collapse</button><button id="puffs">Dust puffs</button>
+  </div>
+  <div class="detail">
+   <label for="record" id="recordLabel"></label>
+   <select id="record"></select>
+   <div class="summary"><h2 id="subject"></h2><p id="note"></p></div>
+   <div id="facts"></div>
+   <div class="planHead"><b id="axis"></b><small>Plan · north ↑</small></div>
+   <svg id="map" role="group" aria-label="Plan of all 47 core column lines" viewBox="0 0 316 190"></svg>
+   <div id="tours"></div>
+   <div id="switches">
+    <label><input type="checkbox" id="solo">Only this line</label>
+    <label><input type="checkbox" id="ties" checked>Floor beams</label>
+    <label><input type="checkbox" id="tag" checked>Labels</label>
+    <label><input type="checkbox" id="cage" checked>Outline</label>
+   </div>
+   <div id="sources"></div>
+  </div>
+ </aside>
+ <footer>
+  <div id="pills"></div>
+  <div class="strip">
+   <button id="reverse" aria-label="Play backwards" title="Play backwards">◀</button>
+   <button id="play">▶ Refit</button>
+   <div class="range"><input id="scrub" aria-label="Inspection time" type="range" min="0" max="1000"><div id="ticks"></div></div>
+   <output id="clock"></output>
+   <select id="pace" aria-label="Playback speed">
+    <option value=".125">⅛×</option><option value=".25">¼×</option><option value=".5">½×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option>
+   </select>
+  </div>
+ </footer>
+</main>
+<dialog id="notes">
+ <form method="dialog"><button aria-label="Close">×</button></form>
+ <h2>How to read the steel</h2>
+ <h3>Physical evidence</h3>
+ <p>NIST assigned twelve samples to nine core column lines. The gold lengths come from the inventory photographs. The plan uses east and north offsets from each tower centre. For the fit, the joints sit 3 ft above their floor, the typical construction detail. Where one sample has a range of lengths, the drawing uses the midpoint.</p>
+ <p>The diagram unfolds the recovered steel and moves it onto its original axis. Its starting position is a workbench view. The photographs do not give a recovery point, fall path or exact bend angle. Handling and cutting also changed some ends.</p>
+ <h3>Motion through the dust</h3>
+ <p>The roof motion and visible remnants constrain the replay. The intervals between them show one possible sequence of joints opening, connected sections turning and beams pulling apart. The time of an individual break is unknown. The North Tower remnant follows five tracked upper outlines. Two South Tower features fall within the projected core area. They cannot establish a particular column number.</p>
+ <p>Dust outlets are plotted on the outer wall. Turning the view reveals the distance between the façade and the core. The alignment is a comparison of positions. It does not establish an internal route or the cause of a puff. The impact cases describe damage at impact, well before collapse.</p>
+ <div class="refs">
+  <a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=909045#page=67">NIST steel inventory · Figures 3–12 and 3–13 ↗</a>
+  <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-3cv1.pdf#page=91">NIST steel damage · Chapter 4 ↗</a>
+  <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-2a.pdf#page=35">NIST structural models · splices ↗</a>
+  <a href="data/core-reassembly.csv" download>Download the 12 assignments ↓</a>
+  <a href="data/core-register.csv" download>Download both column plans ↓</a>
+  <a href="data/core-footage.csv" download>Download the footage log ↓</a>
+  <a href="data/core-frame-check.csv" download>North Tower projections · 117 rows ↓</a>
+  <a href="data/core-south-check.csv" download>South Tower image check · 95 rows ↓</a>
+  <a href="https://github.com/mysticalg/twin-towers-3d-replay/blob/main/docs/core-sections.md">How the sections fit together ↗</a>
+ </div>
+</dialog>
+<script src="lib/three.min.js?v=170c6789f4"></script>
+<script src="data/SITE.js?v=f0910f7e16"></script>
+<script src="data/NORTH.js?v=3bbf3899d8"></script>
+<script src="data/SOUTH.js?v=c46372c18e"></script>
+<script src="data/UPRIGHT.js?v=cd5b66bebc"></script>
+<script src="data/INSIDE.js?v=04eb0df9ec"></script>
+<script src="data/CORE_SECTIONS.js?v=0aef30b982"></script>
+<script src="north/core-layout.js?v=f5a85eb742"></script>
+<script src="north/objects.js?v=359bdfc2d8"></script>
+<script src="north/spire.js?v=7107637317"></script>
+<script src="lib/clock.js?v=163072301e"></script>
+<script src="lib/fabric.js?v=3065e78140"></script>
+<script src="north/origins.js?v=0d515a8458"></script><script src="north/falling.js?v=99f57241fc"></script><script src="data/NORTH_RELEASES.js?v=ce52a1bf9d"></script><script src="lib/northUprights.js?v=a2d8e60cf6"></script>
+<script src="lib/southSpan.js?v=735d54f68b"></script>
+<script src="lib/southSteel.js?v=d0f5a79e2b"></script>
+<script src="lib/southBreak.js?v=340a2bf001"></script>
+<script src="lib/coreSections.js?v=fce4e3f470"></script>
+<script src="data/CORE_OUTLETS.js?v=2a3340832c"></script>
+<script src="lib/coreLens.js?v=81b467b624"></script>
+<script src="lib/coreRoom.js?v=8e810d326d"></script>
+</body>
+</html>

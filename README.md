@@ -2,6 +2,8 @@
 
 [Open the replay](https://mysticalg.github.io/twin-towers-3d-replay/) · [Field guide](https://mysticalg.github.io/twin-towers-3d-replay/docs/guide.html) · [Floor and core studies](https://mysticalg.github.io/twin-towers-3d-replay/docs/interiors.html) · [Floor film](https://mysticalg.github.io/twin-towers-3d-replay/docs/Floor-motion.mp4)
 
+[Core sections](https://mysticalg.github.io/twin-towers-3d-replay/core.html) · [Recovered steel, footage and motion checks](docs/core-sections.md)
+
 An interactive study of the World Trade Center in Lower Manhattan on September 11, 2001. The replay opens paused at midnight EDT and runs through 18:00 EDT. The model, comparison clips and diagrams depict the attacks and building collapses.
 
 [![Opening view of the 3D replay](docs/replay.jpg)](https://mysticalg.github.io/twin-towers-3d-replay/)
