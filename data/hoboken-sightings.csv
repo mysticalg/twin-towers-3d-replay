@@ -1,0 +1,709 @@
+Pass,Source frame,Point type,x reference,y reference,x replay,y replay,Error in pixels
+1,3659,editor mark estimate,516.75,259.45,511.07,258.08,5.84
+1,3665,silhouette candidate,515.73,257.47,516.14,257.53,0.41
+1,3671,editor mark estimate,524.72,256.49,521.27,257.01,3.49
+1,3677,editor mark estimate,529.7,255.51,526.43,256.49,3.41
+1,3683,silhouette candidate,532.72,256.53,531.59,255.94,1.28
+1,3689,silhouette candidate,536.74,255.56,536.71,255.35,0.21
+1,3695,silhouette candidate,541.76,254.58,541.76,254.7,0.12
+1,3701,silhouette candidate,545.78,253.61,546.7,253.96,0.98
+1,3707,silhouette candidate,551.8,253.64,551.51,253.14,0.58
+1,3713,silhouette candidate,555.82,251.66,556.24,252.25,0.73
+1,3719,silhouette candidate,560.83,251.64,560.97,251.33,0.34
+1,3725,silhouette candidate,565.83,250.62,565.73,250.4,0.24
+1,3731,silhouette candidate,570.84,249.59,570.6,249.47,0.27
+1,3737,silhouette candidate,575.84,248.57,575.62,248.57,0.22
+1,3743,silhouette candidate,580.85,247.54,580.77,247.68,0.17
+1,3749,silhouette candidate,585.85,246.51,586.01,246.8,0.33
+1,3755,silhouette candidate,590.82,245.5,591.33,245.9,0.65
+1,3761,silhouette candidate,595.78,245.49,596.7,245.01,1.04
+1,3767,silhouette candidate,601.74,243.48,602.1,244.11,0.72
+1,3773,silhouette candidate,607.7,243.46,607.5,243.2,0.33
+2,4367,editor mark estimate,623.74,45.95,627.31,43.12,4.56
+2,4373,silhouette candidate,621.77,42.43,621.08,43.35,1.15
+2,4379,silhouette candidate,614.8,43.41,614.86,43.57,0.17
+2,4385,silhouette candidate,608.83,43.39,608.67,43.79,0.43
+2,4391,silhouette candidate,602.86,43.37,602.48,44.01,0.74
+2,4397,silhouette candidate,595.89,43.35,596.31,44.23,0.97
+2,4403,silhouette candidate,590.92,44.33,590.13,44.45,0.8
+2,4409,silhouette candidate,583.92,44.35,583.95,44.67,0.33
+2,4415,silhouette candidate,577.92,45.36,577.76,44.9,0.48
+2,4421,silhouette candidate,571.92,45.37,571.56,45.13,0.43
+2,4427,silhouette candidate,565.92,45.39,565.34,45.37,0.58
+2,4433,silhouette candidate,558.92,46.4,559.1,45.61,0.81
+2,4439,silhouette candidate,551.93,46.42,552.85,45.85,1.08
+2,4445,editor mark estimate,546.92,42.92,546.59,46.1,3.2
+2,4451,silhouette candidate,539.92,47.42,540.33,46.35,1.14
+2,4457,silhouette candidate,533.91,47.43,534.05,46.6,0.84
+2,4463,silhouette candidate,527.91,47.43,527.77,46.86,0.59
+2,4469,silhouette candidate,521.91,47.44,521.49,47.12,0.53
+2,4475,silhouette candidate,514.9,47.44,515.2,47.37,0.3
+2,4481,silhouette candidate,508.91,47.44,508.9,47.63,0.19
+2,4487,silhouette candidate,501.92,48.45,502.6,47.89,0.88
+2,4493,silhouette candidate,495.93,48.45,496.3,48.15,0.47
+2,4499,silhouette candidate,489.94,48.45,489.99,48.41,0.06
+2,4505,silhouette candidate,483.95,49.45,483.67,48.68,0.82
+2,4511,silhouette candidate,476.96,49.45,477.35,48.95,0.64
+2,4517,silhouette candidate,470.94,49.44,471.02,49.21,0.24
+2,4523,silhouette candidate,464.93,49.42,464.69,49.48,0.25
+2,4529,silhouette candidate,458.91,49.41,458.35,49.75,0.65
+2,4535,silhouette candidate,451.9,49.39,452.02,50.02,0.64
+2,4541,silhouette candidate,444.88,50.38,445.67,50.28,0.8
+2,4547,silhouette candidate,438.86,50.37,439.33,50.55,0.5
+2,4553,silhouette candidate,432.86,50.38,432.99,50.81,0.45
+2,4559,silhouette candidate,426.85,50.39,426.64,51.08,0.72
+2,4565,silhouette candidate,419.85,51.4,420.29,51.34,0.44
+2,4571,silhouette candidate,413.85,51.42,413.93,51.61,0.21
+2,4577,silhouette candidate,407.85,51.43,407.57,51.87,0.53
+2,4583,editor mark estimate,401.85,48.94,401.21,52.14,3.26
+2,4589,editor mark estimate,394.87,47.93,394.85,52.4,4.47
+2,4595,editor mark estimate,389.89,48.92,388.48,52.66,4
+2,4601,editor mark estimate,382.9,47.91,382.12,52.92,5.07
+2,4607,editor mark estimate,376.92,48.9,375.76,53.18,4.43
+2,4613,silhouette candidate,368.94,53.39,369.4,53.43,0.46
+2,4619,silhouette candidate,367.96,53.38,363.04,53.69,4.93
+2,4625,editor mark estimate,357.95,49.87,356.67,53.94,4.27
+2,4631,editor mark estimate,351.94,50.86,350.31,54.19,3.71
+2,4637,editor mark estimate,344.93,50.85,343.95,54.44,3.72
+2,4643,editor mark estimate,337.92,51.84,337.58,54.69,2.87
+2,4649,silhouette candidate,331.91,50.33,331.22,54.93,4.65
+2,4655,editor mark estimate,324.89,52.82,324.86,55.17,2.35
+2,4661,editor mark estimate,318.91,52.85,318.5,55.41,2.59
+2,4667,editor mark estimate,312.93,53.87,312.14,55.65,1.94
+2,4673,editor mark estimate,305.94,53.9,305.79,55.88,1.98
+2,4679,editor mark estimate,299.96,53.92,299.44,56.1,2.24
+2,4685,editor mark estimate,293.97,53.94,293.09,56.33,2.54
+2,4691,editor mark estimate,286.99,53.96,286.74,56.55,2.6
+2,4697,editor mark estimate,280.97,53.98,280.39,56.77,2.85
+2,4703,silhouette candidate,278.96,57.49,274.05,56.99,4.94
+2,4709,editor mark estimate,268.95,55,267.71,57.2,2.52
+2,4715,silhouette candidate,260.94,58.52,261.37,57.4,1.2
+2,4721,silhouette candidate,254.93,58.53,255.04,57.61,0.93
+2,4727,silhouette candidate,248.92,58.55,248.71,57.8,0.78
+2,4733,silhouette candidate,241.88,58.52,242.39,57.99,0.74
+2,4739,silhouette candidate,235.85,58.5,236.08,58.18,0.39
+2,4745,silhouette candidate,228.82,59.48,229.76,58.36,1.46
+2,4751,silhouette candidate,222.78,59.46,223.45,58.54,1.14
+2,4757,silhouette candidate,216.74,59.44,217.14,58.71,0.83
+2,4763,silhouette candidate,210.71,59.42,210.84,58.88,0.56
+2,4769,silhouette candidate,204.72,59.42,204.54,59.04,0.42
+2,4775,silhouette candidate,197.74,59.42,198.25,59.2,0.56
+2,4781,silhouette candidate,191.76,59.42,191.97,59.34,0.23
+2,4787,silhouette candidate,185.78,59.41,185.7,59.49,0.11
+2,4793,silhouette candidate,179.81,59.41,179.43,59.62,0.43
+2,4799,silhouette candidate,172.83,59.41,173.17,59.75,0.48
+2,4805,silhouette candidate,166.81,59.4,166.92,59.86,0.47
+2,4811,silhouette candidate,160.8,59.4,160.67,59.97,0.58
+2,4817,silhouette candidate,154.79,59.4,154.43,60.07,0.76
+2,4823,silhouette candidate,147.78,60.39,148.2,60.16,0.47
+2,4829,silhouette candidate,141.76,60.39,141.97,60.26,0.25
+2,4835,silhouette candidate,135.75,60.39,135.75,60.35,0.04
+2,4841,silhouette candidate,129.74,60.37,129.55,60.44,0.2
+2,4847,silhouette candidate,123.74,60.35,123.35,60.53,0.43
+2,4853,silhouette candidate,117.73,60.33,117.17,60.63,0.64
+3,5873,silhouette candidate,609.05,69.22,616.72,69.33,7.67
+3,5879,silhouette candidate,607.04,69.22,613.96,69.2,6.92
+3,5885,silhouette candidate,605.03,69.22,611.2,69.06,6.17
+3,5891,silhouette candidate,603.02,69.22,608.44,68.93,5.43
+3,5897,silhouette candidate,601.01,69.22,605.68,68.79,4.69
+3,5903,silhouette candidate,598,69.22,602.92,68.65,4.95
+3,5909,silhouette candidate,595.99,69.22,600.16,68.52,4.23
+3,5915,silhouette candidate,593.99,69.2,597.42,68.38,3.52
+3,5921,silhouette candidate,591,69.19,594.69,68.25,3.8
+3,5927,silhouette candidate,589,69.17,591.97,68.13,3.15
+3,5933,silhouette candidate,587,68.16,589.27,68.01,2.28
+3,5939,silhouette candidate,585.01,69.14,586.59,67.9,2.01
+3,5945,silhouette candidate,583.01,68.13,583.94,67.8,0.99
+3,5951,silhouette candidate,580,68.11,581.3,67.7,1.36
+3,5957,silhouette candidate,577.99,67.1,578.68,67.6,0.85
+3,5963,silhouette candidate,574.97,68.08,576.07,67.52,1.24
+3,5969,silhouette candidate,572.96,67.07,573.47,67.43,0.63
+3,5975,editor mark estimate,571.95,68.05,570.89,67.35,1.27
+3,5981,silhouette candidate,567.94,67.04,568.33,67.28,0.45
+3,5987,silhouette candidate,565.92,67.04,565.78,67.2,0.22
+3,5993,editor mark estimate,564.89,68.03,563.24,67.14,1.88
+3,5999,silhouette candidate,561.86,67.03,560.72,67.07,1.14
+3,6005,silhouette candidate,559.83,67.03,558.21,67.01,1.62
+3,6011,silhouette candidate,556.81,67.03,555.72,66.96,1.1
+3,6017,silhouette candidate,554.78,67.02,553.24,66.9,1.55
+3,6023,silhouette candidate,551.82,67.05,550.77,66.86,1.07
+3,6029,silhouette candidate,549.86,67.08,548.32,66.81,1.56
+3,6035,silhouette candidate,547.9,67.1,545.88,66.77,2.04
+3,6041,silhouette candidate,545.94,67.13,543.46,66.74,2.51
+3,6047,silhouette candidate,542.97,67.15,541.05,66.71,1.97
+3,6053,silhouette candidate,541.01,66.18,538.66,66.68,2.4
+3,6059,silhouette candidate,539.01,67.16,536.28,66.66,2.77
+3,6065,silhouette candidate,536.01,66.15,533.92,66.64,2.15
+3,6071,silhouette candidate,534.01,66.13,531.57,66.62,2.49
+3,6077,silhouette candidate,531.01,66.12,529.23,66.61,1.84
+3,6083,silhouette candidate,529,66.1,526.91,66.6,2.15
+3,6089,silhouette candidate,527,66.09,524.6,66.59,2.45
+3,6095,silhouette candidate,523.99,66.1,522.31,66.59,1.75
+3,6101,silhouette candidate,521.98,66.11,520.03,66.59,2.01
+3,6107,silhouette candidate,519.97,66.12,517.77,66.6,2.26
+3,6113,silhouette candidate,517.96,66.13,515.52,66.61,2.49
+3,6119,silhouette candidate,515.95,66.14,513.28,66.62,2.71
+3,6125,silhouette candidate,512.93,65.15,511.06,66.63,2.39
+3,6131,silhouette candidate,509.94,66.14,508.85,66.65,1.21
+3,6137,silhouette candidate,507.94,66.13,506.66,66.68,1.4
+3,6143,silhouette candidate,505.94,66.12,504.48,66.7,1.57
+3,6149,silhouette candidate,502.94,65.11,502.31,66.73,1.74
+3,6155,silhouette candidate,500.95,65.1,500.16,66.76,1.84
+3,6161,silhouette candidate,498.95,65.08,498.02,66.79,1.95
+3,6167,silhouette candidate,495.96,66.06,495.9,66.83,0.77
+3,6173,silhouette candidate,494.98,66.04,493.79,66.87,1.45
+3,6179,silhouette candidate,492.99,66.01,491.7,66.91,1.57
+3,6185,silhouette candidate,490,65.99,489.62,66.96,1.04
+3,6191,silhouette candidate,488.02,65.96,487.55,67,1.14
+3,6197,silhouette candidate,484.93,67.01,485.5,67.06,0.57
+3,6203,silhouette candidate,483.97,67.01,483.46,67.11,0.52
+3,6209,silhouette candidate,482,67.02,481.44,67.17,0.58
+3,6215,silhouette candidate,482.04,67.02,479.43,67.23,2.62
+3,6221,editor mark estimate,478.08,69.03,477.44,67.29,1.86
+3,6227,editor mark estimate,475.11,69.03,475.46,67.35,1.71
+3,6233,editor mark estimate,473,70.17,473.49,67.42,2.8
+3,6239,silhouette candidate,471.04,67.16,471.54,67.49,0.6
+3,6245,editor mark estimate,469.08,69.14,469.6,67.56,1.66
+3,6251,editor mark estimate,467.12,70.12,467.68,67.63,2.55
+3,6257,editor mark estimate,465.16,69.11,465.77,67.71,1.52
+3,6263,editor mark estimate,462.2,69.09,463.87,67.79,2.12
+3,6269,editor mark estimate,460.04,69.05,461.99,67.87,2.28
+3,6275,editor mark estimate,458.02,70.08,460.13,67.96,2.99
+3,6281,silhouette candidate,453,68.1,458.27,68.05,5.27
+3,6287,editor mark estimate,453.98,70.13,456.43,68.13,3.16
+3,6293,editor mark estimate,451.96,70.15,454.61,68.22,3.28
+3,6299,editor mark estimate,448.94,70.18,452.8,68.32,4.29
+3,6305,silhouette candidate,446.98,67.1,451,68.41,4.23
+3,6311,editor mark estimate,445.99,71.08,449.22,68.51,4.13
+3,6317,editor mark estimate,444,70.05,447.45,68.61,3.74
+3,6323,editor mark estimate,442.01,71.03,445.7,68.71,4.36
+3,6329,editor mark estimate,440.02,71.01,443.96,68.81,4.51
+3,6335,editor mark estimate,439.02,69.99,442.23,68.91,3.39
+3,6341,editor mark estimate,437.09,70.11,440.52,69.02,3.6
+3,6347,silhouette candidate,433.09,68.1,438.82,69.13,5.82
+3,6353,silhouette candidate,432.08,68.08,437.14,69.24,5.19
+3,6359,silhouette candidate,434.08,67.07,435.47,69.35,2.67
+3,6365,silhouette candidate,432.07,68.06,433.81,69.46,2.24
+3,6371,silhouette candidate,433.07,68.05,432.17,69.58,1.78
+3,6377,silhouette candidate,432.07,69.04,430.54,69.7,1.67
+3,6383,editor mark estimate,425.07,71.04,428.92,69.81,4.04
+3,6389,editor mark estimate,423.07,71.03,427.32,69.94,4.39
+3,6395,silhouette candidate,426.08,73.03,425.74,70.06,2.99
+3,6401,editor mark estimate,420.08,72.02,424.16,70.18,4.48
+3,6407,editor mark estimate,418.08,73.02,422.61,70.31,5.28
+3,6413,editor mark estimate,416.09,72.01,421.06,70.43,5.21
+3,6419,editor mark estimate,414.03,72.95,419.53,70.56,6
+3,6425,editor mark estimate,413.04,72.95,418.01,70.69,5.46
+3,6431,editor mark estimate,411.05,72.95,416.51,70.82,5.86
+3,6437,editor mark estimate,409.06,72.95,415.02,70.95,6.29
+3,6443,silhouette candidate,405.07,69.95,413.55,71.08,8.55
+3,6449,editor mark estimate,405.08,74.95,412.09,71.21,7.94
+3,6455,editor mark estimate,403.2,74.95,410.64,71.35,8.27
+3,6461,editor mark estimate,402.18,74.97,409.21,71.48,7.85
+3,6467,editor mark estimate,401.15,75.99,407.79,71.62,7.95
+3,6473,editor mark estimate,399.13,76.02,406.39,71.76,8.42
+3,6479,editor mark estimate,398.11,76.04,405,71.9,8.04
+3,6485,editor mark estimate,397.08,77.06,403.62,72.04,8.25
+3,6491,editor mark estimate,395.01,77.05,402.26,72.18,8.74
+3,6497,editor mark estimate,394.03,76.05,400.91,72.32,7.83
+3,6503,editor mark estimate,393.04,77.05,399.58,72.46,7.99
+3,6509,editor mark estimate,391.06,76.05,398.26,72.6,7.98
+3,6515,editor mark estimate,391.07,77.06,396.95,72.74,7.3
+3,6521,editor mark estimate,390.09,77.06,395.66,72.89,6.96
+3,6527,editor mark estimate,388.99,76.95,394.38,73.03,6.66
+3,6533,editor mark estimate,386.99,76.96,393.11,73.18,7.2
+3,6539,editor mark estimate,386,76.97,391.86,73.32,6.9
+3,6545,editor mark estimate,385,76.99,390.62,73.47,6.63
+3,6551,editor mark estimate,383,77,389.4,73.62,7.24
+3,6557,editor mark estimate,381.97,76.97,388.19,73.76,7
+3,6563,silhouette candidate,380.07,74.01,386.99,73.91,6.92
+3,6569,editor mark estimate,379.18,78.04,385.81,74.06,7.74
+3,6575,editor mark estimate,378.13,78.08,384.64,74.2,7.58
+3,6581,editor mark estimate,377.09,78.11,383.49,74.35,7.42
+3,6587,editor mark estimate,376.04,78.14,382.35,74.5,7.28
+3,6593,editor mark estimate,375,78.17,381.22,74.65,7.15
+3,6599,editor mark estimate,374.96,78.08,380.11,74.8,6.11
+3,6605,editor mark estimate,373.92,78.98,379.01,74.95,6.5
+3,6611,editor mark estimate,372.9,79.02,377.93,75.09,6.38
+3,6617,editor mark estimate,371.88,79.05,376.85,75.24,6.26
+3,6623,editor mark estimate,370.86,78.08,375.8,75.39,5.62
+3,6629,editor mark estimate,370.84,79.12,374.75,75.54,5.3
+3,6635,editor mark estimate,369.94,79.05,373.72,75.69,5.06
+3,6641,editor mark estimate,369.03,79.99,372.71,75.83,5.55
+3,6647,editor mark estimate,368,79,371.71,75.98,4.78
+3,6653,editor mark estimate,366.96,80.02,370.72,76.13,5.41
+3,6659,editor mark estimate,365.93,80.03,369.74,76.28,5.35
+3,6665,editor mark estimate,364.9,81.04,368.78,76.42,6.03
+3,6671,editor mark estimate,364.86,81.08,367.84,76.57,5.41
+3,6677,editor mark estimate,362.82,81.11,366.91,76.71,6
+3,6683,editor mark estimate,361.83,81.14,365.99,76.86,5.97
+3,6689,editor mark estimate,361.83,81.18,365.08,77.01,5.29
+3,6695,editor mark estimate,360.84,81.21,364.19,77.15,5.26
+3,6701,editor mark estimate,360.85,81.24,363.31,77.29,4.65
+3,6707,editor mark estimate,358.9,81.17,362.44,77.44,5.14
+3,6713,editor mark estimate,358.95,80.1,361.58,77.58,3.64
+3,6719,editor mark estimate,357.94,81.12,360.74,77.72,4.4
+3,6725,editor mark estimate,356.94,81.15,359.91,77.86,4.43
+3,6731,editor mark estimate,356.93,81.17,359.09,78,3.84
+3,6737,editor mark estimate,355.93,81.19,358.29,78.14,3.86
+3,6743,editor mark estimate,354.94,81.21,357.5,78.28,3.89
+3,6749,editor mark estimate,354.96,81.22,356.72,78.42,3.31
+3,6755,editor mark estimate,353.95,81.21,355.96,78.56,3.33
+3,6761,editor mark estimate,353.95,81.19,355.2,78.69,2.79
+3,6767,editor mark estimate,352.95,81.18,354.46,78.83,2.79
+3,6773,editor mark estimate,351.95,81.17,353.73,78.96,2.83
+3,6779,editor mark estimate,351.93,81.17,353,79.1,2.33
+3,6785,editor mark estimate,350.91,81.17,352.29,79.23,2.38
+3,6791,editor mark estimate,350.92,81.18,351.58,79.36,1.94
+3,6797,editor mark estimate,350.93,81.19,350.89,79.49,1.7
+3,6803,silhouette candidate,350.94,82.2,350.21,79.61,2.69
+3,6809,editor mark estimate,348.95,81.21,349.54,79.74,1.58
+3,6815,editor mark estimate,348.9,81.22,348.88,79.87,1.35
+3,6821,editor mark estimate,347.86,81.22,348.24,79.99,1.28
+3,6827,editor mark estimate,346.89,81.24,347.6,80.12,1.33
+3,6833,editor mark estimate,345.92,81.25,346.97,80.24,1.46
+3,6839,editor mark estimate,345.94,81.27,346.35,80.36,1
+3,6845,editor mark estimate,345.97,81.28,345.73,80.48,0.84
+3,6851,editor mark estimate,344.95,81.15,345.13,80.59,0.59
+3,6857,editor mark estimate,344.94,81.01,344.53,80.71,0.51
+3,6863,editor mark estimate,343.94,81.03,343.94,80.82,0.21
+3,6869,editor mark estimate,342.94,81.05,343.37,80.93,0.44
+3,6875,editor mark estimate,342.93,81.07,342.8,81.04,0.13
+3,6881,editor mark estimate,342.93,81.09,342.24,81.15,0.69
+3,6887,editor mark estimate,341.97,81.1,341.69,81.26,0.32
+3,6893,editor mark estimate,342.01,81.1,341.15,81.36,0.9
+3,6899,editor mark estimate,341.01,81.12,340.61,81.46,0.53
+3,6905,editor mark estimate,341.01,82.14,340.08,81.56,1.09
+3,6911,editor mark estimate,339.01,81.15,339.56,81.66,0.75
+3,6917,editor mark estimate,339.01,81.17,339.05,81.76,0.59
+3,6923,editor mark estimate,338.95,81.19,338.54,81.85,0.78
+3,6929,editor mark estimate,338.9,81.21,338.03,81.94,1.14
+3,6935,editor mark estimate,337.94,82.21,337.54,82.03,0.44
+3,6941,editor mark estimate,337.98,81.22,337.05,82.12,1.29
+3,6947,silhouette candidate,332.99,79.18,336.57,82.21,4.69
+3,6953,editor mark estimate,337,81.14,336.1,82.29,1.46
+3,6959,editor mark estimate,337,81.14,335.63,82.38,1.84
+3,6965,editor mark estimate,335.99,82.15,335.17,82.45,0.87
+3,6971,editor mark estimate,334.98,81.15,334.72,82.53,1.41
+3,6977,editor mark estimate,334.98,82.16,334.27,82.61,0.84
+3,6983,editor mark estimate,334.97,82.16,333.82,82.68,1.26
+3,6989,editor mark estimate,334.97,81.16,333.38,82.75,2.25
+3,6995,editor mark estimate,334.96,82.15,332.94,82.81,2.13
+3,7001,editor mark estimate,333.96,81.15,332.51,82.88,2.25
+3,7007,editor mark estimate,333.96,82.14,332.08,82.94,2.04
+3,7013,editor mark estimate,333.96,82.13,331.66,83,2.46
+3,7019,editor mark estimate,332.95,81.12,331.25,83.05,2.58
+3,7025,silhouette candidate,335.95,80.11,330.84,83.11,5.93
+3,7031,editor mark estimate,331.94,81.12,330.43,83.16,2.54
+3,7037,editor mark estimate,331.93,82.14,330.03,83.2,2.18
+3,7043,editor mark estimate,330.92,82.15,329.63,83.25,1.7
+3,7049,editor mark estimate,330.91,82.16,329.23,83.29,2.03
+3,7055,editor mark estimate,330.9,81.17,328.83,83.33,2.99
+3,7061,editor mark estimate,329.89,82.18,328.44,83.36,1.87
+3,7067,editor mark estimate,329.91,82.18,328.05,83.4,2.22
+3,7073,editor mark estimate,328.93,82.17,327.66,83.43,1.78
+3,7079,editor mark estimate,328.95,82.17,327.28,83.45,2.11
+3,7085,editor mark estimate,328.97,82.17,326.9,83.48,2.45
+3,7091,editor mark estimate,329,82.17,326.52,83.5,2.81
+3,7097,editor mark estimate,329.02,82.17,326.15,83.52,3.17
+3,7103,editor mark estimate,328.01,82.16,325.78,83.53,2.62
+3,7109,editor mark estimate,328,82.15,325.41,83.54,2.94
+3,7115,editor mark estimate,327.99,82.14,325.04,83.55,3.27
+3,7121,editor mark estimate,327.98,82.14,324.67,83.55,3.6
+3,7127,editor mark estimate,327.97,82.13,324.3,83.55,3.94
+3,7133,editor mark estimate,327.97,82.12,323.93,83.55,4.29
+3,7139,editor mark estimate,326.96,82.11,323.56,83.54,3.69
+3,7145,editor mark estimate,326.96,82.1,323.2,83.53,4.03
+3,7151,editor mark estimate,326.96,82.09,322.84,83.52,4.37
+3,7157,editor mark estimate,326.96,82.08,322.47,83.5,4.71
+3,7163,silhouette candidate,330.96,84.07,322.11,83.48,8.87
+3,7169,editor mark estimate,325.96,83.06,321.75,83.46,4.23
+3,7175,editor mark estimate,325.97,83.08,321.39,83.43,4.59
+3,7181,editor mark estimate,325.98,83.09,321.03,83.39,4.96
+3,7187,editor mark estimate,324.99,82.1,320.67,83.36,4.5
+3,7193,editor mark estimate,325,82.12,320.31,83.32,4.84
+3,7199,editor mark estimate,325.01,82.13,319.94,83.27,5.2
+3,7205,editor mark estimate,325.03,83.14,319.57,83.22,5.46
+3,7211,editor mark estimate,325.03,83.14,319.21,83.17,5.82
+3,7217,editor mark estimate,324.04,83.13,318.84,83.11,5.2
+3,7223,editor mark estimate,323.04,82.13,318.47,83.05,4.66
+3,7229,editor mark estimate,323.05,82.12,318.1,82.99,5.02
+3,7235,editor mark estimate,323.05,82.11,317.73,82.92,5.38
+3,7241,editor mark estimate,322.05,82.11,317.36,82.85,4.75
+3,7247,editor mark estimate,321.05,82.09,316.99,82.77,4.12
+3,7253,editor mark estimate,321.05,82.07,316.61,82.69,4.48
+3,7259,editor mark estimate,320.05,82.04,316.23,82.61,3.86
+3,7265,editor mark estimate,319.05,82.02,315.85,82.52,3.24
+3,7271,editor mark estimate,319.05,82,315.46,82.42,3.61
+3,7277,editor mark estimate,319.05,81.98,315.07,82.32,3.99
+3,7283,editor mark estimate,318.07,81.98,314.68,82.22,3.4
+3,7289,editor mark estimate,317.09,81.98,314.29,82.11,2.81
+3,7295,editor mark estimate,317.11,81.98,313.89,82,3.22
+3,7301,editor mark estimate,316.13,81.98,313.49,81.88,2.64
+3,7307,editor mark estimate,315.15,81.98,313.09,81.76,2.07
+3,7313,editor mark estimate,315.17,80.98,312.68,81.64,2.57
+3,7319,editor mark estimate,315.17,80.98,312.27,81.51,2.95
+3,7325,editor mark estimate,314.17,80.98,311.86,81.37,2.35
+3,7331,editor mark estimate,314.17,80.98,311.43,81.23,2.75
+3,7337,editor mark estimate,313.16,80.98,311.01,81.08,2.15
+3,7343,editor mark estimate,313.16,80.98,310.57,80.93,2.59
+3,7349,editor mark estimate,312.16,80.98,310.14,80.78,2.03
+3,7355,editor mark estimate,311.16,80.97,309.7,80.62,1.5
+3,7361,editor mark estimate,310.15,80.96,309.25,80.45,1.03
+3,7367,silhouette candidate,305.14,78.96,308.81,80.28,3.9
+3,7373,silhouette candidate,305.14,78.95,308.35,80.11,3.41
+3,7379,editor mark estimate,307.13,81.94,307.89,79.92,2.15
+3,7385,editor mark estimate,305.12,80.93,307.43,79.74,2.6
+3,7391,silhouette candidate,305.11,78.94,306.96,79.55,1.94
+3,7397,silhouette candidate,306.1,77.95,306.48,79.35,1.45
+3,7403,silhouette candidate,304.09,83.96,305.99,79.15,5.17
+3,7409,editor mark estimate,301.08,80.97,305.5,78.94,4.86
+3,7415,editor mark estimate,300.07,80.97,304.99,78.73,5.41
+3,7421,editor mark estimate,299.06,80.98,304.48,78.51,5.96
+3,7427,editor mark estimate,298.08,80.99,303.95,78.27,6.47
+3,7433,editor mark estimate,297.1,80,303.41,78.03,6.61
+3,7439,editor mark estimate,296.11,81.01,302.87,77.79,7.49
+3,7445,editor mark estimate,296.13,80.02,302.32,77.54,6.67
+3,7451,editor mark estimate,294.15,81.03,301.77,77.29,8.49
+3,7457,editor mark estimate,293.17,80.04,301.21,77.03,8.59
+3,7463,editor mark estimate,291.48,79.93,300.66,76.78,9.71
+3,7469,editor mark estimate,287.79,79.82,300.11,76.53,12.75
+3,7475,editor mark estimate,285.09,79.71,299.56,76.28,14.87
+3,7481,silhouette candidate,283.4,78.6,299.02,76.03,15.83
+4,6191,silhouette candidate,29.79,36.91,30.98,37.04,1.2
+4,6197,silhouette candidate,36.75,39.07,37.49,38.51,0.93
+4,6203,silhouette candidate,43.77,41.02,43.99,39.98,1.06
+4,6209,silhouette candidate,50.79,41.98,50.47,41.45,0.62
+4,6215,silhouette candidate,56.81,42.93,56.92,42.92,0.11
+4,6221,silhouette candidate,63.84,44.89,63.35,44.38,0.71
+4,6227,silhouette candidate,69.86,45.85,69.74,45.83,0.12
+4,6233,silhouette candidate,75.99,47,76.09,47.27,0.29
+4,6239,silhouette candidate,83,48.99,82.39,48.69,0.68
+4,6245,silhouette candidate,89.02,49.98,88.65,50.08,0.39
+4,6251,silhouette candidate,95.04,50.96,94.84,51.45,0.53
+4,6257,silhouette candidate,101.06,52.95,100.98,52.8,0.17
+4,6263,silhouette candidate,108.08,53.94,107.05,54.11,1.04
+4,6269,silhouette candidate,113.97,55.02,113.07,55.4,0.97
+4,6275,silhouette candidate,118.97,56.04,119.05,56.67,0.63
+4,6281,silhouette candidate,124.98,57.07,124.98,57.92,0.85
+4,6287,silhouette candidate,130.98,59.1,130.86,59.15,0.13
+4,6293,silhouette candidate,136.98,60.12,136.69,60.36,0.38
+4,6299,silhouette candidate,141.98,61.15,142.48,61.55,0.64
+4,6305,silhouette candidate,148.01,62.09,148.23,62.73,0.67
+4,6311,silhouette candidate,154,64.07,153.93,63.89,0.2
+4,6317,silhouette candidate,159.99,65.05,159.59,65.02,0.4
+4,6323,silhouette candidate,165.97,66.03,165.21,66.15,0.77
+4,6329,silhouette candidate,170.96,67.01,170.78,67.25,0.3
+4,6335,silhouette candidate,176.95,67.99,176.31,68.34,0.73
+4,6341,silhouette candidate,182.08,69.03,181.8,69.41,0.47
+4,6347,silhouette candidate,187.07,70.03,187.25,70.47,0.47
+4,6353,silhouette candidate,192.06,71.02,192.65,71.5,0.76
+4,6365,silhouette candidate,204.04,74.01,203.34,73.52,0.85
+4,6371,silhouette candidate,209.03,75,208.62,74.51,0.64
+4,6377,silhouette candidate,214.02,75.99,213.87,75.48,0.53
+4,6383,silhouette candidate,219.02,76.99,219.07,76.44,0.56
+4,6395,silhouette candidate,230.03,78.99,229.38,78.3,0.95
+4,6401,silhouette candidate,235.03,79.99,234.47,79.22,0.95
+4,6407,silhouette candidate,239.03,79.99,239.53,80.11,0.51
+4,6413,silhouette candidate,244.04,80.99,244.54,80.99,0.5
+4,6419,silhouette candidate,248.94,81.98,249.52,81.86,0.59
+4,6425,silhouette candidate,253.95,82.97,254.46,82.71,0.57
+4,6431,silhouette candidate,258.97,83.97,259.37,83.55,0.58
+4,6437,silhouette candidate,263.99,84.96,264.24,84.37,0.64
+4,6443,silhouette candidate,269,85.96,269.08,85.18,0.78
+4,6449,silhouette candidate,273.02,86.96,273.88,85.98,1.3
+4,6455,silhouette candidate,279.11,87.94,278.65,86.76,1.26
+4,6461,editor mark estimate,284.11,84.97,283.39,87.54,2.67
+4,6467,silhouette candidate,287.11,88.99,288.1,88.3,1.21
+4,6473,editor mark estimate,293.11,86.02,292.77,89.05,3.05
+4,6479,editor mark estimate,299.1,91.04,297.41,89.78,2.1
+4,6485,editor mark estimate,302.09,89.07,302.02,90.5,1.44
+4,6491,silhouette candidate,312.99,92.04,306.6,91.21,6.45
+4,6497,silhouette candidate,314.01,92.04,311.14,91.91,2.87
+4,6503,editor mark estimate,313.03,91.04,315.65,92.6,3.05
+4,6509,silhouette candidate,314.05,92.04,320.13,93.27,6.21
+4,6515,editor mark estimate,320.06,91.05,324.59,93.94,5.37
+4,6521,editor mark estimate,323.08,92.05,329.02,94.59,6.46
+4,6527,editor mark estimate,326,91.96,333.42,95.24,8.11
+4,6533,editor mark estimate,330,92.97,337.79,95.87,8.32
+4,6539,editor mark estimate,335,93.98,342.14,96.5,7.57
+4,6545,editor mark estimate,339,95.99,346.45,97.11,7.54
+4,6551,editor mark estimate,342,94,350.74,97.72,9.5
+4,6563,editor mark estimate,353.07,97.02,359.23,98.89,6.44
+4,6569,editor mark estimate,357.18,97.06,363.44,99.47,6.7
+4,6575,editor mark estimate,361.13,99.08,367.62,100.03,6.56
+4,6581,editor mark estimate,365.09,98.11,371.77,100.59,7.13
+4,6587,editor mark estimate,370.05,97.14,375.91,101.14,7.09
+4,6593,editor mark estimate,376,100.17,380.02,101.68,4.3
+4,6599,editor mark estimate,378.96,101.08,384.11,102.22,5.28
+4,6605,editor mark estimate,384.93,102.99,388.18,102.75,3.26
+4,6611,editor mark estimate,388.91,101.02,392.23,103.27,4.01
+4,6617,editor mark estimate,390.89,102.05,396.25,103.78,5.63
+4,6623,editor mark estimate,397.87,103.08,400.24,104.28,2.66
+4,6629,editor mark estimate,401.84,103.11,404.21,104.78,2.9
+4,6635,editor mark estimate,406.95,106.07,408.17,105.27,1.46
+4,6641,editor mark estimate,411.07,106.03,412.1,105.75,1.07
+4,6647,editor mark estimate,416.04,106.03,416.01,106.23,0.2
+4,6653,editor mark estimate,421.01,107.03,419.9,106.7,1.16
+4,6659,editor mark estimate,424.97,106.03,423.78,107.16,1.64
+4,6665,editor mark estimate,426.93,107.03,427.64,107.62,0.93
+4,6671,editor mark estimate,432.88,109.06,431.49,108.08,1.7
+4,6677,editor mark estimate,437.82,109.08,435.31,108.53,2.57
+4,6683,editor mark estimate,440.83,109.12,439.12,108.98,1.72
+4,6689,editor mark estimate,443.83,109.15,442.9,109.42,0.97
+4,6695,editor mark estimate,447.84,109.19,446.67,109.85,1.34
+4,6701,editor mark estimate,450.84,111.22,450.42,110.28,1.03
+4,6707,editor mark estimate,453.89,111.16,454.15,110.7,0.53
+4,6713,editor mark estimate,458.94,112.11,457.87,111.12,1.46
+4,6719,editor mark estimate,461.93,113.13,461.58,111.54,1.63
+4,6725,editor mark estimate,465.92,115.14,465.27,111.95,3.25
+4,6731,editor mark estimate,469.91,114.16,468.96,112.36,2.03
+4,6737,editor mark estimate,472.9,114.18,472.63,112.77,1.43
+4,6743,editor mark estimate,475.91,113.2,476.29,113.18,0.38
+4,6749,editor mark estimate,478.91,114.23,479.93,113.58,1.21
+4,6755,editor mark estimate,482.91,114.22,483.56,113.98,0.69
+4,6761,editor mark estimate,486.91,115.2,487.17,114.38,0.86
+4,6767,editor mark estimate,490.92,115.19,490.77,114.77,0.44
+4,6773,editor mark estimate,493.92,116.17,494.36,115.16,1.1
+4,6779,editor mark estimate,498.91,116.17,497.94,115.55,1.15
+4,6785,editor mark estimate,501.89,117.17,501.51,115.94,1.29
+4,6791,editor mark estimate,505.91,117.18,505.07,116.33,1.19
+4,6797,editor mark estimate,508.92,117.2,508.63,116.72,0.56
+4,6803,editor mark estimate,512.93,117.21,512.18,117.11,0.76
+4,6809,editor mark estimate,515.94,118.23,515.72,117.5,0.76
+4,6815,editor mark estimate,519.88,118.21,519.26,117.89,0.7
+4,6821,editor mark estimate,523.82,119.19,522.78,118.27,1.39
+4,6827,editor mark estimate,526.87,118.21,526.29,118.66,0.73
+4,6833,editor mark estimate,531.91,119.24,529.79,119.04,2.13
+4,6839,editor mark estimate,535.96,118.26,533.29,119.43,2.91
+4,6845,editor mark estimate,538.01,118.28,536.78,119.81,1.96
+4,6851,editor mark estimate,541.02,116.19,540.27,120.2,4.08
+4,6857,editor mark estimate,544.03,119.1,543.75,120.59,1.51
+4,6863,editor mark estimate,548.02,119.09,547.24,120.98,2.04
+4,6869,editor mark estimate,551.01,119.09,550.72,121.37,2.3
+4,6875,editor mark estimate,555.01,120.08,554.2,121.77,1.88
+4,6881,editor mark estimate,559,120.07,557.68,122.17,2.48
+4,6887,editor mark estimate,563.02,121.11,561.17,122.58,2.36
+4,6893,editor mark estimate,566.05,121.15,564.66,122.99,2.31
+4,6899,editor mark estimate,569.03,121.18,568.14,123.4,2.39
+4,6905,silhouette candidate,571.02,125.21,571.62,123.81,1.52
+4,6911,silhouette candidate,574,125.24,575.1,124.23,1.49
+4,6917,silhouette candidate,577.98,125.26,578.56,124.64,0.85
+4,6923,silhouette candidate,580.94,125.26,582.01,125.05,1.09
+4,6929,silhouette candidate,585.9,125.26,585.45,125.46,0.49
+4,6935,editor mark estimate,588.94,119.27,588.87,125.87,6.6
+4,6941,silhouette candidate,591.97,125.29,592.28,126.27,1.03
+5,9845,silhouette candidate,609.68,121.31,609.98,120.94,0.48
+5,9851,silhouette candidate,604.31,121.37,604.46,120.91,0.48
+5,9857,silhouette candidate,598.94,121.42,598.92,120.88,0.54
+5,9863,silhouette candidate,593.56,120.57,593.38,120.85,0.34
+5,9869,silhouette candidate,588.19,120.62,587.82,120.82,0.42
+5,9875,silhouette candidate,582.81,120.67,582.25,120.79,0.57
+5,9887,editor mark estimate,571.15,122.58,571.06,120.73,1.85
+5,9893,silhouette candidate,565.61,120.75,565.43,120.69,0.19
+5,9899,silhouette candidate,560.07,119.82,559.78,120.65,0.88
+5,9905,silhouette candidate,554.54,119.81,554.11,120.61,0.9
+5,9911,silhouette candidate,548.1,119.8,548.41,120.55,0.81
+5,9917,silhouette candidate,542.58,119.79,542.69,120.49,0.71
+5,9923,editor mark estimate,537.97,122.5,536.94,120.43,2.31
+5,9929,editor mark estimate,530.57,124.44,531.18,120.37,4.12
+5,9935,editor mark estimate,524.07,124.56,525.39,120.3,4.46
+5,9941,editor mark estimate,519.39,121.04,519.58,120.23,0.83
+5,9947,editor mark estimate,512.91,122.97,513.75,120.15,2.94
+5,9953,editor mark estimate,506.42,121.27,507.91,120.07,1.91
+5,9959,editor mark estimate,501.76,119.57,502.05,119.99,0.51
+5,9965,editor mark estimate,494.52,120.48,496.18,119.9,1.75
+5,9971,editor mark estimate,490,120.48,490.29,119.81,0.73
+5,9977,editor mark estimate,483.66,119.58,484.38,119.71,0.74
+5,9983,editor mark estimate,477.32,120.5,478.46,119.62,1.44
+5,9989,editor mark estimate,471.89,120.5,472.52,119.51,1.17
+5,9995,editor mark estimate,465.55,119.6,466.56,119.41,1.03
+5,10001,editor mark estimate,460.23,119.53,460.58,119.29,0.42
+5,10007,editor mark estimate,454.01,120.36,454.59,119.18,1.32
+5,10013,editor mark estimate,448.68,119.38,448.59,119.06,0.33
+5,10019,editor mark estimate,442.45,119.31,442.57,118.94,0.39
+5,10025,editor mark estimate,436.2,119.24,436.54,118.81,0.55
+5,10037,editor mark estimate,426.43,118.18,424.45,118.54,2.01
+5,10043,editor mark estimate,419.04,119.22,418.38,118.4,1.05
+5,10049,editor mark estimate,412.55,118.43,412.3,118.26,0.3
+5,10055,editor mark estimate,407.89,118.55,406.2,118.11,1.74
+5,10061,editor mark estimate,404.13,115.93,400.1,117.96,4.52
+5,10067,editor mark estimate,397.88,115.83,393.98,117.81,4.38
+5,10073,editor mark estimate,388.89,116.65,387.84,117.65,1.44
+5,10079,editor mark estimate,382.63,116.55,381.7,117.48,1.31
+5,10085,editor mark estimate,376.36,116.45,375.56,117.32,1.18
+5,10091,editor mark estimate,370.08,116.36,369.4,117.14,1.04
+5,10097,editor mark estimate,363.8,117.18,363.24,116.97,0.6
+5,10103,editor mark estimate,358.97,116.47,357.06,116.79,1.93
+5,10109,editor mark estimate,352.33,115.76,350.88,116.6,1.68
+5,10115,editor mark estimate,344.81,115.97,344.68,116.41,0.46
+5,10121,editor mark estimate,339.12,116.17,338.48,116.22,0.65
+5,10127,editor mark estimate,332.53,115.47,332.26,116.03,0.62
+5,10133,editor mark estimate,325.98,116.58,326.04,115.82,0.76
+5,10139,editor mark estimate,318.93,116.49,319.81,115.62,1.24
+5,10145,editor mark estimate,313.69,117.3,313.58,115.41,1.89
+5,10151,editor mark estimate,305.71,116.3,307.34,115.2,1.97
+5,10157,silhouette candidate,296.81,115.3,301.1,114.98,4.3
+5,10163,editor mark estimate,295.16,115.18,294.86,114.75,0.52
+5,10175,editor mark estimate,284.22,115.36,282.34,114.3,2.16
+5,10181,editor mark estimate,276.09,116.74,276.07,114.06,2.68
+5,10187,silhouette candidate,268.85,114.49,269.8,113.82,1.16
+5,10193,silhouette candidate,261.62,115.86,263.53,113.57,2.98
+5,10199,silhouette candidate,255.3,116.32,257.25,113.33,3.57
+5,10205,silhouette candidate,251.69,111.32,250.97,113.07,1.9
+5,10211,silhouette candidate,246.09,110.63,244.68,112.81,2.6
+5,10217,silhouette candidate,239.29,112.78,238.4,112.55,0.92
+5,10229,silhouette candidate,226.54,111.65,225.84,112.01,0.79
+5,10235,silhouette candidate,221.51,111.08,219.55,111.74,2.07
+5,10241,silhouette candidate,213.74,110.53,213.25,111.46,1.05
+5,10247,silhouette candidate,210,113.69,206.96,111.17,3.95
+5,10253,silhouette candidate,200.76,110.52,200.66,110.88,0.38
+5,10259,silhouette candidate,192.17,105.81,194.37,110.59,5.26
+5,10265,silhouette candidate,186.25,106.57,188.08,110.29,4.14
+5,10277,silhouette candidate,175.12,110.02,175.5,109.68,0.51
+5,10283,silhouette candidate,168.56,108.9,169.22,109.37,0.81
+5,10289,silhouette candidate,162.96,108.72,162.95,109.05,0.33
+5,10295,silhouette candidate,156.41,108.55,156.7,108.72,0.33
+5,10301,silhouette candidate,150.53,108.15,150.45,108.39,0.25
+5,10307,editor mark estimate,144.68,111.52,144.21,108.05,3.5
+5,10313,silhouette candidate,137.85,108.29,137.96,107.71,0.59
+5,10319,silhouette candidate,132.7,109.39,131.7,107.37,2.26
+5,10325,silhouette candidate,127.61,109.53,125.44,107.02,3.32
+5,10331,silhouette candidate,118.88,106.91,119.15,106.67,0.36
+5,10337,silhouette candidate,109.07,104.72,112.84,106.33,4.1
+5,10343,silhouette candidate,106.14,105.3,106.5,105.99,0.78
+6,10061,silhouette candidate,613.85,76.05,613.69,74.51,1.54
+6,10067,silhouette candidate,612.24,74.96,612.07,74.25,0.73
+6,10073,silhouette candidate,611.54,73.87,610.45,74.01,1.1
+6,10079,silhouette candidate,609.94,73.69,608.83,73.77,1.11
+6,10085,silhouette candidate,608.33,73.51,607.21,73.54,1.12
+6,10091,silhouette candidate,606.72,73.33,605.58,73.3,1.14
+6,10097,silhouette candidate,605.11,72.24,603.94,73.05,1.42
+6,10103,silhouette candidate,602.69,71.58,602.3,72.78,1.27
+6,10109,silhouette candidate,600.28,71.84,600.64,72.49,0.74
+6,10115,silhouette candidate,598.78,72.08,598.96,72.17,0.2
+6,10121,silhouette candidate,596.38,71.43,597.26,71.82,0.96
+6,10127,silhouette candidate,593.98,71.68,595.53,71.42,1.58
+6,10133,silhouette candidate,591.59,71.03,593.8,70.99,2.21
+6,10139,silhouette candidate,590.22,70.91,592.05,70.54,1.86
+6,10145,silhouette candidate,588.85,69.89,590.28,70.06,1.44
+6,10151,silhouette candidate,587.47,68.87,588.5,69.56,1.24
+6,10157,silhouette candidate,586.09,68.75,586.71,69.04,0.68
+6,10163,silhouette candidate,585.62,67.72,584.9,68.5,1.06
+6,10169,silhouette candidate,583.32,66.69,583.08,67.95,1.28
+6,10175,silhouette candidate,581.12,66.96,581.25,67.38,0.44
+6,10181,silhouette candidate,578.52,68.35,579.4,66.8,1.78
+6,10187,silhouette candidate,575.92,68.84,577.53,66.21,3.09
+6,10193,silhouette candidate,573.31,69.32,575.66,65.59,4.4
+6,10199,silhouette candidate,570.71,70.71,573.77,64.96,6.51
+6,10205,silhouette candidate,571.72,63.9,571.86,64.3,0.43
+6,10211,silhouette candidate,571.15,63.17,569.94,63.63,1.29
+6,10217,silhouette candidate,568.22,64.26,568.01,62.95,1.33
+6,10223,silhouette candidate,566.19,63.54,566.06,62.26,1.29
+6,10229,silhouette candidate,565.06,62.81,564.1,61.56,1.58
+6,10235,silhouette candidate,563.02,61.18,562.13,60.86,0.95
+6,10241,silhouette candidate,561.88,59.55,560.14,60.16,1.84
+6,10247,editor mark estimate,563.26,58.88,558.14,59.46,5.16
+6,10253,silhouette candidate,557.35,59.17,556.12,58.76,1.3
+6,10259,silhouette candidate,555.8,52.95,554.09,58.04,5.37
+6,10265,silhouette candidate,554.22,53.12,552.05,57.32,4.73
+6,10271,silhouette candidate,549.77,55.21,549.99,56.59,1.4
+6,10277,silhouette candidate,548.03,55.44,547.92,55.86,0.44
+6,10283,silhouette candidate,545.28,55.28,545.83,55.13,0.57
+6,10289,editor mark estimate,545.34,51.32,543.73,54.4,3.47
+6,10295,silhouette candidate,542.62,53.99,541.62,53.68,1.05
+6,10301,silhouette candidate,540.29,52.69,539.49,52.96,0.84
+6,10307,editor mark estimate,539.83,48.53,537.35,52.25,4.47
+6,10313,editor mark estimate,536.57,48.18,535.2,51.55,3.64
+6,10319,editor mark estimate,531.93,47.76,533.03,50.86,3.28
+6,10325,editor mark estimate,529.21,49.21,530.84,50.17,1.89
+6,10331,silhouette candidate,528.36,50.64,528.65,49.49,1.19
+6,10337,silhouette candidate,529.41,46.81,526.44,48.81,3.58
+6,10343,silhouette candidate,525.01,48.62,524.21,48.13,0.94
+6,10349,silhouette candidate,521.2,49.1,521.97,47.45,1.82
+6,10361,silhouette candidate,516.94,46.16,517.45,46.07,0.52
+6,10367,silhouette candidate,515.25,44.68,515.18,45.38,0.7
+6,10373,editor mark estimate,514.43,41.42,512.88,44.67,3.6
+6,10379,silhouette candidate,510.98,43.51,510.58,43.98,0.62
+6,10385,silhouette candidate,508.4,42.04,508.26,43.28,1.25
+6,10391,silhouette candidate,505.83,42.35,505.92,42.58,0.25
+6,10397,silhouette candidate,502.99,41.72,503.58,41.88,0.61
+6,10403,silhouette candidate,501.05,41.09,501.21,41.17,0.18
+6,10409,silhouette candidate,498.22,40.46,498.84,40.45,0.62
+6,10415,silhouette candidate,495.39,39.83,496.45,39.72,1.07
+6,10421,silhouette candidate,493.45,39.2,494.05,38.97,0.64
+6,10427,silhouette candidate,490.63,38.58,491.64,38.2,1.07
+6,10433,silhouette candidate,488.2,37.72,489.21,37.42,1.05
+6,10439,silhouette candidate,485.76,36.85,486.76,36.62,1.03
+6,10445,silhouette candidate,484.21,36.87,484.31,35.82,1.05
+6,10451,silhouette candidate,481.77,35.11,481.84,35.01,0.12
+6,10457,silhouette candidate,479.33,34.24,479.35,34.19,0.06
+6,10463,silhouette candidate,477.77,33.36,476.86,33.34,0.91
+6,10469,silhouette candidate,474.71,32.68,474.35,32.48,0.41
+6,10475,silhouette candidate,471.65,31.99,471.82,31.6,0.43
+6,10481,silhouette candidate,469.48,30.42,469.28,30.69,0.33
+6,10487,silhouette candidate,466.43,29.74,466.73,29.75,0.3
+6,10493,silhouette candidate,465.16,29.06,464.17,28.79,1.03
+6,10499,silhouette candidate,460.35,28.39,461.59,27.78,1.38
+6,10505,editor mark estimate,458.01,23.8,458.99,26.73,3.09
+6,10511,silhouette candidate,455.7,26.28,456.37,25.66,0.91
+6,10517,editor mark estimate,454.23,20.78,453.74,24.56,3.81
+6,10523,silhouette candidate,451.02,24.15,451.1,23.44,0.72
+6,10529,silhouette candidate,448.68,23.08,448.44,22.31,0.81
+6,10535,silhouette candidate,446.32,21.13,445.78,21.17,0.54
+6,10541,silhouette candidate,443.65,19.33,443.12,20.03,0.88
+6,10547,silhouette candidate,440.98,18.42,440.45,18.9,0.71
+6,10553,silhouette candidate,438.31,17.51,437.78,17.78,0.59
+7,24894,silhouette candidate,118.83,40.53,119.41,40.33,0.61
+7,24900,silhouette candidate,129.66,42.1,129.21,41.03,1.16
+7,24906,silhouette candidate,138.83,41.99,138.98,41.74,0.29
+7,24912,silhouette candidate,148.84,42.72,148.72,42.45,0.3
+7,24918,silhouette candidate,158.86,43.44,158.44,43.16,0.5
+7,24924,silhouette candidate,168.06,43.32,168.13,43.87,0.56
+7,24930,silhouette candidate,177.26,44.04,177.79,44.57,0.75
+7,24936,silhouette candidate,187.44,45.01,187.42,45.26,0.25
+7,24942,silhouette candidate,196.77,45.14,197.03,45.92,0.82
+7,24948,silhouette candidate,206.09,46.13,206.6,46.55,0.66
+7,24954,silhouette candidate,217.08,47.11,216.15,47.16,0.93
+7,24960,silhouette candidate,226.38,48.12,225.67,47.73,0.81
+7,24966,silhouette candidate,234.84,48.29,235.17,48.27,0.33
+7,24972,silhouette candidate,244.87,48.99,244.64,48.8,0.3
+7,24978,silhouette candidate,254.08,49.69,254.08,49.3,0.39
+7,24984,silhouette candidate,263.29,49.55,263.5,49.78,0.32
+7,24990,silhouette candidate,273.35,50.25,272.89,50.25,0.46
+7,24996,silhouette candidate,281.75,50.11,282.25,50.69,0.77
+7,25002,silhouette candidate,291.82,50.8,291.58,51.12,0.4
+7,25008,silhouette candidate,300.94,51.73,300.87,51.53,0.21
+7,25014,silhouette candidate,309.2,51.82,310.13,51.92,0.93
+7,25020,editor mark estimate,320.8,53.57,319.35,52.3,1.93
+7,25026,editor mark estimate,329.88,53.65,328.54,52.66,1.67
+7,25032,silhouette candidate,338.11,53.72,337.7,53,0.83
+7,25038,silhouette candidate,346.33,54.63,346.83,53.32,1.41
+7,25044,silhouette candidate,355.59,53.61,355.93,53.62,0.34
+7,25050,silhouette candidate,364.03,54.27,365,53.9,1.04
+7,25056,silhouette candidate,374.15,54.08,374.03,54.17,0.15
+7,25062,silhouette candidate,382.61,54.73,383.03,54.42,0.52
+7,25068,editor mark estimate,393.6,53.7,391.99,54.66,1.87
+7,25074,silhouette candidate,400.4,54.36,400.91,54.89,0.73
+7,25080,editor mark estimate,412.16,54.43,409.79,55.09,2.46
+7,25086,editor mark estimate,420.56,55.36,418.63,55.29,1.93
+7,25092,editor mark estimate,428.97,56.29,427.44,55.47,1.74
+7,25098,editor mark estimate,438.2,56.38,436.21,55.63,2.13
+7,25104,editor mark estimate,446.59,55.64,444.95,55.77,1.64
+7,25110,editor mark estimate,455.83,55.74,453.65,55.91,2.18
+7,25116,editor mark estimate,464.23,56.46,462.32,56.02,1.96
+7,25122,silhouette candidate,470.13,56.33,470.94,56.13,0.84
+7,25128,silhouette candidate,484.4,55.35,479.52,56.22,4.95
+7,25134,silhouette candidate,488.63,56.07,488.06,56.3,0.61
+7,25140,silhouette candidate,496.21,55.93,496.56,56.37,0.56
+7,25146,silhouette candidate,504.63,55.79,505,56.42,0.73
+7,25152,silhouette candidate,512.95,55.73,513.39,56.46,0.85
+7,25158,silhouette candidate,521.27,56.5,521.73,56.47,0.46
+7,25164,silhouette candidate,529.58,56.43,530.02,56.47,0.45
+7,25170,silhouette candidate,538.74,57.18,538.28,56.46,0.86
+7,25176,silhouette candidate,546.22,57.1,546.49,56.43,0.72
+7,25182,silhouette candidate,555.37,57.01,554.68,56.41,0.92
+7,25188,silhouette candidate,563.41,56.68,562.84,56.38,0.65
+7,25194,silhouette candidate,571.43,56.33,570.98,56.35,0.45
+7,25200,silhouette candidate,578.62,55.97,579.11,56.33,0.6
+7,25206,silhouette candidate,587.48,56.42,587.23,56.31,0.27

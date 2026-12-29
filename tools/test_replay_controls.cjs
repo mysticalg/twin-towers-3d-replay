@@ -16,9 +16,12 @@ const U=SiteStudy;
 vm.runInThisContext(read('lib/layerPanel.js'));
 vm.runInThisContext(read('lib/lenses.js').replace('U.lenses=setup','U.inspect={population,towerFire,sevenFire,towerDamage,sevenDamage}'));
 const {population,towerFire,sevenFire,towerDamage,sevenDamage}=U.inspect;
-const previous=["altNorth","altSouth","charcoal","city","clouds","colorParts","contactMarks","coreGaps","crossMarks","debris","deckBlend","deckContact","deckDatum","deckMotion","exposeHeat","faint","fallFigures","fires","flash","floorBlend","floorHeat","gestures","ground","illustrateHeat","illustrated","keepFigures","measured","peel","people","peopleOnly","planes","puffs","reports","ribPoints","rollingDust","roomAir","schematicParts","seven","sevenDamage","sevenDust","sevenFires","showCourse","showPeopleCount","siteSmoke","smoke","smokeFill","soot","sootBlend","sootWash","standing","streetContext","streetPeople","sway","swayBoost","thermal","thinBank","throughDust","tip","towers","tracks","trails","uncertain","vehicles","wakeFocus","windowPeople","windows"];
+const previous=["altNorth","altSouth","charcoal","city","clouds","colorParts","contactMarks","coreGaps","crossMarks","debris","deckBlend","deckContact","deckDatum","deckMotion","exposeHeat","faint","fallFigures","fires","flash","floorBlend","floorHeat","gestures","ground","helicopters","illustrateHeat","illustrated","keepFigures","measured","peel","people","peopleOnly","planes","puffs","reports","ribPoints","rollingDust","roomAir","schematicParts","seven","sevenDamage","sevenDust","sevenFires","showCourse","showPeopleCount","siteSmoke","smoke","smokeFill","soot","sootBlend","sootWash","standing","streetContext","streetPeople","sway","swayBoost","thermal","thinBank","throughDust","tip","towers","tracks","trails","uncertain","vehicles","wakeFocus","windowPeople","windows"];
 const {groups,layers,topics}=U.layerPanel;
 assert.deepEqual(layers.map(r=>r[1]).sort(),previous);
+assert.equal(layers.filter(r=>r[0]==='site'&&r[1]==='helicopters').length,1);
+assert.equal(layers.filter(r=>r[0]==='site'&&r[1]==='planes').length,1);
+assert.equal(typeof U.opts.helicopters,'boolean');
 assert.equal(new Set(topics.map(r=>r[0])).size,9);
 for(const [g,id,label,detail] of layers){
  assert(groups.some(r=>r[0]===g));

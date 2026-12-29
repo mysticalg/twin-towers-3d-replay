@@ -1,0 +1,107 @@
+.lead,.picker,.captionRow,.plot h2,.vel,.links{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lead{padding:24px 0 16px;border-bottom:1px solid var(--line)}
+.lead h1{font-size:clamp(31px,4vw,48px);margin:6px 0 8px}
+.lead p,.captionRow p{margin:0;color:var(--muted)}
+.picker{margin:12px 0 10px}
+button,.timing,.captionRow{font:600 14px/1.35 "Segoe UI",system-ui,sans-serif}
+button{appearance:none;cursor:pointer;color:var(--sea);border:0;background:none;border-radius:6px;padding:10px 15px;min-height:40px}
+button:focus-visible,summary:focus-visible,input[type=range]:focus-visible{outline:3px solid #d17c26;outline-offset:3px}
+button:disabled{cursor:default;opacity:.45}
+.tabs{display:flex;background:#e5efeb;border-radius:8px;padding:3px}
+.tabs button[aria-pressed=true]{background:white;color:var(--night);box-shadow:0 1px 3px #12282f2b}
+.tabs button:hover{color:#8e4111}
+.timing,.desk,.plot,.reading,output,#rawBody{font-variant-numeric:tabular-nums}
+.timing{color:var(--muted);font-weight:500}
+.desk{--ref:#ffd28a;--sim:#96ead9;margin:0;padding:0 20px 12px;background:#152d35;border-radius:10px;color:#e7f4f3}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr);align-items:stretch}
+.topline.gap{font-size:11px;text-transform:uppercase;justify-content:center;color:#afc8ca;letter-spacing:1px}
+.topline{font-weight:650;font-size:16px;display:flex;align-items:center;padding:10px 0;color:var(--sim)}
+.topline.ref{color:var(--ref)}
+.topline:before,.vel>span:before{content:"";display:inline-block;width:19px;margin-right:8px;border-top:3px dashed currentColor}
+.topline.ref:before,.vel>.ref:before{border-top-style:solid}
+.topline.gap:before{content:none}
+.picture{aspect-ratio:22/13;overflow:hidden;background:#19272e}
+.picture img{max-width:none;display:block;width:200%;height:auto;user-select:none;pointer-events:none}
+#levels{position:relative;font:600 14px/1 Consolas,monospace;overflow:hidden}
+#levels>span{position:absolute;inset-inline:0;display:flex;gap:6px;align-items:center;transform:translateY(-50%);justify-content:center;color:#d6ece8}
+#levels>span:before,#levels>span:after{content:"";flex:1;height:1px;background:#90acae}
+.scrub,.transport,.transport button{display:flex;gap:5px;align-items:center}
+.scrub{padding-top:12px;gap:18px}
+.transport button{color:#eaf7f4;border:1px solid #46626b;border-radius:6px;justify-content:center;padding:8px;min-width:42px}
+.transport button:not(:disabled):hover{background:#42646f}
+.transport #play{color:#132d35;background:var(--sim);border-color:var(--sim);padding-inline:12px 15px}
+.transport #play:hover{background:#c0f2e7}
+.transport svg{width:18px;height:18px;stroke:currentColor;stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#play svg{fill:currentColor}
+.scrub input{flex:1;accent-color:var(--sim);min-width:48px;min-height:36px;cursor:pointer}
+.scrub output{color:#e7f4f3;white-space:nowrap;display:block;font-size:15px;font-weight:600}
+#clock{font-family:Consolas,ui-monospace,monospace;color:var(--sim);font-size:18px}
+.desk figcaption{font-size:13px;color:#bdd2d5;margin:9px 0 0;border-top:1px solid #345059;padding-top:9px}
+.captionRow{margin:12px 0 23px}
+.captionRow p{font-weight:400;max-width:90ch}
+.charts,.methods{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.plot{--ref:#944800;--sim:#056957}
+.plot h2{font-size:24px;margin:0;padding-top:20px}
+.plot h2 span{font-size:15px;color:var(--muted);font-weight:500;letter-spacing:0}
+.vel{font-size:14px;margin:11px 0 0;justify-content:flex-start;column-gap:22px;color:var(--sim)}
+.vel .ref{color:var(--ref)}
+.vel span{display:flex;align-items:center}
+.vel strong{margin-left:6px;color:var(--night);font-size:17px}
+.graph{min-height:118px}
+.graph svg{width:100%;overflow:visible;display:block}
+.reading,.chartNote,p.reading{margin:2px 0 12px;font-size:14px;color:var(--muted);max-width:none}
+.chartNote{margin:10px 0 16px;max-width:106ch}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:630;color:var(--sea)}
+table caption{color:var(--muted);text-align:left;font-weight:550;padding:10px 13px}
+#rawBody tr[aria-current=true] td{background:#d7f1e8;font-weight:600}
+article p{max-width:86ch}
+.methods h3{margin-top:6px;font-size:20px}
+.links{justify-content:flex-start;gap:10px 24px;margin-bottom:18px}
+.links a{font-size:15px;font-weight:600}
+.files{padding-top:18px;border-top:1px solid var(--line);margin-bottom:64px}
+@media(max-width:980px){
+ .lead{padding-top:20px}.top nav{gap:8px 18px}
+ .pair{grid-template-columns:minmax(0,1fr) 50px minmax(0,1fr)}
+ .charts,.methods{gap:18px}
+ .vel{column-gap:10px;row-gap:3px}
+ .vel strong{font-size:15px}
+}
+@media(max-width:760px){
+ .charts,.methods{grid-template-columns:minmax(0,1fr)}
+ .scrub{display:grid;grid-template-columns:auto 1fr auto;gap:6px 11px}
+ .scrub input{grid-area:1/1/2/4;width:100%;margin:0}
+ .scrub output{text-align:right}
+ .desk{padding:0 10px 12px;margin:0 -7px;border-radius:6px}
+ .topline{font-size:14px}
+ .captionRow{gap:8px;margin-bottom:17px}
+ .topline.gap{font-size:10px;letter-spacing:0}.topline.sim{padding-left:3px}
+ .picker{gap:8px}
+ #levels{font-size:12px}
+ .pair{grid-template-columns:minmax(0,1fr) 38px minmax(0,1fr)}
+ #levels>span{gap:3px}
+ .desk figcaption,.timing{font-size:12px}
+ .plot h2{font-size:22px;padding-top:14px}
+}
+@media(max-width:500px){
+ .tabs{width:100%}.tabs button{padding:8px 2px;flex:1 0 auto;font-size:13px}
+ .transport button{padding:5px;min-width:36px;min-height:39px}
+ .transport #play{padding-inline:7px}
+ .topline{font-size:12px}.topline:before{width:14px;margin-right:5px}
+ .scrub{column-gap:5px}
+ .lead p{font-size:15px}
+ .scrub output{font-size:12px}#clock{font-size:14px}
+ .vel{font-size:13px}
+ .vel>span:before{width:14px;margin-right:5px}
+ #levels{font-size:11px}
+ .plot h2 span{font-size:14px}
+}
+@media(max-width:365px){
+ .transport #play span{display:none}
+ .tabs button{font-size:12px}
+ #frameNo{font-size:11px}
+ .scrub{column-gap:3px}
+ #clock{font-size:12px}
+ .transport{gap:3px}
+}
+@media print{button,.scrub input,.picker,.cta{display:none}.desk{print-color-adjust:exact}.plot{break-inside:avoid}}

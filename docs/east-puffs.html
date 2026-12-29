@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Step through two short-lived puffs on the east wall of the South Tower. Compare three camera views with the same moving 3D reconstruction.">
+<title>Two puffs on the east wall · South Tower</title>
+<link rel="icon" href="../assets/mark.svg">
+<link rel="stylesheet" href="studies.css">
+<link rel="stylesheet" href="east-puffs.css?v=073e3a153c">
+<script defer src="east-puffs-data.js?v=e51fff9328"></script>
+<script defer src="east-puffs.js?v=94889b5a7a"></script>
+</head>
+<body>
+<header><div class="top">
+ <a class="back" href="../index.html"><img src="../assets/mark.svg" width="34" height="34" alt="">Twin Towers <span>3D replay</span></a>
+ <nav aria-label="Studies"><a href="guide.html">Field guide</a><a href="motion.html">Tracks</a><a href="#rolls">Larger clouds</a><a href="#method">Method &amp; data</a></nav>
+</div></header>
+<main>
+ <div class="lead">
+  <div><small>South Tower &nbsp; / &nbsp; Northeast corner</small>
+   <h1>Two puffs on the east wall</h1>
+   <p>The upper puff appears first. Watch the lower one catch up as both move left across the ribs.</p>
+  </div>
+  <a class="cta replay" href="../index.html#clip=U003&amp;view=match&amp;t=35944.221883">Open this frame in Replay &nbsp; ↗</a>
+ </div>
+ <noscript><p>Enable JavaScript to step through the frames. You can also <a href="../data/east-puffs.csv">read the measurements</a>.</p></noscript>
+ <section id="study" aria-label="Frame comparison" hidden>
+  <div class="picker">
+   <div class="tabs" role="group" aria-label="Camera">
+    <button data-camera="U003" aria-pressed="true">Ben Riesman</button>
+    <button data-camera="L430" aria-pressed="false">Onno de Jong</button>
+    <button data-camera="R5214" aria-pressed="false">WNBC</button>
+   </div>
+   <span class="timing" id="source"></span>
+  </div>
+  <figure class="desk">
+   <div class="pair">
+    <div class="topline ref">Recording</div><div class="topline gap">Floor</div><div class="topline sim">3D estimate</div>
+    <div class="picture"><img alt="Stabilized crop of the recorded east wall" id="leftView" width="704" height="208"></div>
+    <div id="levels" aria-label="Approximate floor lines"><span>72</span><span>71</span><span>70</span><span>69</span></div>
+    <div class="picture"><img alt="Matched crop of the simulated east wall" id="rightView" width="704" height="208"></div>
+   </div>
+   <div class="scrub">
+    <div class="transport">
+     <button id="prev" title="Previous frame" aria-label="Previous frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14m13-1L8 12l10-6Z"/></svg></button>
+     <button id="play" aria-label="Play at one eighth speed" title="Play at one eighth speed" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l13-8Z"/></svg><span>⅛×</span></button>
+     <button id="next" title="Next frame" aria-label="Next frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14M6 18l10-6L6 6Z"/></svg></button>
+    </div>
+    <input id="frame" type="range" min="0" max="18" value="7" aria-label="Recording frame">
+    <output for="frame" id="frameNo">Frame 60,877</output>
+    <output for="frame" id="clock">+5.222 s</output>
+   </div>
+   <figcaption>Both crops follow the same point on the wall. The numbers mark estimated slab heights there. Time runs from the model’s collapse onset.</figcaption>
+  </figure>
+  <div class="captionRow"><p id="viewNote"></p><a id="linkFrame" href="#U003-60877">Link to this frame</a></div>
+  <div class="charts">
+   <section class="plot" id="upper">
+    <h2>Upper puff <span>Floors 70–71</span></h2>
+    <p class="vel"><span class="ref">Recording <strong></strong></span><span class="sim">3D estimate <strong></strong></span></p>
+    <div class="graph"></div><p class="reading"></p>
+   </section>
+   <section class="plot" id="lower">
+    <h2>Lower puff <span>Floors 69–70</span></h2>
+    <p class="vel"><span class="ref">Recording <strong></strong></span><span class="sim">3D estimate <strong></strong></span></p>
+    <div class="graph"></div><p class="reading"></p>
+   </section>
+  </div>
+  <p class="chartNote">Each line starts at the first measurable edge in its own sequence. The charts show horizontal travel in the camera view. Speeds summarize the visible interval. They describe a changing outline. The air and debris inside it can move at other speeds.</p>
+  <details id="raw"><summary>Read the numbers for this camera</summary>
+   <div class="scroll"><table><caption>Left edge relative to a common wall reference, in metres</caption>
+    <thead><tr><th scope="col">Frame</th><th scope="col">Time</th><th scope="col">Upper, recorded</th><th scope="col">Upper, 3D</th><th scope="col">Lower, recorded</th><th scope="col">Lower, 3D</th></tr></thead><tbody id="rawBody"></tbody>
+   </table></div>
+  </details>
+ </section>
+ <article>
+  <h2 id="rolls">Above the two puffs</h2>
+  <p>In the wider cloud, a high arch rolls over the tilting wall. Smaller curls pass beneath it and the outside edge spreads. Follow a shape back to the first frame where its outline could be traced.</p>
+  <div class="links">
+   <a href="../index.html#clip=U003&amp;view=match&amp;t=35942.920583&amp;rate=0.125">Early folds · frame 60,799 ↗</a>
+   <a href="../index.html#clip=U003&amp;view=match&amp;t=35944.221883&amp;rate=0.125">Upper arch · frame 60,877 ↗</a>
+  </div>
+  <details><summary>Explore 15 larger clouds in Replay</summary>
+   <p>The floor column gives the height of the first visible outline. The cloud may already have moved away from its source. The speed follows the estimated centre of the shape along the image plane, which can move differently from its leading edge.</p>
+   <div class="scroll"><table><caption>Riesman close-up &nbsp;·&nbsp; Estimated outline tracks</caption><thead><tr><th scope="col">Track</th><th scope="col">First visible shape</th><th scope="col">Time from onset</th><th scope="col">Floor height</th><th scope="col">Mean speed</th></tr></thead><tbody id="rollRows"></tbody></table></div>
+  </details>
+  <h2 id="method">How the estimates were made</h2>
+  <div class="methods">
+   <div><h3>Position and timing</h3>
+    <p>The wall and the spacing between slabs give the scale. The model places the upper puff near 263 m and the lower near 259 m in site coordinates. The camera looks up at an angle. Dust hides part of each opening, so the exact window and floor remain uncertain.</p>
+    <p>The first clear edges in the close-up are six frames apart, about 0.10 s. The 59.94 fps transfer includes repeated or blended pictures. Measuring the same view at 29.97 fps gives about 13 and 24 m/s over 10 and 7 frames. This checks the transfer using the same camera.</p>
+   </div>
+   <div><h3>Movement and uncertainty</h3>
+    <p>Each sample tracks the bright side of a puff against the earlier wall. A second render with the puffs disabled isolates their contribution in the model. The speed is the median of the slopes between pairs of samples. Expansion, shifting light and obstruction can all move the measured edge.</p>
+    <p>Riesman and de Jong constrain the two paths. The WNBC view checks them from another direction. The wider shots resolve about two pixels per metre here. Small timing offsets and changes in the outline can shift the result. No camera proves an exact depth, composition or cause.</p>
+   </div>
+  </div>
+  <p class="chartNote">In the data, tick 0 is 09:58:59 on the model clock. One tick is 1001/60000 of a second. Horizontal offsets are positive to the left of the fixed reference. The top and bottom columns use image height increasing downwards. A missing measurement means that the edge could not be separated reliably.</p>
+  <div class="links files">
+   <a href="../data/east-puffs.csv" download>Two puffs · CSV ↓</a>
+   <a href="../data/east-puffs-original-rate.csv" download>29.97 fps check · CSV ↓</a>
+   <a href="../data/east-rolls.csv" download>15 outline tracks · CSV ↓</a>
+   <a href="../data/source-map.csv" download>Camera timing · CSV ↓</a>
+  </div>
+ </article>
+</main>
+</body></html>

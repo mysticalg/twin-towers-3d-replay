@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14262d">
+<link rel="icon" href="../assets/mark.svg">
+<title>South Tower · The outer frame</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:dark;--bg:#122229;--fg:#f5f1e9;--sub:#b3c8ce;--mint:#9ee6d6;--line:#35505a;--amber:#ffce87}
+body{background:var(--bg);color:var(--fg);margin:0;font:17px/1.56 "Segoe UI",system-ui,sans-serif}
+main{max-width:1520px;margin:auto;width:92%;padding-bottom:54px}header,.bar,.ctr,.pick,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.bar,.ctr{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:20px 0 15px;font-weight:650;color:var(--sub);font-size:15px}
+header img{width:33px;vertical-align:middle;margin-right:10px}
+a{color:var(--mint);text-underline-offset:4px}a:hover{color:var(--fg)}
+h1,h2{font:normal clamp(32px,3.8vw,56px)/1.18 Georgia,serif;margin:22px 0 10px}
+h2{font-size:29px;margin-top:0}p{max-width:76ch;margin:5px 0 16px}p,.muted{color:var(--sub)}
+button,.button{font:600 16px/1.32 "Segoe UI",system-ui,sans-serif;border:1px solid var(--line);border-radius:7px;text-decoration:none;cursor:pointer;color:var(--fg);background:#203a44;padding:9px 14px}
+button:hover,.button:hover{border-color:var(--mint);background:#2a4956}
+button[aria-pressed=true],.button.main{background:var(--mint);color:#14262d;border-color:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+.bar{margin:18px 0 13px}figure{margin:0;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stage{background:#09171d;position:relative;overflow:hidden;aspect-ratio:4/3}
+.media,video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.media{background-size:200% 500%;background-position:var(--pos) var(--row);background-image:url('south-frame.webp?v=27f2f7e697')}
+figcaption{padding:11px 14px;font-size:16px;font-weight:600;background:#203641;border-top:3px solid var(--mint);color:var(--mint)}
+figure:first-child figcaption{color:var(--amber);border-color:var(--amber)}
+#videoStatus{position:absolute;inset:0;display:grid;place-items:center;padding:12px;background:#09171d}
+code,output,time{font:600 17px/1.4 Consolas,monospace;color:var(--mint);font-variant-numeric:tabular-nums}
+.ctr{padding:14px 0}.pick,.buttons{gap:7px}.pick button{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}
+.detail{font-size:19px;min-height:3.4em;max-width:78ch;color:var(--fg)}
+.copy{display:grid;grid-template-columns:1fr 1fr;gap:5%;border-top:1px solid var(--line);padding-top:24px}
+.note{font-size:15px;color:var(--sub);margin-top:17px}strong{color:var(--fg)}
+@media(max-width:860px){main{width:94%}.grid,.copy{grid-template-columns:1fr}.copy{gap:14px}figcaption{padding:5px 10px;font-size:15px}h1{margin:13px 0 5px}h2{font-size:24px}.detail{font-size:17px}.bar{margin:10px 0}.bar button,.pick button{padding:8px;font-size:14px}body{font-size:16px}.ctr{gap:9px}.pick{gap:4px}header{padding-top:10px}}
+</style></head>
+<body><main>
+<header><div><img alt="" src="../assets/mark.svg">Twin Towers · South Tower</div><a href="../index.html#clip=U004&amp;view=match&amp;t=35942.16983&amp;bend=1">Open the bend in Replay ↗</a></header>
+<h1>Where the outer wall turns</h1>
+<p>Watch the lower edge of the tilting section. The revised model carries the bend through the corner and the edges of the adjoining floors. Dust is hidden in the model views.</p>
+<div class="bar"><div class="buttons" role="group" aria-label="First view"><button id="old" aria-pressed="true">Earlier model</button><button id="film" aria-pressed="false">Wall Street recording</button></div>
+<output id="readout" aria-live="polite">U004 · f 34511 · +3.17 s</output></div>
+<div class="grid" id="plates" style="--row:50%">
+<figure><figcaption id="leftName">Earlier 3D · rigid upper section</figcaption><div class="stage"><div id="oldImage" role="img" class="media" style="--pos:0%" aria-label="Original 3D view with a single rigid transform above the opening."></div>
+<video aria-label="Wall Street recording paused at the chosen source frame" id="source" preload="none" muted playsinline hidden></video><div id="videoStatus" hidden></div></div></figure>
+<figure><figcaption>Revised 3D · estimated fold</figcaption><div class="stage"><div class="media" style="--pos:100%" role="img" aria-label="Revised view, from the same camera, showing the return along the east wall."></div></div></figure>
+</div>
+<div class="ctr"><div class="pick" role="group" aria-label="Time from onset" id="pick"></div><a class="button main" id="matched" href="../index.html#clip=U004&amp;view=match&amp;t=35942.16983&amp;bend=1">Inspect at this time ↗</a></div>
+<p id="explain" class="detail" aria-live="polite"></p>
+<div class="copy">
+<section><h2>Finding the moment</h2>
+<p>We used the dark diagonal edge at the bottom of the photograph to align a copy of the engineering illustration dated 23 October 2002 with 78 decoded frames of the Wall Street recording. The cloud patterns to either side and the light below the roof gave the closest match at <strong>frame 34511</strong>.</p>
+<p>Frames 34510 and 34512 look similar. The clock here follows the recording at 30000/1001 frames per second, with frame 34416 set to zero. Allow about ±0.94 seconds when comparing it to other clocks.</p>
+<p class="note"><a href="../data/south-frame-match.csv">Download the frame comparisons</a>. The scores compare local contrast. They give no measure of structural accuracy.</p></section>
+<section><h2>What the camera can show</h2>
+<p>The roof follows its existing filmed motion. In the revised model, the lower part of the east wall shortens more than the opposite side. The edges of the floors and the exterior panels stay together through the first bend.</p>
+<p>The red frame in the illustration is an engineering interpretation. Smoke obscures the connections in the recording. The exact curvature, floor by floor timing and paths after separation remain uncertain.</p>
+<div class="buttons"><a id="south" class="button" href="../index.html">From the south ↗</a><a id="east" class="button" href="../index.html">From the east ↗</a><a id="above" class="button" href="../index.html">From above ↗</a></div>
+<p class="note">Related project background from <a href="https://fidic.org/node/1142">FIDIC</a> and <a href="https://www.thorntontomasetti.com/project/world-trade-center-forensic-investigation">Thornton Tomasetti</a>.</p></section>
+</div>
+
+<div class="copy" id="knee" style="margin-top:22px">
+<section><h2>The upper southeast edge</h2>
+<p>Follow the narrow ribs from the roof down the east face. At about 3.9 seconds in this estimate, their slope changes near floors 106–107 and then changes back. This higher bend is separate from the fold by the opening.</p>
+<p>We used a second photograph to estimate this small bend. The two views here show the model with identical cameras and the dust hidden. The exact moment, the depth of the bend and the movement behind the smoke remain uncertain.</p>
+<div class="buttons"><a class="button" href="../index.html#t=35942.887626&amp;view=custom&amp;camera=106.12,-134.00,362.44,52,-32,118,16&amp;layers=clouds~0,trails~0,smoke~0,rollingDust~0,siteSmoke~0,puffs~0,fires~0,flash~0">Inspect the edge ↗</a><a class="button" href="../index.html#t=35942.887626&amp;view=custom&amp;camera=106.12,-134.00,362.44,112,0,108,17&amp;layers=clouds~0,trails~0,smoke~0,rollingDust~0,siteSmoke~0,puffs~0,fires~0,flash~0">Look along the wall ↗</a></div></section>
+<figure><figcaption>Rigid wall at left · Revised geometry at right</figcaption><img alt="Parallel outer ribs in the two model renders, with a change of slope partway down the revised edge." src="upper-return.webp?v=5bfae9cb1a" style="display:block;width:100%;height:auto" width="1200" height="724">
+<p class="note">Across ten overlapping strips of six ribs, the root mean square difference in horizontal position fell from 1.03 to 0.45 pixels after aligning each strip with a constant shift. This measures the shape in the photograph used for the fit. Other viewpoints are estimates.</p></figure>
+</div>
+<div class="copy" id="upper-point" style="margin-top:26px">
+<section><h2>A brief point of light</h2>
+<p>About 2.34 seconds into the model, a small bright point appears close to the northeast edge. The estimated position is near floor 94 on the descending upper section. The image alone cannot identify its source or establish exactly how far it is from the wall.</p>
+<p>A pale patch below it is already visible before peak brightness. The model gives the patch and the point separate timing. The earlier, much fainter change is optional.</p>
+<div class="buttons"><a class="button main" href="../index.html#t=35941.335667&amp;view=custom&amp;camera=93.89,-68.61,344.49,38,-8,66,14&amp;layers=flash~1,puffs~1">Open at peak ↗</a>
+<a class="button" href="../index.html#t=35940.668333&amp;view=custom&amp;camera=94.72,-71.10,350.52,38,-8,66,14&amp;layers=flash~1,faint~1,puffs~1">Fainter point ↗</a></div></section>
+<section><h2>Checking the recordings</h2>
+<p>Advance one frame either side of each listed position. Some recordings show the brightest part on just one field. Frame numbers count from zero and can differ between copies.</p>
+<ul><li>WNBC · Dub 1, clip 13 · frame 1782</li><li>CBS · Net Dub 5, clip 19 · frame 1206</li><li>Onno de Jong · clip 6 · frame 6834</li><li>Cindy Weil · clip 16 · frames 6222–6223</li><li>WNBC · Dub 3, clip 5 · frame 687</li><li>Tim Main and Mike Ballou · clip 10 · frame 5787</li></ul>
+<p>The sixth camera is a check on the position estimated from the first five. In Main and Ballou’s frame 5787, the point is within two pixels of that estimate at 720 × 480. There is another spot farther right in frame 5798. Its depth is uncertain.</p>
+<p class="note">The model uses one peak for these views. A repeated broadcast or an edited copy does not provide another camera angle.</p></section>
+</div>
+<noscript>Enable JavaScript to switch times or use the link above to open the matched view.</noscript>
+</main>
+<script>
+const $=id=>document.getElementById(id),video=$('source');
+const cues=[[45,'The roof has started to tilt. The wall immediately above the opening still meets the lower façade.'],[75,'The east side comes down faster. Look just above the opening, where the lower wall turns back toward the tilting section.'],[95,'The closest match to the October illustration. Look at the dark opening and follow its upper edge right, around the sunlit corner.'],[111,'The lower rows on the east face fold closer together. The upper floors still share the same roof motion in both models.'],[124,'Pieces start to separate in the model. The recording gives little information about the path of any one panel.']];
+let index=2,film=false,failed=false;
+function cue(){
+ if(!film||failed||video.readyState<1)return;
+ video.currentTime=(146+cues[index][0]+.365)*1001/30000
+}
+function render(i){
+ index=i;
+ const [n,note]=cues[i],dt=n*1001/30000,t=(35939+dt).toFixed(6);
+ $('readout').textContent='U004 · f '+(34416+n)+' · +'+dt.toFixed(2)+' s';
+ $('plates').style.setProperty('--row',i*25+'%');
+ $('explain').textContent=note;
+ [...$('pick').children].forEach((btn,j)=>btn.setAttribute('aria-pressed',String(i===j)));
+ $('old').setAttribute('aria-pressed',String(!film));$('film').setAttribute('aria-pressed',String(film));
+ $('oldImage').hidden=film;video.hidden=!film;$('videoStatus').hidden=!film;
+ $('leftName').textContent=film?'Wall Street · recording':'Earlier 3D · rigid upper section';
+ if(film){
+  $('videoStatus').textContent=failed?'Recording unavailable. Select Earlier model.':'Opening frame…';
+  if(!video.src){video.preload='auto';video.src='../footage/U004.mp4';video.load()}
+  else cue()
+ }
+ const dest='../index.html#t='+t, clear='&layers=clouds~0,trails~0,smoke~0,rollingDust~0,siteSmoke~0,puffs~0,fires~0,flash~0';
+ $('matched').href=dest+'&clip=U004&view=match'+(i===2?'&bend=1':clear);
+ for(let [id,az,el,size] of [['south',179,1,100],['east',89,1,96],['above',139,31,115]]){
+  $(id).href=dest+'&view=custom&camera=66.77,-103.88,309,'+az+','+el+','+size+',19'+clear
+ }
+}
+for(const [i,[n]] of cues.entries()){
+ const btn=document.createElement('button');btn.textContent='+'+(n*1001/30000).toFixed(2)+' s';btn.onclick=()=>render(i);$('pick').append(btn)
+}
+video.onloadedmetadata=cue;
+video.onseeked=video.onloadeddata=()=>{
+ if(!film||video.seeking)return;
+ if(Math.floor(video.currentTime*30000/1001)!==146+cues[index][0]){cue();return}
+ $('videoStatus').hidden=true
+};
+video.onerror=()=>{failed=true;$('videoStatus').textContent='Recording unavailable. Select Earlier model.'};
+$('old').onclick=()=>{film=false;render(index)};
+$('film').onclick=()=>{film=true;render(index)};
+render(2)
+</script></body></html>

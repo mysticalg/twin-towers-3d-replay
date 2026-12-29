@@ -115,6 +115,9 @@ main{flex:1;display:flex;min-width:0;min-height:0;isolation:isolate;position:rel
 #clipPosition{font:12.5px var(--mono);color:#f1f3ed}
 #sourceSlider{margin:2px 0;width:100%;height:18px;accent-color:var(--aqua);cursor:pointer}
 #alignLabel{color:#b7c9cb}
+#wallPuffs{color:#a5e9d7;font-weight:600;white-space:nowrap;padding:7px 5px;text-underline-offset:3px}
+#wallPuffs:hover,#wallPuffs:focus-visible{color:#ffda96}
+@media(max-width:1040px){#alignRow:has(#wallPuffs:not([hidden])){flex-wrap:wrap}}
 #sourceBar button.active{color:var(--aqua);background:#2b514f}
 #deck{flex:none;color:#eaf0ed;background:linear-gradient(#152a32,#102128);box-shadow:0 -1px #10232b22;position:relative;z-index:6;padding:14px 27px 13px}
 #deck button:hover{background:#354d54}
@@ -366,3 +369,83 @@ main{flex:1;display:flex;min-width:0;min-height:0;isolation:isolate;position:rel
 
 
 
+
+#wallBend{color:var(--mint,#90e7d2);background:#29474d;padding:6px 10px;font-weight:650;white-space:nowrap}
+#wallBend[aria-pressed=true]{background:#8de1cd;color:#132c32}
+#alignRow:has(#wallBend:not([hidden])){flex-wrap:wrap;row-gap:4px}
+@media(max-width:760px){#alignRow:has(#wallBend:not([hidden])) #alignLabel{font-size:10px}}
+
+/* Air traffic inspector. The time control remains available while following. */
+#operations #showFlights{display:inline-flex;color:#a1eddb;align-items:center;gap:4px}
+#operations #showFlights svg{width:17px;height:15px}
+#operations:has(#showFlights){flex-wrap:wrap;row-gap:4px}
+#world.airInspect #clockBlock{padding-bottom:10px}
+#world.airInspect #clockBlock>:not(#timeButton){display:none!important}
+#world.airClip #timeButton{opacity:.7}
+#world.airClip #clockBlock:after{content:'Clip playback · day clock held';font-weight:600;font-size:11px;color:#ffda9b;display:block}
+#airPanel{position:absolute;z-index:11;left:22px;top:93px;width:min(332px,calc(100% - 88px));max-height:calc(100% - 109px);background:#132a33f5;color:#f5f9f9;border:1px solid #486269;box-shadow:0 7px 28px #07192426;backdrop-filter:blur(14px);border-radius:13px;padding:9px 13px 12px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#69828b transparent;font-size:13px;line-height:1.36;pointer-events:auto}
+#airPanel[hidden],#airPanel [hidden],#airPanel.airSmall :is(#airControl,footer){display:none}
+#world.airClip #airPanel{top:111px;max-height:calc(100% - 127px)}
+#airPanel button,#airPanel select{color:inherit;background:transparent;cursor:pointer;font:inherit;font-weight:600;line-height:1.25;border:0;border-radius:6px;min-height:31px;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;padding:4px 8px}
+#airPanel :is(button,select,a):focus-visible{outline:2px solid #ffdc95;outline-offset:2px}
+#airPanel button:hover{background:#3d5861;color:#fff}
+#airPanel .airHeader,#airPanel footer,#airIdentity,#airReadout,#airSelectRow,#airSeat,#airGroups,#airPanel .airRuler{display:flex;gap:5px;justify-content:space-between;align-items:center}
+#airPanel #airFold{justify-content:flex-start;flex:1;text-align:left;padding:3px 2px;gap:9px}
+#airPanel #airFold b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+#airPanel #airFold svg{width:24px;height:22px;flex-shrink:0;color:#a7eedb}
+#airFoldIcon,#airPanel #airClose{font-size:20px;color:#b7ccd0;font-weight:400;line-height:1}
+#airFoldIcon{margin-left:auto;padding:0 5px}
+#airGroups{margin:8px 0 10px;background:#0e2027;gap:2px;border-radius:7px;padding:3px}
+#airPanel #airGroups button{min-height:30px;flex:1 1 auto;padding:4px 6px;font-size:12px}
+#airGroups button[aria-pressed=true],#airSeat button[aria-pressed=true]{background:#365f60;color:#a8f7df}
+#airSelectRow{gap:4px}
+#airSelectRow button,#airPanel #airCue{background:#304a53;height:35px}
+#airSelectRow button{font-size:23px;font-weight:400;line-height:1;width:28px;flex-shrink:0}
+#airPanel #airCue{display:block;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:5px;text-align:left;color-scheme:dark;font-size:12px;letter-spacing:-.02em}
+#airIdentity{flex-wrap:wrap;margin:13px 0 6px;align-items:baseline}
+#airLabel{color:white;font-size:14px}
+#airBasis{color:#ffda99;font-size:11.5px;font-weight:600}
+#airNote{font-size:12.5px;color:#c7dadd;margin:4px 0 0;line-height:1.45}
+#airCaution:not(:empty){font-size:12px;color:#ffda99;margin-top:6px}
+#airSeat{padding:11px 0 9px}
+#airSeat button{flex:1;padding:5px 2px;background:#29454d;font-size:12px}
+#airReadout{gap:8px}
+#airState{font-size:12.5px;font-variant-numeric:tabular-nums;color:#a7eddb;font-weight:600}
+#airReadout #airGo{flex-shrink:0;padding:5px 16px;background:#94e7cd;color:#102e33;min-width:76px}
+#airReadout #airGo:hover{background:#d1f7ec}
+#airSlider{accent-color:#a5eed7;cursor:pointer;width:100%;margin:6px 0 1px;display:block;height:18px}
+#airPanel .airRuler{font-variant-numeric:tabular-nums;color:#b3c9d0;font-size:11px}
+#airPanel footer{margin:10px 0 0;border-top:1px solid #405962;padding-top:8px;color:#b0c6cb;font-size:11.5px}
+#airPanel footer a{color:#a5e9d7;font-weight:650;text-decoration:none}
+#airPanel footer a:hover{text-decoration:underline}
+#world.airInspect :is(#compass,#orbitHint,#signalLink,#personLayerHint,#spanTools){opacity:0;pointer-events:none}
+#airPanel.airSmall{width:min(294px,calc(100% - 65px));padding-top:6px}
+@media(max-height:720px),(max-width:1080px){
+ #world #airPanel,#world.airClip #airPanel{left:12px;top:85px;max-height:calc(100% - 98px);padding:7px 11px 9px;width:min(298px,calc(100% - 64px))}
+ #world.airClip #airPanel{top:102px;max-height:calc(100% - 115px)}
+ #airPanel #airGroups button{font-size:11px;padding:3px 4px}
+ #airPanel #airCue{font-size:11px}
+ #airLabel{font-size:13px}
+ #airPanel #airFold b{font-size:14px}
+ #airIdentity,#airGroups{margin:7px 0 5px}
+ #airSeat{padding:8px 0}
+ #airNote{font-size:12px}
+ #airPanel footer{margin-top:6px;padding-top:6px}
+}
+@media(max-width:760px),(max-height:476px){
+ #world #airPanel,#world.airClip #airPanel{left:9px;bottom:10px;top:auto;width:min(308px,calc(100% - 68px));max-height:calc(100% - 83px);padding:6px 10px 8px}
+ #world #airPanel.airSmall{max-width:249px}
+ #world.airInspect #brand3{display:none}
+ #airPanel #airGroups{gap:1px}
+ #airPanel #airGroups button{font-size:11px;padding:3px}
+ #airPanel #airSeat{gap:3px}
+ #airPanel #airSeat button{font-size:11.5px}
+ #airPanel #airState{font-size:11px}
+ #world.airClip #clockBlock:after{content:'Clip time'}
+ #airPanel #airCue{font-size:11.5px}
+}
+@media(max-width:390px){
+ #world #airPanel,#world.airClip #airPanel{width:min(296px,calc(100% - 46px))}
+ #airPanel #airGroups button{font-size:10.5px;padding:3px 1px}
+ #airPanel footer{font-size:10.5px}
+}

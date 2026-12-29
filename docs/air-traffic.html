@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Air traffic · Twin Towers</title>
+<link rel="stylesheet" href="air-traffic.css?v=9e8e24da07">
+</head>
+<body>
+<header><a class="home" href="../index.html"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 28h28M5 28V9h9v19M18 28V5h9v23M9 12v16m13-20v20m0-23V1"/></svg>Twin Towers</a><span>11 September 2001</span><a href="../index.html#air=rescue&amp;cue=1" class="primary">Open Replay ↗</a></header>
+<main>
+<div class="strip">Replay &nbsp; / &nbsp; Flight observations</div>
+<h1>Helicopters over Lower Manhattan</h1>
+<p class="intro">Follow a police crew, look back from a television camera or trace a small moving shape in the Hoboken recording. The model draws 25 flight segments. Several describe the same crew at different times.</p>
+<section id="navigator" aria-label="Flight navigator">
+<div class="view">
+<div class="maphead"><strong id="plotName">Plan view</strong><span>Estimated path</span></div>
+<svg id="plot" role="img" viewBox="0 0 560 375" aria-label="Estimated path around the towers"></svg>
+<div class="mapfoot"><span class="key"><i></i> Selected point</span><span id="legend">Tower grid</span></div>
+</div>
+<div class="browse">
+<label for="event">Observation</label>
+<div class="row"><button id="prev" aria-label="Previous observation">‹</button><select id="event"></select><button id="next" aria-label="Next observation">›</button></div>
+<div class="row who"><span id="kind"></span><span id="series"></span></div>
+<h2 id="name"></h2><p id="why"></p>
+<div id="basis"></div>
+<div class="time"><output id="stamp"></output><span id="unit">New York time</span></div>
+<input id="scrub" type="range" min="0" max="100" step=".01" value="0" aria-label="Inspect the selected path">
+<div class="row times"><span id="start"></span><span id="end"></span></div>
+<div class="row links"><a id="follow" class="primary" href="../index.html">Follow in 3D ↗</a><a id="aboard" href="../index.html">View from aboard ↗</a></div>
+</div>
+</section>
+<section class="brief">
+<h2>How to read the flights</h2>
+<p>In Replay, choose <b>Air traffic</b> under the clock or in the camera menu. Select a moment and press <b>Play</b>. Drag to orbit during <b>Follow</b>. <b>Aboard</b> looks toward the site from the estimated position. <b>River</b> follows the Hoboken sight line. Turn off <b>Helicopters</b> under Layers to hide all aircraft in this study.</p>
+<p>Accounts and photographs establish broad places and activities. A camera direction often constrains the side of the towers more closely than the airframe’s distance. The flight curves, distances, speeds, bank angles and markings are illustrative. Breaks between observations are intentional. Simultaneous recordings may show the same aircraft, so adding the paths together would overstate what is known about the number of helicopters.</p>
+</section>
+<section id="hoboken" class="brief">
+<div class="strip">Hoboken waterfront &nbsp; / &nbsp; 7 passes</div>
+<h2>Where the silhouettes appear</h2>
+<p>The image plots use the <i>911 Eyewitness South Tower</i> edit. Positions are registered to a 640 × 480 view at frame 6551, with the camera’s pan and zoom removed. A second copy of the same sequence adds no independent angle. Select a pass to see how it crosses the upper part of the frame. White marks the start and gold marks the end.</p>
+<div id="plates"></div>
+<p>Across 708 samples, a small local dark shape could be picked in 362. For the rest, an offset from a nearby editorial pointer helped interpolate the track. The pointer itself is never rendered. The median difference between the model projection and those 362 candidates is 0.83 pixels. The 90th percentile is 3.57 pixels. These are fits to the same images used to build the paths. They do not establish identity, depth or absolute speed.</p>
+<p>The first four passes use the timing of the synchronized excerpt. For passes five through seven, the recording time is unknown. Play them on their own clip clocks. The main clock stays where you left it, and the noon model provides a fixed background. <a href="../data/hoboken-sightings.csv" download>Download image coordinates and residuals (CSV)</a></p>
+</section>
+<section id="sources" class="brief">
+<div class="strip">Sources &nbsp; / &nbsp; Timing</div><h2>What each source tells us</h2>
+<dl>
+<dt id="police">Police aviation</dt><dd><a href="https://www.9-11commission.gov/report/911Report_Ch9.htm">The 9/11 Commission Report, chapter 9</a>, gives dispatch times, roof assessments and reports from the air. In <a href="https://www.aopa.org/news-and-media/all-news/2002/september/pilot/a-year-to-remember">A Year to Remember</a>, crews describe the rescue helicopters, the JetRanger and a return after refuelling. The dispatch and takeoff accounts differ in detail. We place the JetRanger after the second impact, following its crew’s account. <a href="https://www.cbsnews.com/news/the-nypd-pilot-behind-the-new-9-11-photos/">Greg Semendinger’s account and photographs</a> give another view from the police flights.</dd>
+<dt id="broadcast">Radio and television</dt><dd>Tom Kaminski describes the <a href="https://the911legacy.org/legacy-stories/above-the-city-tom-kaminskys-eyewitness-account-from-the-skies-on-9-11/">WCBS Newsradio 880 flight</a> toward the Battery and the turn north. <a href="https://bjtonline.com/business-jet-news/ny-helicopter-traffic-reporter-was-911s-first-word">His earlier interview</a> gives an approximate altitude. John Del Giorno recalls <a href="https://abc7ny.com/post/john-del-diorno-newscopter-newscopter7-helicopter/11006318/">the NewsCopter 7 view</a>. A radio traffic flight and a television view with the same station initials are separate observations.</dd>
+<dt id="broadcast-film">Camera directions</dt><dd>Fitted views include ABC Dub 1, shot 26, WCBS Dub 4, shot 17, and North Tower angles 002, 036 and 179. WPIX Dub 4, shot 10, WNYW Dub 5, shot 13, WNBC Dub 6, shot 22, and WABC’s afternoon shot 11 supply broader viewing sectors. The footage does not establish uninterrupted flights between those views.</dd>
+<dt id="afternoon">Afternoon activity</dt><dd>A <a href="https://www.nj.gov/dma/community/civic-engagement/guardlife/issues/V34%20N1.pdf#page=7">New Jersey Guard photograph, page 7</a>, documents a UH-60 survey in the afternoon. It supplies no exact time. Open the Guard observation to try an illustrative route. It stays off the automatic timeline. The WABC recording’s 13:30 label may refer to broadcast time.</dd>
+</dl>
+</section>
+</main>
+<script src="air-traffic.js?v=5cc3edd6ac"></script>
+</body>
+</html>
