@@ -78,3 +78,11 @@
  #listenPanel #listenModes button{padding:6px}
 }
 @media(max-height:540px){#listenPanel{max-height:calc(100dvh - 114px)}}
+#deck #listenInterlude[hidden],#deck #listenPanel:not([hidden])~#listenInterlude{display:none}
+#deck #listenInterlude{box-sizing:border-box;position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);z-index:16;display:flex;align-items:center;justify-content:space-between;gap:13px;padding:11px 13px 11px 15px;max-width:calc(100vw - 20px);width:max-content;min-width:min(370px,calc(100vw - 20px));background:#152932;border:1px solid #59737d;border-radius:12px;box-shadow:0 6px 20px #00151c30;text-align:left;color:#eef5f3;font:600 14px/1.4 "Segoe UI",Arial,sans-serif}
+#listenInterlude b,#listenInterlude span{display:block}
+#listenInterlude b{color:#ffcf88;font-size:12px;margin-bottom:2px}
+#deck #listenSkip{font:600 13px/1.3 "Segoe UI",Arial,sans-serif;padding:8px 10px;border-radius:7px;flex-shrink:0;border:0;color:#b7f3e3;background:#2a4651}
+#deck #listenSkip:is(:hover,:focus-visible){color:#fff;background:#45636b}
+#listenPanel #listenNow{position:sticky;top:-10px;z-index:2;color:#ffcf88;background:#152932;font-size:13px;font-weight:600;padding:7px 0 9px;border-bottom:1px solid #3b5660;margin:0 0 9px}
+@media(max-width:420px){#deck #listenInterlude{bottom:calc(100% + 8px);padding:9px 10px;gap:6px;font-size:13px}#deck #listenSkip{font-size:12px;padding:8px}}

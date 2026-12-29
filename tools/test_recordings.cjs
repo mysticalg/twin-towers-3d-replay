@@ -10,6 +10,21 @@ const info=U.boomIndex,p=U.soundPlan(info),html=read('index.html'),js=read('lib/
 assert.equal(p.cues.length,28);
 assert.equal(new Set(p.cues.map(x=>x.id)).size,28);
 assert.equal(p.windows.length,7);
+// The film splice has no absolute source timestamp, even during playback.
+assert.equal(p.cut,39270);
+assert.equal(p.compareAt(p.cut),null);
+assert.equal(p.compareAt(p.cut+4.9),null);
+assert.equal(p.compareAt(p.cut+10),null);
+assert.equal(p.interlude(p.cut-8),true);
+assert.equal(p.interlude(p.cut+10),false);
+for(const [k,slot,from,d] of [['C',39270.18,1.29,4.68],['M',39275.10,2,4.73]]){
+ const clip=p.compareAt(slot);
+ assert.equal(p.at(slot),null);
+ assert.equal(clip.k,k);assert.equal(clip.wall,null);
+ assert.ok(Math.abs(clip.pos-from)<1e-6);
+ assert.ok(Math.abs(clip.end-slot-d)<1e-6);
+ assert.equal(p.compareAt(clip.end),null);
+}
 assert.equal(p.at(null),null);
 assert.equal(p.at(39004),null);
 assert.equal(p.at(41000),null);
@@ -45,6 +60,7 @@ assert.ok(js.includes('player.sound?.sync()')&&js.includes('player.sound?.arm()'
 const ids=new Map(),events={},sources=[],times={time:0};
 class E{
  constructor(){this.children=[];this.classList={contains(){return false},add(){},remove(){},toggle(){}};this.style={};this.dataset={};this.hidden=false;this.value='76';this.offsetTop=0;this.width=900;this.height=92}
+ focus(){this.focused=true}
  get valueAsNumber(){return +this.value}
  setAttribute(k,v){this[k]=v;if(k==='data-key')this.dataset.key=v}
  addEventListener(name,cb){this['on'+name]=cb}
@@ -54,7 +70,7 @@ class E{
 }
 for(const m of html.matchAll(/id="(listen\w+)"/g)){assert.ok(!ids.has(m[1]));ids.set(m[1],new E())}
 const get=n=>{const out=ids.get(n);assert.ok(out,n);return out};
-get('listenPanel').hidden=true;
+get('listenPanel').hidden=true;get('listenInterlude').hidden=true;get('listenNow').hidden=true;
 runtime.document={getElementById:get,createElement:()=>new E(),hidden:false,addEventListener:(name,cb)=>events[name]=cb};
 runtime.location={hash:''};
 runtime.requestAnimationFrame=()=>1;
@@ -123,6 +139,45 @@ async function test(){
  ctx.decodeAudioData=decoder;
  lens.begin('C','C01');await done();assert.equal(lens.active,'C-listen');
  assert.equal(state.t,hold);get('listenStop').onclick();assert.equal(lens.active,'');
- console.log('28 recording markers, 10 assets, one octave, mute, seeking, late loads, playback rate, source gaps and two independent street clocks passed.');
+ // The full 1x timeline must play both, even if the listener never opens Booms.
+ get('listenModes').children[0].onclick();
+ get('listenClose').onclick();
+ state.t=39262;mock.play();await done();
+ assert.equal(get('listenInterlude').hidden,false);
+ assert.equal(lens.active,'');
+ for(const [t,k,d] of [[39271,'C',3.86],[39276,'M',3.83]]){
+  state.t=t;lens.sync();await done();
+  assert.equal(lens.active,k+'-one');assert.equal(lens.direct,false);
+  assert.equal(get('listenPanel').hidden,true);
+  assert.equal(get('listenInterlude').hidden,false);
+  assert.match(get('listenNow').textContent,/Recording time unknown/);
+  assert.ok(Math.abs(sources.at(-1).args[2]-d)<.00001);
+  const prior=sources.at(-1);mock.pause();assert.equal(prior.node.stopped,true);
+  assert.equal(get('listenInterlude').hidden,true);
+  mock.play();assert.equal(lens.active,k+'-one');
+  state.speed=2;lens.sync();assert.equal(lens.active,'');
+  state.speed=1;lens.sync();assert.equal(lens.active,k+'-one');
+  state.reverse=true;lens.sync();assert.equal(lens.active,'');
+  state.reverse=false;lens.sync();
+  if(k==='C'){state.t=39274.9;lens.sync();assert.equal(lens.active,'')}
+ }
+ get('listenSkip').onclick();assert.equal(lens.active,'');
+ assert.ok(state.playing);assert.equal(get('listenInterlude').hidden,true);
+ state.t=39281;lens.sync();state.t=39271;lens.sync();
+ assert.equal(lens.active,'C-one');
+ get('listenToggle').onclick();
+ assert.equal(get('listenPanel').hidden,false);
+ assert.doesNotMatch(get('listenTime').textContent,/EDT/);
+ assert.equal(get('listenStart').textContent,'Play in Replay');
+ get('listenStart').onclick();assert.equal(state.t,39262);assert.equal(state.playing,true);
+ assert.equal(get('listenStatus').textContent,'Street comparison coming up');
+ state.t=39276;lens.sync();assert.equal(lens.active,'M-one');
+ assert.match(get('listenNow').textContent,/Murray Street/);
+ get('listenStop').onclick();assert.equal(lens.active,'');assert.ok(state.playing);
+ assert.equal(get('listenStatus').textContent,'Comparison skipped');
+ state.t=39281;lens.sync();assert.equal(get('listenNow').hidden,true);
+ lens.begin('M','M01');await done();assert.ok(lens.direct);assert.equal(state.t,39281);
+ assert.equal(state.playing,false);get('listenStop').onclick();assert.equal(lens.active,'');
+ console.log('28 recording markers, 10 assets, one octave, mute, seeking, late loads, playback rate, source gaps and two independent street clocks and the labelled 1x comparison passed.');
 }
 test().catch(e=>{console.error(e);process.exitCode=1});

@@ -16,7 +16,7 @@ Press Play at **1×** to hear the filtered 911 Eyewitness excerpts during the le
 
 The default mix adds a quieter copy one octave higher to make the bass audible on small speakers. **Filtered only** keeps the original pitch. Peak markers follow the source signal and do not establish what produced a sound. Reverse, accelerated and slow playback are silent. The gaps in the WTC 7 recording stay silent.
 
-**Streets** pauses the scene to play each clip independently. Its map marks approximate camera locations. The two clock estimates overlap, but neither camera has a verified event time or a shared time reference.
+[Play the street comparison](https://mysticalg.github.io/twin-towers-3d-replay/#t=39262&rate=1) at **1×**. The placement at 10:54:30 in the model is an editing choice. The two street recordings have no verified event time. **Skip audio** leaves the model running. Under **Booms → Streets**, choose **Play in Replay** to revisit the comparison or either clip to listen with the model paused. The map shows approximate camera locations.
 
 ## Using the study
 
