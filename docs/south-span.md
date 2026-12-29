@@ -48,3 +48,27 @@ At 19:31.570 two of the lines, A and B, fall inside the projected width of the S
 The 3D interpretation separates an upper, forked section from the lower wall. They move independently once the gap opens. The split around level 68, about 6.3 seconds after the start of the collapse, is an animation choice made where the dust obscures the wall. The visible outward motion alone cannot establish a specific fracture line, a bounce or a cause. The trajectories before and after each measured interval, the connection between visible ends, and the later landing positions are estimates. The photographs guide shape and texture. A similar shape in two photographs does not establish that they show the same object.
 
 The dense wakes are built from successive positions along the moving edges. Dust left behind can expand, curl and drift while the front continues downward. Some trails remain visible for about half a minute. Additional broad clouds represent the obscured interior. Their shading, depth, apparent release rate and motion are visual approximations. The recording cannot establish where each particle formed, the composition of a cloud or the physical mechanism of an individual puff. Use the original frames to check what remains visible when layers overlap.
+
+## A lower edge beside the Woolworth crown
+
+In the WNBC view (R5214, source frame 1712 at the start of motion), a low dark
+edge and pale wake are intermittently visible to the right of the pointed roof.
+Compare frames 1964 and 2018, about 8.4 and 10.2 seconds after onset. The
+higher fork is visible at the same time. The reconstruction treats the lower
+edge as an independent ribbed sheet. This interpretation does not establish
+the type of debris, its mass, the composition of the cloud or a landing site.
+
+The camera fit adds one stationary reference at the tip of the Woolworth
+crown. In the 720 by 480 transfer the tip is near (355, 377). Its model
+projection is within 3 pixels there. The RMS error across the available
+coordinates on the two towers is about 1.3 pixels. These errors measure
+registration of stationary references only. The depth, extent and orientation
+of the moving sheet are estimates. Other views are useful checks on
+occlusion but do not identify the piece unambiguously.
+
+Four sites on the moving surface release dust at staggered positions. Each
+parcel initially shares some of the steel's velocity, then slows, expands and
+drifts independently. The plume is rendered in the same volume as the other
+wakes. Rewinding or changing the lens does not change its position. The
+simulated path before visibility and after obscuration, including contact,
+is illustrative.
