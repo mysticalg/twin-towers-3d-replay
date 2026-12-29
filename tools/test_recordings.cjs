@@ -104,6 +104,25 @@ async function test(){
  runtime.location.hash='#hear=C01';events.hashchange();assert.equal(get('listenPanel').hidden,false);assert.equal(state.t,oldTime);
  runtime.location.hash='#hear=N03';events.hashchange();assert.equal(state.t,p.entry(p.find('N03')));
  lens.begin('S','S02');mock.jump(720);lens.sync();await done();assert.equal(state.playing,false);
+ // Switching mix during the first load should preserve the selected lead-in.
+ runtime.document.head={append(script){
+  const key=Object.keys(U.boomIndex).find(k=>Object.values(U.boomIndex[k].assets).some(f=>script.src==='data/'+f));
+  assert.ok(key);script.remove=()=>{};
+  execute(script.src);script.onload()
+ }};
+ lens.begin('S','S04');
+ get('listenModes').children[1].onclick();await done();
+ assert.equal(lens.active,'S-listen');
+ assert.equal(state.t,p.entry(p.find('S04')));
+ mock.pause();assert.equal(lens.active,'');
+ const decoder=ctx.decodeAudioData;
+ ctx.decodeAudioData=async()=>{throw Error('test decoder failure')};
+ const hold=state.t;
+ lens.begin('C','C01');await done();
+ assert.equal(lens.active,'');assert.equal(lens.direct,false);assert.equal(state.t,hold);
+ ctx.decodeAudioData=decoder;
+ lens.begin('C','C01');await done();assert.equal(lens.active,'C-listen');
+ assert.equal(state.t,hold);get('listenStop').onclick();assert.equal(lens.active,'');
  console.log('28 recording markers, 10 assets, one octave, mute, seeking, late loads, playback rate, source gaps and two independent street clocks passed.');
 }
 test().catch(e=>{console.error(e);process.exitCode=1});

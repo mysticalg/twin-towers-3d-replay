@@ -68,6 +68,6 @@ Serve this directory with a static HTTP server. For example, run `python -m http
 
 ## Credits
 
-This project builds on the [North Tower geometry study](https://github.com/mysticalg/north-tower-geometry). The [field guide](https://mysticalg.github.io/twin-towers-3d-replay/docs/guide.html) credits the photographers, camera operators, source collections and reports used throughout. The separate floor film features “Rooms Without Doors” by Secondary Device. The main 3D replay has no soundtrack. Rights in the recordings, images and music remain with their respective holders.
+This project builds on the [North Tower geometry study](https://github.com/mysticalg/north-tower-geometry). The [field guide](https://mysticalg.github.io/twin-towers-3d-replay/docs/guide.html) credits the photographers, camera operators, source collections and reports used throughout. The separate floor film features “Rooms Without Doors” by Secondary Device. The main 3D replay includes [recorded sound](https://mysticalg.github.io/twin-towers-3d-replay/docs/guide.html#recordings) at 1×. Rights in the recordings, images and music remain with their respective holders.
 
 The viewer uses [Three.js](lib/THREE-LICENSE.txt) and the raw DEFLATE decoder from [fflate](lib/inflate.js).
