@@ -8,6 +8,16 @@ An interactive study of the World Trade Center in Lower Manhattan on September 1
 
 [![Opening view of the 3D replay](docs/replay.jpg)](https://mysticalg.github.io/twin-towers-3d-replay/)
 
+### Recorded sound in the replay
+
+Press Play at **1×** to hear the filtered 911 Eyewitness excerpts during the lead-up and collapse of each building. The waveform button next to Loop opens **Booms**. Pick a marker to hear up to 1.6 seconds of lead-in, or choose **Play from lead-up** for a longer passage.
+
+[South Tower](https://mysticalg.github.io/twin-towers-3d-replay/#hear=S04) · [North Tower](https://mysticalg.github.io/twin-towers-3d-replay/#hear=N01) · [WTC 7](https://mysticalg.github.io/twin-towers-3d-replay/#hear=W01) · [Street recordings](https://mysticalg.github.io/twin-towers-3d-replay/#hear=C01)
+
+The default mix adds a quieter copy one octave higher to make the bass audible on small speakers. **Filtered only** keeps the original pitch. Peak markers follow the source signal and do not establish what produced a sound. Reverse, accelerated and slow playback are silent. The gaps in the WTC 7 recording stay silent.
+
+**Streets** pauses the scene to play each clip independently. Its map marks approximate camera locations. The two clock estimates overlap, but neither camera has a verified event time or a shared time reference.
+
 ## Using the study
 
 Press **Space** to start or pause. Choose a chapter to jump through the day. Drag the scene to orbit, scroll to zoom, and use Shift-drag to move the centre. Click a label for the measurements and limits behind it. **Day studies** opens the plume, WTC 7 window charts, Infraspection recordings and soot catalogue. The Tracks tab links observations directly to source frames. **People** opens a population estimate. Its optional 3D records include sensitive material about people who fell. The anonymous figures, paths and final positions are illustrative. Press **5** for the afternoon or **6** to start shortly before the east penthouse moves. **Footage** opens a comparison clip. **Methods** links to the guide and source tables. The link button copies the current view.
